@@ -1,0 +1,131 @@
+<!DOCTYPE html><html lang="tr"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>14 — CODEPILOT | Bağımlılık Grafiği ve Komut Paleti</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">tailwind.config = {
+  theme: {
+    extend: {
+      colors: {
+        carbon: '#111217',
+        'carbon-panel': '#181A20',
+        'carbon-border': '#2A2D37',
+        mint: '#34D399',
+        amber: '#FBBF24',
+        violet: '#A78BFA',
+        sky: '#38BDF8',
+        ink: '#F8FAFC',
+        'ink-muted': '#94A3B8',
+      },
+      fontFamily: {
+        mono: ['"JetBrains Mono"', 'monospace'],
+        sans: ['Inter', 'sans-serif'],
+      },
+    },
+  },
+};
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <style>
+    @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+    .cursor-blink { animation: blink 1s step-end infinite; }
+  </style>
+</head>
+<body class="bg-carbon text-ink font-sans antialiased">
+  <div class="flex flex-col gap-10 p-8 relative">
+    <header class="flex items-center justify-between border-b border-carbon-border pb-4 font-mono text-xs">
+      <div class="flex items-center gap-3">
+        <span class="text-mint font-semibold">CODEPILOT</span>
+        <span class="px-2 py-0.5 rounded bg-mint/15 text-mint text-[10px]">ana-surum</span>
+      </div>
+      <div class="flex gap-2">
+        <button onclick="setFile(&#39;motor&#39;)" id="fl-motor" class="px-3 py-1 rounded bg-violet/25 text-violet border border-violet/40">src/motor.ts</button>
+        <button onclick="setFile(&#39;rota&#39;)" id="fl-rota" class="px-3 py-1 rounded bg-carbon-panel text-ink-muted border border-carbon-border">src/rotaYoneticisi.ts</button>
+      </div>
+      <span class="text-ink-muted">SERHAT SOLMAZ · CODEBYKHAOS®</span>
+    </header>
+
+    <!-- Section 1: Code Buffer + Command Palette + Dependency Graph -->
+    <section class="grid grid-cols-12 gap-8 items-center">
+      <div class="col-span-7 flex flex-col gap-5 relative">
+        <div id="code-buf" class="bg-carbon-panel border border-carbon-border rounded-2xl p-6 font-mono text-xs leading-7 shadow-2xl">
+          <div class="text-ink-muted mb-2">// src/motor.ts — Otonom Çekirdek</div>
+          <div><span class="text-violet">export async function</span> <span class="text-sky">akisiBaslat</span>(dugum: <span class="text-amber">Dugum</span>) {</div>
+          <div class="pl-5"><span class="text-violet">const</span> durum = <span class="text-violet">await</span> telemetriDogrula(dugum.id);</div>
+          <div class="pl-5"><span class="text-violet">if</span> (!durum.saglikli) <span class="text-violet">throw new</span> <span class="text-amber">Hata</span>(<span class="text-mint">&#39;Düğüm yanıt vermiyor&#39;</span>);</div>
+          <div class="pl-5"><span class="text-violet">return</span> { hiz: <span class="text-amber">0.42</span>, durum: <span class="text-mint">&#39;AKTİF&#39;</span> };<span class="inline-block w-2 h-4 bg-mint align-middle ml-1 cursor-blink"></span></div>
+          <div>}</div>
+        </div>
+
+        <div class="bg-carbon border-2 border-violet/60 rounded-2xl p-5 shadow-[0_20px_60px_rgba(167,139,250,0.2)] font-mono text-xs">
+          <div class="flex items-center justify-between border-b border-carbon-border pb-3 mb-3">
+            <span class="text-violet">&gt; Testleri çalıştır ve canlıya al</span>
+            <span class="text-[10px] text-ink-muted">ENTER ↵</span>
+          </div>
+          <div class="flex flex-col gap-2">
+            <div class="px-3 py-2 rounded-lg bg-violet/15 text-ink flex justify-between"><span>✓ 24 Birim Testi Geçti</span><span class="text-mint">410ms</span></div>
+            <div class="px-3 py-2 rounded-lg text-ink-muted flex justify-between"><span>→ Zaman aşımı korumasını uygula</span><span>+18% Hata Toleransı</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-span-5 bg-carbon-panel border border-carbon-border rounded-3xl p-6 flex flex-col items-center">
+        <span class="font-mono text-[10px] text-sky uppercase tracking-widest mb-4">MODÜL BAĞIMLILIK GRAFİĞİ</span>
+        <svg class="w-full h-64" viewBox="0 0 320 220" fill="none">
+          <path d="M160 40 L70 120 M160 40 L250 120 M70 120 L160 190 M250 120 L160 190" stroke="#38BDF8" stroke-opacity="0.4" stroke-width="2"></path>
+          <circle cx="160" cy="40" r="18" fill="#181A20" stroke="#34D399" stroke-width="2.5"></circle>
+          <circle cx="70" cy="120" r="16" fill="#181A20" stroke="#A78BFA" stroke-width="2"></circle>
+          <circle cx="250" cy="120" r="16" fill="#181A20" stroke="#FBBF24" stroke-width="2"></circle>
+          <circle cx="160" cy="190" r="16" fill="#181A20" stroke="#38BDF8" stroke-width="2"></circle>
+          <text x="140" y="44" fill="#34D399" font-size="10" font-family="monospace">motor</text>
+          <text x="53" y="124" fill="#A78BFA" font-size="10" font-family="monospace">rota</text>
+          <text x="234" y="124" fill="#FBBF24" font-size="10" font-family="monospace">veri</text>
+          <text x="145" y="194" fill="#38BDF8" font-size="10" font-family="monospace">ağ</text>
+        </svg>
+      </div>
+    </section>
+
+    <!-- Section 2: Integrated Terminal & AI Diagnostics -->
+    <section class="grid grid-cols-12 gap-6 font-mono text-xs">
+      <div class="col-span-7 bg-carbon-panel border border-carbon-border rounded-2xl p-5">
+        <div class="flex justify-between text-[10px] text-ink-muted border-b border-carbon-border pb-2 mb-3">
+          <span>TERMİNAL · vitest --run</span><span class="text-mint">BAŞARILI (24/24)</span>
+        </div>
+        <div class="space-y-1.5 text-[11px] text-ink-muted">
+          <div><span class="text-mint">✓</span> src/motor.test.ts (12 test) <span class="text-sky">142ms</span></div>
+          <div><span class="text-mint">✓</span> src/rotaYoneticisi.test.ts (8 test) <span class="text-sky">188ms</span></div>
+          <div><span class="text-mint">✓</span> src/telemetri.test.ts (4 test) <span class="text-sky">80ms</span></div>
+          <div class="text-ink pt-1">Toplam Süre: 410ms · Kapsama Oranı: %98.4</div>
+        </div>
+      </div>
+
+      <div class="col-span-5 bg-carbon-panel border border-carbon-border rounded-2xl p-5 flex flex-col justify-between">
+        <div>
+          <div class="text-[10px] text-violet uppercase mb-2">YAPAY ZEKÂ DİYAGNOSTİĞİ</div>
+          <p class="text-ink/85 leading-relaxed">Bellek sızıntısı tespit edilmedi. `telemetriDogrula` çağrısı için önbellek süresi 30sn önerilir.</p>
+        </div>
+        <button onclick="this.textContent=&#39;Öneri Uygulandı ✓&#39;" class="mt-4 py-2 rounded-lg bg-mint text-carbon font-bold text-[11px]">Otomatik İyileştirmeyi Uygula</button>
+      </div>
+    </section>
+
+    <footer class="flex justify-between font-mono text-xs text-ink-muted border-t border-carbon-border pt-4">
+      <span>CODEPILOT · GELİŞTİRİCİ ALANI</span><span>PORT: 8080 ● · SERHAT SOLMAZ</span>
+    </footer>
+  </div>
+  <script>
+    const files = {
+      motor: `<div class="text-ink-muted mb-2">// src/motor.ts — Otonom Çekirdek</div><div><span class="text-violet">export async function</span> <span class="text-sky">akisiBaslat</span>(dugum: <span class="text-amber">Dugum</span>) {</div><div class="pl-5"><span class="text-violet">const</span> durum = <span class="text-violet">await</span> telemetriDogrula(dugum.id);</div><div class="pl-5"><span class="text-violet">if</span> (!durum.saglikli) <span class="text-violet">throw new</span> <span class="text-amber">Hata</span>(<span class="text-mint">'Düğüm yanıt vermiyor'</span>);</div><div class="pl-5"><span class="text-violet">return</span> { hiz: <span class="text-amber">0.42</span>, durum: <span class="text-mint">'AKTİF'</span> };<span class="inline-block w-2 h-4 bg-mint align-middle ml-1 cursor-blink"></span></div><div>}</div>`,
+      rota: `<div class="text-ink-muted mb-2">// src/rotaYoneticisi.ts — Yük Dengeleyici</div><div><span class="text-violet">export function</span> <span class="text-sky">enYakinDugum</span>(bolge: <span class="text-amber">string</span>) {</div><div class="pl-5"><span class="text-violet">const</span> havuz = [<span class="text-mint">'ist-01'</span>, <span class="text-mint">'fra-02'</span>];</div><div class="pl-5"><span class="text-violet">return</span> havuz.find(d => d.startsWith(bolge)) ?? <span class="text-mint">'ist-01'</span>;<span class="inline-block w-2 h-4 bg-mint align-middle ml-1 cursor-blink"></span></div><div>}</div>`
+    };
+    function setFile(k) {
+      document.getElementById('code-buf').innerHTML = files[k];
+      ['motor','rota'].forEach(id => {
+        document.getElementById('fl-' + id).className = id === k
+          ? 'px-3 py-1 rounded bg-violet/25 text-violet border border-violet/40'
+          : 'px-3 py-1 rounded bg-carbon-panel text-ink-muted border border-carbon-border';
+      });
+    }
+  </script>
+
+
+</body></html>

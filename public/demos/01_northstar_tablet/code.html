@@ -1,0 +1,106 @@
+<!DOCTYPE html><html lang="tr"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>01 — NORTHSTAR | Tablet Yörünge HUD</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">tailwind.config = {
+  theme: {
+    extend: {
+      colors: {
+        void: '#040914',
+        surface: '#081124',
+        'surface-elevated': '#0F1C38',
+        'surface-card': '#132347',
+        ice: '#7DD3FC',
+        'ice-dim': '#38BDF8',
+        silver: '#CBD5E1',
+        'silver-muted': '#64748B',
+        'on-void': '#F8FAFC',
+        'border-subtle': 'rgba(125, 211, 252, 0.16)',
+      },
+      fontFamily: {
+        headline: ['Syne', 'sans-serif'],
+        body: ['Plus Jakarta Sans', 'sans-serif'],
+        mono: ['JetBrains Mono', 'monospace'],
+      },
+    },
+  },
+};
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&amp;family=Plus+Jakarta+Sans:wght@400;500;600&amp;family=Syne:wght@700;800&amp;display=swap" rel="stylesheet">
+  <style>
+    @keyframes astrolabe { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+    .ring-cw { animation: astrolabe 48s linear infinite; transform-origin: center; }
+  </style>
+</head>
+<body class="bg-void text-on-void font-body antialiased p-5">
+  <div class="relative border border-ice/20 rounded-3xl p-6 flex flex-col gap-8">
+    <header class="flex items-center justify-between border-b border-ice/15 pb-4">
+      <div class="flex items-center gap-2.5">
+        <span class="w-2 h-2 rounded-full bg-ice animate-ping"></span>
+        <span class="font-headline font-extrabold tracking-[0.2em] text-base">NORTHSTAR</span>
+        <span class="font-mono text-[10px] text-ice border border-ice/25 px-2 py-0.5 rounded">OS-4.2</span>
+      </div>
+      <div class="font-mono text-xs text-silver flex items-center gap-4">
+        <span>GECİKME: <strong class="text-ice tabular-nums">0.42ms</strong></span>
+        <span class="text-ice">SERHAT SOLMAZ</span>
+      </div>
+    </header>
+
+    <section class="relative text-center py-6 flex flex-col items-center">
+      <svg class="w-72 h-72 opacity-50 pointer-events-none" viewBox="0 0 400 400" fill="none">
+        <circle cx="200" cy="200" r="180" stroke="#7DD3FC" stroke-opacity="0.3" stroke-dasharray="4 6" class="ring-cw"></circle>
+        <circle cx="200" cy="200" r="130" stroke="#7DD3FC" stroke-opacity="0.45"></circle>
+      </svg>
+      <div class="mt-[-220px] relative z-10 max-w-lg">
+        <span class="font-mono text-[11px] tracking-[0.25em] text-ice uppercase">OTONOM UZAMSAL ZEKÂ</span>
+        <h1 class="font-headline font-extrabold text-5xl leading-[0.98] mt-3">Yörüngeyle<br>Düşünen Çekirdek.</h1>
+        <p class="text-xs text-silver mt-3 leading-relaxed">Ham sensör verisini milisaniyeler içinde karar vektörlerine dönüştüren otonom yapay zekâ kokpiti.</p>
+      </div>
+    </section>
+
+    <section class="grid grid-cols-2 gap-4 mt-10">
+      <div class="p-4 rounded-2xl bg-surface/80 border border-ice/20">
+        <div class="font-mono text-[10px] text-ice uppercase mb-2">KATMAN SEÇİMİ</div>
+        <div class="flex flex-col gap-2">
+          <button onclick="setOrb(&#39;Kuzey Kutbu Matrisi&#39;,&#39;420 Gbps · %0.002 Hata&#39;)" class="px-3 py-2 rounded-xl bg-ice text-void font-mono text-xs font-bold text-left">01 · Yörünge Süzgeci</button>
+          <button onclick="setOrb(&#39;Çok Boyutlu Tensör&#39;,&#39;1.8 PFLOPS · %99.94&#39;)" class="px-3 py-2 rounded-xl bg-void/60 text-silver font-mono text-xs text-left">02 · Nöral Tensör</button>
+          <button onclick="setOrb(&#39;Kuantum Tüneli&#39;,&#39;0.11 ms · QKD-512&#39;)" class="px-3 py-2 rounded-xl bg-void/60 text-silver font-mono text-xs text-left">03 · Kuantum Tüneli</button>
+        </div>
+        <div id="t-stat" class="font-mono text-[11px] text-ice mt-3">Kuzey Kutbu Matrisi · 420 Gbps</div>
+      </div>
+      <div class="rounded-2xl overflow-hidden border border-ice/25 bg-surface">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrAUc5e34njSk0B1uJ8nU8UpDskuR4qsykY6tec3cYUtc4aXJJAzuPYyy67HW2UplvCaRF0ksxyo4cFKWn7EPW2UsnvLOhchccD_ybxjpzbfgBkugIhmw02XaX_Jrly-IRb57Gx2Vt9TNCPoHYesgBv4GTNW6NBrWJgx-uRT27gZsJPnL0RfaIqqrpMFJGexNpjevAFhRzcPpBwDXLpCfAWYFcs2zhZT28uw0gZKcPS7WMO4f7ex8YLJ" alt="Yıldız Haritası" class="w-full h-40 object-cover">
+        <div class="p-3 flex justify-between font-mono text-[10px] text-ice">
+          <span>TARAMA #8492</span><span>CANLI ●</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="p-5 rounded-2xl bg-surface/75 border border-ice/20">
+      <div class="font-mono text-[10px] text-ice uppercase tracking-widest mb-3">AKTİF YÖRÜNGE DÜĞÜMLERİ</div>
+      <div class="grid grid-cols-2 gap-3 font-mono text-xs">
+        <div class="p-3 rounded-xl bg-void/60 border border-ice/15 flex justify-between"><span>NS-ALPHA-01</span><span class="text-ice">0.38ms</span></div>
+        <div class="p-3 rounded-xl bg-void/60 border border-ice/15 flex justify-between"><span>NS-BETA-04</span><span class="text-ice">0.42ms</span></div>
+        <div class="p-3 rounded-xl bg-void/60 border border-ice/15 flex justify-between"><span>NS-GAMMA-09</span><span class="text-ice">0.51ms</span></div>
+        <div class="p-3 rounded-xl bg-void/60 border border-ice/15 flex justify-between"><span>NS-DELTA-12</span><span class="text-silver">0.89ms</span></div>
+      </div>
+    </section>
+
+    <section class="p-5 rounded-2xl bg-surface/75 border border-ice/20 grid grid-cols-3 gap-3 text-center">
+      <div><div class="font-mono text-[10px] text-silver-muted">ŞİFRELEME</div><div class="font-headline font-bold text-sm text-ice mt-1">QKD-512</div></div>
+      <div><div class="font-mono text-[10px] text-silver-muted">KESİNTİSİZLİK</div><div class="font-headline font-bold text-sm mt-1">%99.998</div></div>
+      <div><div class="font-mono text-[10px] text-silver-muted">VERİ AKIŞI</div><div class="font-headline font-bold text-sm text-ice mt-1">420 Gbps</div></div>
+    </section>
+
+    <footer class="pt-4 border-t border-ice/15 flex justify-between font-mono text-[11px] text-silver">
+      <span>NORTHSTAR OS-4.2</span>
+      <span>SERHAT SOLMAZ · CODEBYKHAOS®</span>
+    </footer>
+  </div>
+  <script>
+    function setOrb(n, s) { document.getElementById('t-stat').textContent = n + ' · ' + s; }
+  </script>
+
+
+</body></html>

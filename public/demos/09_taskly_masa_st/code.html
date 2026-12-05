@@ -1,0 +1,151 @@
+<!DOCTYPE html><html lang="tr"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>09 — TASKLY | Odak Tüneli ve Alışkanlık Yörüngesi</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">tailwind.config = {
+  theme: {
+    extend: {
+      colors: {
+        lavender: '#F4F2FA',
+        card: '#FFFFFF',
+        violet: '#6D28D9',
+        'violet-soft': '#EDE9FE',
+        amber: '#F59E0B',
+        mint: '#10B981',
+        plum: '#1E1B2E',
+        'plum-muted': '#6B6682',
+      },
+      fontFamily: {
+        display: ['"Bricolage Grotesque"', 'sans-serif'],
+        body: ['Inter', 'sans-serif'],
+        mono: ['"JetBrains Mono"', 'monospace'],
+      },
+    },
+  },
+};
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&amp;family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <style>
+    @keyframes tunnelPulse { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.04); } }
+    .tunnel-ring { animation: tunnelPulse 4s ease-in-out infinite; }
+  </style>
+</head>
+<body class="bg-plum text-card font-body antialiased">
+  <div class="flex flex-col gap-12 p-8 relative overflow-hidden">
+    <header class="flex items-center justify-between border-b border-card/10 pb-4">
+      <span class="font-display font-bold text-xl tracking-tight text-amber">TASKLY</span>
+      <span class="font-mono text-xs bg-violet/30 text-violet-soft px-4 py-1.5 rounded-full">18 GÜN KESİNTİSİZ SERİ 🔥</span>
+      <span class="font-mono text-xs text-card/60">SERHAT SOLMAZ · CODEBYKHAOS®</span>
+    </header>
+
+    <!-- Section 1: Focus Tunnel & Habit Bubbles -->
+    <section class="grid grid-cols-12 gap-8 items-center">
+      <div class="col-span-5 flex flex-col items-center justify-center py-6 relative">
+        <div class="w-72 h-72 rounded-full border border-violet/40 flex items-center justify-center tunnel-ring">
+          <div class="w-56 h-56 rounded-full border-2 border-amber/70 flex flex-col items-center justify-center bg-plum shadow-[0_0_60px_rgba(109,40,217,0.4)]">
+            <span class="font-mono text-[11px] text-amber uppercase tracking-widest">ODAK TÜNELİ</span>
+            <div id="tk-timer" class="font-display font-bold text-5xl tabular-nums mt-1">24:00</div>
+            <button onclick="toggleTimer()" id="tk-play" class="mt-3 px-4 py-1.5 rounded-full bg-violet text-card text-xs font-semibold">Duraklat</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-span-7 flex flex-col gap-5">
+        <h1 class="font-display font-bold text-4xl">Bugünün Enerji Blokları</h1>
+        <div class="flex flex-wrap gap-3">
+          <button onclick="this.classList.toggle(&#39;bg-mint&#39;);this.classList.toggle(&#39;text-plum&#39;)" class="px-5 py-3 rounded-full bg-mint text-plum font-semibold text-sm transition-all">✓ Sabah Koşusu (30 dk)</button>
+          <button onclick="this.classList.toggle(&#39;bg-mint&#39;);this.classList.toggle(&#39;text-plum&#39;)" class="px-5 py-3 rounded-full bg-mint text-plum font-semibold text-sm transition-all">✓ NORTHSTAR İnceleme</button>
+          <button onclick="this.classList.toggle(&#39;bg-mint&#39;);this.classList.toggle(&#39;text-plum&#39;)" class="px-5 py-3 rounded-full bg-card/10 border border-violet text-card font-semibold text-sm hover:scale-105 transition-transform">○ Tipografi Tokenları</button>
+          <button onclick="this.classList.toggle(&#39;bg-mint&#39;);this.classList.toggle(&#39;text-plum&#39;)" class="px-5 py-3 rounded-full bg-card/10 border border-amber text-card font-semibold text-sm hover:scale-105 transition-transform">○ 2L Su Hedefi</button>
+        </div>
+
+        <div class="p-6 rounded-3xl bg-card/5 border border-card/10 mt-2">
+          <div class="flex justify-between font-mono text-xs text-card/70 mb-3">
+            <span>28 GÜNLÜK İSTİKRAR HARİTASI</span>
+            <span class="text-mint">%89 DOLULUK</span>
+          </div>
+          <div class="grid grid-cols-14 gap-1.5">
+            <div class="h-6 rounded bg-violet"></div><div class="h-6 rounded bg-violet"></div><div class="h-6 rounded bg-violet/40"></div><div class="h-6 rounded bg-violet"></div><div class="h-6 rounded bg-mint"></div><div class="h-6 rounded bg-violet"></div><div class="h-6 rounded bg-amber"></div>
+            <div class="h-6 rounded bg-violet"></div><div class="h-6 rounded bg-mint"></div><div class="h-6 rounded bg-violet"></div><div class="h-6 rounded bg-violet/50"></div><div class="h-6 rounded bg-violet"></div><div class="h-6 rounded bg-mint"></div><div class="h-6 rounded bg-amber"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2: Interactive Time-Blocked Tasks + Weekly Focus Breakdown -->
+    <section class="grid grid-cols-12 gap-8">
+      <div class="col-span-7 p-6 rounded-3xl bg-card/5 border border-card/10">
+        <div class="flex justify-between items-center mb-4">
+          <div>
+            <span class="font-mono text-[10px] text-amber uppercase">02 · ZAMAN BLOKLU GÖREVLER</span>
+            <h2 class="font-display font-bold text-2xl mt-0.5">Günlük Akış Listesi</h2>
+          </div>
+          <span class="font-mono text-xs text-mint">3/5 TAMAMLANDI</span>
+        </div>
+
+        <div class="flex gap-2 mb-4">
+          <input id="new-task" type="text" placeholder="Yeni odak görevi ekle..." class="flex-1 rounded-xl bg-plum border-card/15 text-xs text-card px-4 py-2.5">
+          <button onclick="addTask()" class="px-4 py-2.5 rounded-xl bg-amber text-plum font-bold text-xs">+ Ekle</button>
+        </div>
+
+        <div id="task-list" class="space-y-2.5 text-xs">
+          <label class="flex items-center justify-between p-3.5 rounded-2xl bg-plum/80 border border-card/10 cursor-pointer">
+            <span class="flex items-center gap-3"><input type="checkbox" checked class="accent-mint rounded"> <span class="line-through text-card/50">NORTHSTAR Astrolab HUD Revizyonu</span></span>
+            <span class="font-mono text-[10px] text-mint">09:30 – 11:00</span>
+          </label>
+          <label class="flex items-center justify-between p-3.5 rounded-2xl bg-plum/80 border border-card/10 cursor-pointer">
+            <span class="flex items-center gap-3"><input type="checkbox" checked class="accent-mint rounded"> <span class="line-through text-card/50">Tasarım Token Senkronizasyonu</span></span>
+            <span class="font-mono text-[10px] text-mint">11:15 – 12:30</span>
+          </label>
+          <label class="flex items-center justify-between p-3.5 rounded-2xl bg-plum/80 border border-violet/40 cursor-pointer">
+            <span class="flex items-center gap-3"><input type="checkbox" class="accent-amber rounded"> <span>Müşteri Sunumu &amp; Prototip Testi</span></span>
+            <span class="font-mono text-[10px] text-amber">14:00 – 15:30</span>
+          </label>
+          <label class="flex items-center justify-between p-3.5 rounded-2xl bg-plum/80 border border-card/10 cursor-pointer">
+            <span class="flex items-center gap-3"><input type="checkbox" class="accent-amber rounded"> <span>Akşam 5K Tempo Koşusu</span></span>
+            <span class="font-mono text-[10px] text-card/60">18:30 – 19:15</span>
+          </label>
+        </div>
+      </div>
+
+      <div class="col-span-5 p-6 rounded-3xl bg-card/5 border border-card/10 flex flex-col justify-between">
+        <div>
+          <span class="font-mono text-[10px] text-violet-soft uppercase">03 · HAFTALIK ODAK SKORU</span>
+          <h2 class="font-display font-bold text-2xl mt-0.5">Derin Çalışma Analizi</h2>
+          <div class="grid grid-cols-2 gap-3 mt-5">
+            <div class="p-4 rounded-2xl bg-plum/70 border border-card/10"><div class="text-[11px] text-card/60">Toplam Odak</div><div class="font-display font-bold text-2xl text-amber mt-1">31s 40dk</div></div>
+            <div class="p-4 rounded-2xl bg-plum/70 border border-card/10"><div class="text-[11px] text-card/60">Kesintisiz Oturum</div><div class="font-display font-bold text-2xl text-mint mt-1">42 Adet</div></div>
+          </div>
+        </div>
+        <div class="mt-5 p-4 rounded-2xl bg-violet/20 border border-violet/40">
+          <div class="font-mono text-[10px] text-amber">EN VERİMLİ SAAT ARALIĞI</div>
+          <div class="font-display font-bold text-lg mt-1">09:00 – 12:30 · %94 Odak</div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="flex justify-between font-mono text-xs text-card/50 border-t border-card/10 pt-4">
+      <span>TASKLY · AKIŞ &amp; ALIŞKANLIK</span>
+      <span>SERHAT SOLMAZ · CODEBYKHAOS®</span>
+    </footer>
+  </div>
+  <script>
+    let running = true;
+    function toggleTimer() {
+      running = !running;
+      document.getElementById('tk-play').textContent = running ? 'Duraklat' : 'Devam Et';
+    }
+    function addTask() {
+      const inp = document.getElementById('new-task');
+      if (!inp.value.trim()) return;
+      const row = document.createElement('label');
+      row.className = 'flex items-center justify-between p-3.5 rounded-2xl bg-plum/80 border border-amber/40 cursor-pointer';
+      row.innerHTML = `<span class="flex items-center gap-3"><input type="checkbox" class="accent-amber rounded"> <span>${inp.value}</span></span><span class="font-mono text-[10px] text-amber">YENİ</span>`;
+      document.getElementById('task-list').prepend(row);
+      inp.value = '';
+    }
+  </script>
+
+
+</body></html>

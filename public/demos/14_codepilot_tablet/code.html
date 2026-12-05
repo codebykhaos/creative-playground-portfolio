@@ -1,0 +1,62 @@
+<!DOCTYPE html><html lang="tr"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>14 — CODEPILOT | Tablet</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">tailwind.config = {
+  theme: {
+    extend: {
+      colors: {
+        carbon: '#111217',
+        'carbon-panel': '#181A20',
+        'carbon-border': '#2A2D37',
+        mint: '#34D399',
+        amber: '#FBBF24',
+        violet: '#A78BFA',
+        sky: '#38BDF8',
+        ink: '#F8FAFC',
+        'ink-muted': '#94A3B8',
+      },
+      fontFamily: {
+        mono: ['"JetBrains Mono"', 'monospace'],
+        sans: ['Inter', 'sans-serif'],
+      },
+    },
+  },
+};
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet">
+</head>
+<body class="bg-carbon text-ink font-sans antialiased p-6">
+  <div class="flex flex-col gap-6">
+    <header class="flex justify-between items-center border-b border-carbon-border pb-3 font-mono text-xs">
+      <span class="text-mint font-semibold">CODEPILOT</span>
+      <span class="text-ink-muted">src/motor.ts ●</span>
+    </header>
+
+    <div class="bg-carbon-panel border border-carbon-border rounded-2xl p-5 font-mono text-xs leading-6">
+      <div class="text-ink-muted mb-1">// src/motor.ts</div>
+      <div><span class="text-violet">export async function</span> <span class="text-sky">akisiBaslat</span>(dugum: <span class="text-amber">Dugum</span>) {</div>
+      <div class="pl-4"><span class="text-violet">return</span> { hiz: <span class="text-amber">0.42</span>, durum: <span class="text-mint">&#39;AKTİF&#39;</span> };</div>
+      <div>}</div>
+    </div>
+
+    <div class="grid grid-cols-2 gap-4 font-mono text-xs">
+      <div class="bg-carbon-panel border border-carbon-border rounded-2xl p-4 space-y-1.5">
+        <div class="text-[10px] text-mint">TERMİNAL · 24/24 GEÇTİ</div>
+        <div class="text-ink-muted">✓ motor.test.ts (142ms)</div>
+        <div class="text-ink-muted">✓ rota.test.ts (188ms)</div>
+      </div>
+      <div class="bg-carbon-panel border border-carbon-border rounded-2xl p-4">
+        <div class="text-[10px] text-violet">YAPAY ZEKÂ ÖNERİSİ</div>
+        <p class="text-ink/80 mt-1">Bellek sızıntısı yok · %98.4 kapsama.</p>
+      </div>
+    </div>
+
+    <footer class="flex justify-between font-mono text-[11px] text-ink-muted border-t border-carbon-border pt-3">
+      <span>CODEPILOT</span><span>SERHAT SOLMAZ · CODEBYKHAOS®</span>
+    </footer>
+  </div>
+
+
+</body></html>

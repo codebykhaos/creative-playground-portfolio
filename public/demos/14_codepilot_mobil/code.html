@@ -1,0 +1,54 @@
+<!DOCTYPE html><html lang="tr"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>14 — CODEPILOT | Mobil</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">tailwind.config = {
+  theme: {
+    extend: {
+      colors: {
+        carbon: '#111217',
+        'carbon-panel': '#181A20',
+        'carbon-border': '#2A2D37',
+        mint: '#34D399',
+        amber: '#FBBF24',
+        violet: '#A78BFA',
+        sky: '#38BDF8',
+        ink: '#F8FAFC',
+        'ink-muted': '#94A3B8',
+      },
+      fontFamily: {
+        mono: ['"JetBrains Mono"', 'monospace'],
+        sans: ['Inter', 'sans-serif'],
+      },
+    },
+  },
+};
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet">
+</head>
+<body class="bg-carbon text-ink font-sans antialiased p-5">
+  <div class="flex flex-col gap-4 font-mono text-xs">
+    <header class="flex justify-between items-center border-b border-carbon-border pb-3">
+      <span class="text-mint font-semibold">CODEPILOT</span>
+      <span class="text-[10px] text-ink-muted">24/24 TEST ✓</span>
+    </header>
+
+    <div class="bg-carbon-panel border border-carbon-border rounded-2xl p-4 leading-6">
+      <div class="text-ink-muted text-[10px] mb-1">// src/motor.ts</div>
+      <div><span class="text-violet">async function</span> <span class="text-sky">akisiBaslat</span>() {</div>
+      <div class="pl-3"><span class="text-violet">return</span> { hiz: <span class="text-amber">0.42</span> };</div>
+      <div>}</div>
+    </div>
+
+    <div class="bg-carbon-panel border border-carbon-border rounded-2xl p-4 space-y-1.5 text-[11px]">
+      <div class="text-[10px] text-mint">TEST SONUÇLARI</div>
+      <div class="flex justify-between"><span>motor.test.ts</span><span class="text-sky">142ms</span></div>
+      <div class="flex justify-between"><span>rota.test.ts</span><span class="text-sky">188ms</span></div>
+    </div>
+
+    <footer class="text-center text-[10px] text-ink-muted pt-2">SERHAT SOLMAZ · CODEBYKHAOS®</footer>
+  </div>
+
+
+</body></html>

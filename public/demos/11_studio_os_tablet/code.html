@@ -1,0 +1,65 @@
+<!DOCTYPE html><html lang="tr"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>11 — STUDIO OS | Tablet</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">tailwind.config = {
+  theme: {
+    extend: {
+      colors: {
+        graphite: '#1F1E1C',
+        'graphite-panel': '#292724',
+        'graphite-border': '#3A3733',
+        board: '#EDE9E1',
+        tangerine: '#F06449',
+        ochre: '#E5A93C',
+        ivory: '#F7F5F0',
+        'ivory-muted': '#A6A095',
+      },
+      fontFamily: {
+        display: ['Syne', 'sans-serif'],
+        sans: ['Inter', 'sans-serif'],
+        mono: ['"JetBrains Mono"', 'monospace'],
+      },
+    },
+  },
+};
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500&amp;family=Syne:wght@700&amp;display=swap" rel="stylesheet">
+  <style>.dot-grid { background-image: radial-gradient(#3A3733 1px, transparent 1px); background-size: 20px 20px; }</style>
+</head>
+<body class="bg-graphite text-ivory font-sans antialiased dot-grid p-6">
+  <div class="flex flex-col gap-7">
+    <header class="flex justify-between items-center">
+      <span class="px-4 py-1.5 rounded-full bg-graphite-panel border border-graphite-border font-display font-bold text-sm text-tangerine">STUDIO OS</span>
+      <span class="font-mono text-xs text-ochre">%100 YAKINLAŞTIRMA</span>
+    </header>
+
+    <section class="grid grid-cols-2 gap-5">
+      <div class="bg-graphite-panel p-3 rounded-2xl border-2 border-tangerine">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrDxKfvcUDAHAArs1Ze80gdWIS3SZJRfr7rtenwgDAdiKphihM9ROIFM1YKKUfg247uL9GPQOEbxYnPA4cf29WyV4Wsj_YtM6SxdDONnGT0fNKpj-nhSPK8Y6klgMrptgKQ0VKYtgWkUmAewq261JHEh0wh6-IOiTmKPfLTxU7QQESpIW9HJNIgX1AtXvilNyzVHexsYZpFo8lA1uPW8SdlQfg79U7_aSOEGhoOACN3UkY8wJl3wWBBa3TeBHyb9" alt="Kadran" class="w-full h-40 object-cover rounded-xl">
+        <div class="pt-2.5 flex justify-between text-xs"><span>Düğüm 01 · Kadran</span><span class="font-mono text-tangerine">480×360</span></div>
+      </div>
+      <div class="bg-graphite-panel p-3 rounded-2xl border border-graphite-border">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrC65pKqIJnnhoGD8bX_2SkLNsYMX8keze7_aMtsvsyyS06wbejAgwTH_XGyne7Wua2WOpHlqyiAUM3EqpmVrq4TvY9-rQ86Wjd1sCBVzqUp9ZxchCbtm_QXpHodIWDlST5UYxZn1vCR54v10iJpchFBN142rzECkUUP-zZ49pRhbjlLVR_lGXhGRTZO5ZusdEu0R6sFwG8BrwkI2n8biZzWPDlw8uFcl36lPmrGa-acxrUg1MjgCJLuS9fJY4Bu" alt="Keten" class="w-full h-40 object-cover rounded-xl">
+        <div class="pt-2.5 flex justify-between text-xs"><span>Düğüm 03 · Keten</span><span class="font-mono text-ochre">BAĞLI</span></div>
+      </div>
+    </section>
+
+    <section class="grid grid-cols-2 gap-5">
+      <div class="bg-board text-graphite p-5 rounded-2xl">
+        <div class="font-mono text-[10px] text-tangerine font-bold">MATERYAL BAĞLANTISI</div>
+        <div class="font-display font-bold text-xl mt-1">Mat Fırçalanmış Yüzey</div>
+        <p class="text-xs text-graphite/75 mt-2">Kenar pahı 1.5mm · Ekip onayı tamamlandı.</p>
+      </div>
+      <div class="bg-graphite-panel border border-graphite-border p-5 rounded-2xl text-xs">
+        <div class="font-mono text-[10px] text-ochre mb-2">EKİP YORUMLARI</div>
+        <p class="text-ivory/85">Eloksal tonu CNC prototiple birebir uyuşuyor ✓</p>
+      </div>
+    </section>
+
+    <footer class="text-center font-mono text-[11px] text-ivory-muted">SERHAT SOLMAZ · CODEBYKHAOS®</footer>
+  </div>
+
+
+</body></html>

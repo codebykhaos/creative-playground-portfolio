@@ -1,0 +1,78 @@
+<!DOCTYPE html><html lang="tr"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>04 — SOLARA | Tablet Güneş Saati</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">tailwind.config = {
+  theme: {
+    extend: {
+      colors: {
+        cream: '#FAF7F0',
+        'cream-warm': '#F1EAD9',
+        forest: '#233D30',
+        sage: '#587867',
+        sun: '#E9B949',
+        terracotta: '#C87A54',
+        'ink-earth': '#1E2A23',
+        'ink-soft': '#5B685F',
+      },
+      fontFamily: {
+        display: ['Fraunces', 'serif'],
+        body: ['"Plus Jakarta Sans"', 'sans-serif'],
+      },
+    },
+  },
+};
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&amp;family=Plus+Jakarta+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <style>.blob-morph { border-radius: 58% 42% 46% 54% / 58% 42% 58% 42%; }</style>
+</head>
+<body class="bg-cream text-ink-earth font-body antialiased p-7">
+  <div class="flex flex-col gap-10">
+    <header class="flex items-center justify-between">
+      <span class="font-display font-semibold text-xl text-forest">SOLARA</span>
+      <div class="flex gap-2 bg-cream-warm px-3 py-1.5 rounded-full text-[11px]">
+        <button onclick="tSun(&#39;Sabah çiyiyle uyanan ham keten dokular.&#39;)" class="px-2.5 py-0.5 rounded-full bg-sun text-forest font-semibold">09:00</button>
+        <button onclick="tSun(&#39;Güneş enerjili seramik fırınlar tam kapasitede.&#39;)" class="px-2.5 py-0.5 rounded-full text-ink-soft">13:30</button>
+        <button onclick="tSun(&#39;Altın saatte zeytin ahşabı ve sıcak kil.&#39;)" class="px-2.5 py-0.5 rounded-full text-ink-soft">18:15</button>
+      </div>
+    </header>
+
+    <section class="grid grid-cols-12 gap-6 items-center">
+      <div class="col-span-6">
+        <h1 class="font-display text-5xl leading-[1.02] text-forest">Toprağın <span class="italic text-terracotta">Yumuşak</span> Ritmi.</h1>
+        <p id="tsun-note" class="text-xs text-ink-soft mt-3 leading-relaxed">Sabah çiyiyle uyanan ham keten dokular ve sıfır atık döngüsü.</p>
+        <div class="mt-4 font-display italic text-base text-terracotta">-14.2 Ton CO₂ Tasarrufu</div>
+      </div>
+      <div class="col-span-6 flex justify-center">
+        <div class="w-64 h-60 overflow-hidden blob-morph border-4 border-cream-warm shadow-lg">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrDOKRScksb1LAON8mOGC-osOQi2gbDf8XzO0sMeooiSnBrVgz2gu1fYbbOR9djGXtWsZVnq1BrKBE1twhP28VDjYamutt3joks4lB_JdZ0oo2ExQqhtKfj-aLppU4zeX2RL_XdxD8aP37nTCDDmjlAvKJF0yp3cPlJkFcIQDgaGuhA98QkG3wskxpWenEz-Q6FOGJM3J3PfjQv_EDFzNcPNlofzb6dzdcqc6Lh5EA6fUg_woQ" alt="SOLARA" class="w-full h-full object-cover">
+        </div>
+      </div>
+    </section>
+
+    <section class="bg-cream-warm rounded-3xl p-6 grid grid-cols-3 gap-4 text-center">
+      <div><div class="font-display text-2xl text-forest">%100</div><div class="text-[11px] text-ink-soft">Güneş Enerjisi</div></div>
+      <div><div class="font-display text-2xl text-terracotta">0 gr</div><div class="text-[11px] text-ink-soft">Sentetik Katkı</div></div>
+      <div><div class="font-display text-2xl text-forest">38 Çiftlik</div><div class="text-[11px] text-ink-soft">Yerel Üretici</div></div>
+    </section>
+
+    <section class="grid grid-cols-2 gap-4">
+      <div class="rounded-3xl bg-cream-warm p-3.5">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrBMwGI4rRkatfK7Lp9iKge2fnVRKgc8t0tHtV4s73BikWIFOp0A6idTS_2D5bZuOubl9BlABA1biqSMFgEb5LCxZnDmc5s99tFVJE-VUHVZg16G7cOFmLDxGPpPq7xK40zqPfGM75V-CMFQ4F_Rxtl9Pvfsir7quNjs9Wh1UdALF3NXkPGmYRqzDDObMXRe5RzhWg1Z3iGIrlCtWrCbyxauvgjTAOWAeEMf_u22OauNjlyiW4k70amruic" alt="Amfora" class="w-full h-40 object-cover rounded-2xl">
+        <div class="pt-3 flex justify-between"><span class="font-display text-lg text-forest">Terracotta Amfora</span><span class="text-xs font-semibold text-terracotta">2.450 ₺</span></div>
+      </div>
+      <div class="rounded-3xl bg-cream-warm p-3.5">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrCxh8MVnhSeGhStkfo74qE-doZ3-10ml1fAgDuIW9GLCxstxHhjIQeFow6XcY9sfUO3SS56-TvzdVcOrRYM1rxQgSyfVx9gL-RX4gzpba2cu5MIb0ubHZAQQz58d0GR7TuuZya1T4BppZ2gPEV33cghdyIOr71FJtYmK7232YMchrRDPVAaP2ic1gwXqDbH95FX3I5-XG6fDYj7897Lecsddb6D5eZyFfIGVCR2cfv8sC54aIkPakhd" alt="Kase" class="w-full h-40 object-cover rounded-2xl">
+        <div class="pt-3 flex justify-between"><span class="font-display text-lg text-forest">Ham Kil Servis</span><span class="text-xs font-semibold text-terracotta">3.180 ₺</span></div>
+      </div>
+    </section>
+
+    <footer class="flex justify-between text-[11px] text-ink-soft border-t border-cream-warm pt-4">
+      <span>SOLARA · Ege &amp; Akdeniz</span><span>SERHAT SOLMAZ · CODEBYKHAOS®</span>
+    </footer>
+  </div>
+  <script>function tSun(t){document.getElementById('tsun-note').textContent=t;}</script>
+
+
+</body></html>

@@ -1,0 +1,135 @@
+<!DOCTYPE html><html lang="tr"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>17 — BLOOM MARKET | Kemerli Botanik Lookbook</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">tailwind.config = {
+  theme: {
+    extend: {
+      colors: {
+        apricot: '#FBF7F2',
+        sand: '#F2E6DC',
+        clay: '#C75D3B',
+        olive: '#5D6B4F',
+        espresso: '#2B211C',
+        'ink-soft': '#6D5E56',
+      },
+      fontFamily: {
+        display: ['Fraunces', 'serif'],
+        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+      },
+    },
+  },
+};
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&amp;family=Plus+Jakarta+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet">
+</head>
+<body class="bg-apricot text-espresso font-sans antialiased">
+  <div class="flex flex-col gap-14 p-10">
+    <header class="flex items-center justify-between border-b border-sand pb-4">
+      <span class="text-xs uppercase tracking-[0.2em] text-olive font-semibold">ATÖLYE SEÇKİSİ</span>
+      <span class="font-display font-semibold text-3xl">BLOOM MARKET</span>
+      <button onclick="toggleCart()" class="px-4 py-1.5 rounded-full bg-sand text-xs font-semibold hover:bg-clay hover:text-white transition-colors">Sepet (<span id="bm-c">1</span>)</button>
+    </header>
+
+    <!-- Section 1: Overlapping Archway Lookbook -->
+    <section class="grid grid-cols-12 gap-8 items-center">
+      <div class="col-span-5 flex flex-col gap-6">
+        <span class="text-xs font-semibold uppercase tracking-widest text-clay">KIŞ KÜRASYONU · 2026</span>
+        <h1 class="font-display text-6xl leading-[1.02]">
+          Sıcak Kil ve <span class="italic text-clay">Botanik</span> Eşleşmeler.
+        </h1>
+        <p class="text-sm text-ink-soft leading-relaxed">
+          Kumtaşı vazoları el dökümü sedir mumlarıyla birleştirerek kendi atölye setinizi oluşturun.
+        </p>
+        <div class="flex gap-3">
+          <button onclick="addBloom()" class="px-6 py-3.5 rounded-full bg-espresso text-apricot text-xs font-semibold hover:bg-clay transition-colors">Seti Sepete Ekle · ₺1.640</button>
+        </div>
+      </div>
+
+      <div class="col-span-7 flex items-end justify-center gap-6 relative">
+        <div class="w-64 rounded-t-[140px] rounded-b-3xl overflow-hidden border-4 border-sand shadow-xl bg-white">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrCxh8MVnhSeGhStkfo74qE-doZ3-10ml1fAgDuIW9GLCxstxHhjIQeFow6XcY9sfUO3SS56-TvzdVcOrRYM1rxQgSyfVx9gL-RX4gzpba2cu5MIb0ubHZAQQz58d0GR7TuuZya1T4BppZ2gPEV33cghdyIOr71FJtYmK7232YMchrRDPVAaP2ic1gwXqDbH95FX3I5-XG6fDYj7897Lecsddb6D5eZyFfIGVCR2cfv8sC54aIkPakhd" alt="Kumtaşı Vazo" class="w-full h-80 object-cover">
+          <div class="p-4 text-center"><div class="font-display text-lg">Kumtaşı Vazo</div><div class="text-xs text-clay font-semibold">₺1.240</div></div>
+        </div>
+        <div class="w-56 rounded-t-[120px] rounded-b-3xl overflow-hidden border-4 border-sand shadow-xl bg-white -mb-6">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrBm1uboAdyph_vHh-MmSr9RgBnk7nKvb5-OPnXek88PF7rMRSOmrsKUTut1OX_dellsjGXYeQui0SphISA4FYMBwP7nkcr-uKpaT01bSQ3pOe0hbh6AozvyZJaQ_sZcS8oR1y1cWN66l9Lq0YB5cb3nXPAbbs1BBTtwj5ttXfwDCYRT1jij3Sa1HCzsEc5hGsJx94jHK7vcPJorTLqCPWJbhT_8XOSsoGDJ61IX0zw-HjCb86i_" alt="Sedir Mumu" class="w-full h-64 object-cover">
+          <div class="p-4 text-center"><div class="font-display text-lg">Sedir &amp; İncir</div><div class="text-xs text-clay font-semibold">₺680</div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2: 4-Product Boutique Grid -->
+    <section class="border-t border-sand pt-10">
+      <div class="flex justify-between items-end mb-6">
+        <div>
+          <span class="text-xs uppercase tracking-widest text-olive font-semibold">02 · ATÖLYE KATALOĞU</span>
+          <h2 class="font-display text-4xl mt-1">Seçili El Yapımı Objeler</h2>
+        </div>
+        <span class="text-xs text-ink-soft">Aynı Gün Kargo · Özel Hediye Paketi</span>
+      </div>
+      <div class="grid grid-cols-4 gap-5">
+        <div class="bg-white rounded-3xl p-4 border border-sand flex flex-col justify-between">
+          <div>
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCxh8MVnhSeGhStkfo74qE-doZ3-10ml1fAgDuIW9GLCxstxHhjIQeFow6XcY9sfUO3SS56-TvzdVcOrRYM1rxQgSyfVx9gL-RX4gzpba2cu5MIb0ubHZAQQz58d0GR7TuuZya1T4BppZ2gPEV33cghdyIOr71FJtYmK7232YMchrRDPVAaP2ic1gwXqDbH95FX3I5-XG6fDYj7897Lecsddb6D5eZyFfIGVCR2cfv8sC54aIkPakhd" alt="Vazo" class="w-full h-44 object-cover rounded-2xl">
+            <h3 class="font-display text-lg mt-3">Kumtaşı Kemer Vazo</h3>
+            <p class="text-[11px] text-ink-soft mt-0.5">Doğal mat sır · 24 cm</p>
+          </div>
+          <div class="mt-4 flex justify-between items-center"><span class="text-xs font-bold text-clay">₺1.240</span><button onclick="addBloom()" class="px-3 py-1 rounded-full bg-sand text-[11px] font-semibold">+ Ekle</button></div>
+        </div>
+        <div class="bg-white rounded-3xl p-4 border border-sand flex flex-col justify-between">
+          <div>
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBm1uboAdyph_vHh-MmSr9RgBnk7nKvb5-OPnXek88PF7rMRSOmrsKUTut1OX_dellsjGXYeQui0SphISA4FYMBwP7nkcr-uKpaT01bSQ3pOe0hbh6AozvyZJaQ_sZcS8oR1y1cWN66l9Lq0YB5cb3nXPAbbs1BBTtwj5ttXfwDCYRT1jij3Sa1HCzsEc5hGsJx94jHK7vcPJorTLqCPWJbhT_8XOSsoGDJ61IX0zw-HjCb86i_" alt="Mum" class="w-full h-44 object-cover rounded-2xl">
+            <h3 class="font-display text-lg mt-3">Sedir &amp; İncir Mumu</h3>
+            <p class="text-[11px] text-ink-soft mt-0.5">%100 Soya mumu · 45 saat</p>
+          </div>
+          <div class="mt-4 flex justify-between items-center"><span class="text-xs font-bold text-clay">₺680</span><button onclick="addBloom()" class="px-3 py-1 rounded-full bg-sand text-[11px] font-semibold">+ Ekle</button></div>
+        </div>
+        <div class="bg-white rounded-3xl p-4 border border-sand flex flex-col justify-between">
+          <div>
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBMwGI4rRkatfK7Lp9iKge2fnVRKgc8t0tHtV4s73BikWIFOp0A6idTS_2D5bZuOubl9BlABA1biqSMFgEb5LCxZnDmc5s99tFVJE-VUHVZg16G7cOFmLDxGPpPq7xK40zqPfGM75V-CMFQ4F_Rxtl9Pvfsir7quNjs9Wh1UdALF3NXkPGmYRqzDDObMXRe5RzhWg1Z3iGIrlCtWrCbyxauvgjTAOWAeEMf_u22OauNjlyiW4k70amruic" alt="Kurutulmuş Buket" class="w-full h-44 object-cover rounded-2xl">
+            <h3 class="font-display text-lg mt-3">Ege Botanik Buketi</h3>
+            <p class="text-[11px] text-ink-soft mt-0.5">Okaliptüs &amp; yabani başak</p>
+          </div>
+          <div class="mt-4 flex justify-between items-center"><span class="text-xs font-bold text-clay">₺540</span><button onclick="addBloom()" class="px-3 py-1 rounded-full bg-sand text-[11px] font-semibold">+ Ekle</button></div>
+        </div>
+        <div class="bg-white rounded-3xl p-4 border border-sand flex flex-col justify-between">
+          <div>
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrC65pKqIJnnhoGD8bX_2SkLNsYMX8keze7_aMtsvsyyS06wbejAgwTH_XGyne7Wua2WOpHlqyiAUM3EqpmVrq4TvY9-rQ86Wjd1sCBVzqUp9ZxchCbtm_QXpHodIWDlST5UYxZn1vCR54v10iJpchFBN142rzECkUUP-zZ49pRhbjlLVR_lGXhGRTZO5ZusdEu0R6sFwG8BrwkI2n8biZzWPDlw8uFcl36lPmrGa-acxrUg1MjgCJLuS9fJY4Bu" alt="Keten Peçete" class="w-full h-44 object-cover rounded-2xl">
+            <h3 class="font-display text-lg mt-3">Taşlanmış Keten Set</h3>
+            <p class="text-[11px] text-ink-soft mt-0.5">4&#39;lü sofra peçetesi</p>
+          </div>
+          <div class="mt-4 flex justify-between items-center"><span class="text-xs font-bold text-clay">₺790</span><button onclick="addBloom()" class="px-3 py-1 rounded-full bg-sand text-[11px] font-semibold">+ Ekle</button></div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="flex justify-between text-xs text-ink-soft border-t border-sand pt-4">
+      <span>BLOOM MARKET · BUTİK YAŞAM</span><span>SERHAT SOLMAZ · CODEBYKHAOS®</span>
+    </footer>
+  </div>
+
+  <!-- Slide-out Cart Drawer -->
+  <div id="cartDrawer" class="hidden fixed inset-0 z-50 bg-espresso/50 flex justify-end">
+    <div class="bg-apricot w-80 h-full p-6 flex flex-col justify-between border-l border-sand">
+      <div>
+        <div class="flex justify-between items-center border-b border-sand pb-3">
+          <span class="font-display text-xl">Sepetim</span>
+          <button onclick="toggleCart()" class="text-sm">✕</button>
+        </div>
+        <div class="mt-4 space-y-3 text-xs">
+          <div class="flex justify-between bg-white p-3 rounded-xl"><span>Kumtaşı Vazo + Mum Seti</span><span class="font-bold text-clay">₺1.640</span></div>
+        </div>
+      </div>
+      <button onclick="this.textContent=&#39;Siparişiniz Hazırlanıyor ✓&#39;" class="w-full py-3 rounded-full bg-espresso text-apricot text-xs font-semibold">Ödemeye Geç</button>
+    </div>
+  </div>
+
+  <script>
+    let bc = 1;
+    function addBloom() { bc++; document.getElementById('bm-c').textContent = bc; }
+    function toggleCart() { document.getElementById('cartDrawer').classList.toggle('hidden'); }
+  </script>
+
+
+</body></html>

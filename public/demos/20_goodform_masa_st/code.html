@@ -1,0 +1,121 @@
+<!DOCTYPE html><html lang="tr"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>20 — GOODFORM | Mimari Plan &amp; Açık Izgara</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">tailwind.config = {
+  theme: {
+    extend: {
+      colors: {
+        stone: '#F3F2EE',
+        paper: '#FFFFFF',
+        prussian: '#162C46',
+        terracotta: '#D95338',
+        charcoal: '#1A1A1A',
+        'ink-muted': '#5C646D',
+        rule: '#DFDDD6',
+      },
+      fontFamily: {
+        display: ['Syne', 'sans-serif'],
+        sans: ['Inter', 'sans-serif'],
+        mono: ['"IBM Plex Mono"', 'monospace'],
+      },
+    },
+  },
+};
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&amp;family=Inter:wght@400;500;600&amp;family=Syne:wght@700;800&amp;display=swap" rel="stylesheet">
+  <style>.outline-num { -webkit-text-stroke: 1.5px #162C46; color: transparent; }</style>
+</head>
+<body class="bg-stone text-charcoal font-sans antialiased">
+  <div class="flex flex-col border-x border-prussian/20 max-w-[1220px] mx-auto bg-stone">
+    <!-- Exposed Structural Grid Header -->
+    <header class="grid grid-cols-12 border-b border-prussian/20">
+      <div class="col-span-4 p-6 border-r border-prussian/20 flex items-center gap-3">
+        <span class="w-3.5 h-3.5 rounded-full bg-terracotta"></span>
+        <span class="font-display font-extrabold text-xl text-prussian">GOODFORM</span>
+      </div>
+      <div class="col-span-5 p-6 border-r border-prussian/20 font-mono text-xs flex items-center text-ink-muted">
+        STRATEJİK MÜHENDİSLİK &amp; OPERASYON MİMARİSİ
+      </div>
+      <a href="#talep" class="col-span-3 p-6 flex items-center justify-end bg-prussian text-paper font-mono text-xs font-semibold hover:bg-terracotta transition-colors">
+        GÖRÜŞME TALEP ET ↗
+      </a>
+    </header>
+
+    <!-- Section 1: Architectural Blueprint Grid Body -->
+    <section class="grid grid-cols-12 border-b border-prussian/20">
+      <div class="col-span-7 p-10 border-r border-prussian/20 flex flex-col justify-between">
+        <div>
+          <span class="font-mono text-xs text-terracotta uppercase tracking-widest">PLAN // 2026</span>
+          <h1 class="font-display font-extrabold text-6xl leading-[0.95] text-prussian mt-4">
+            Ölçülebilir Yapılar, Kalıcı Sistemler.
+          </h1>
+          <p class="text-sm text-ink-muted mt-4 max-w-lg leading-relaxed">
+            Üretim tesisleri, tedarik zincirleri ve kurumsal yazılım ekipleri için sıfır darboğazlı operasyon mimarisi tasarlıyoruz.
+          </p>
+        </div>
+        <div class="grid grid-cols-3 gap-6 pt-10">
+          <div><div class="font-display font-extrabold text-5xl outline-num">140+</div><div class="font-mono text-[11px] text-ink-muted mt-1">TESLİM EDİLEN TESİS</div></div>
+          <div><div class="font-display font-extrabold text-5xl text-terracotta">%34</div><div class="font-mono text-[11px] text-ink-muted mt-1">VERİM ARTIŞI</div></div>
+          <div><div class="font-display font-extrabold text-5xl text-prussian">18 AY</div><div class="font-mono text-[11px] text-ink-muted mt-1">ORT. GERİ DÖNÜŞ</div></div>
+        </div>
+      </div>
+
+      <div class="col-span-5 flex flex-col">
+        <div class="p-6 border-b border-prussian/20">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrCGVUMryRASvn3eCdZ6dJcphWbZ5Cf0oV8VqCRJzSjayysTD_-st3Az08Zj52ZD8O5ShEOQX7C8k2A3fmFAdvULWYTLD0VPxxJbxQPX0sYogtmRBM1u9s-zPoOOadBK50TUwauAKtgVBxWzIl4MmfGXQveVQUirN76rV9lrp3maJSQPwW2EhppFpA64xGebTw-CsIggFlbIZ9kGDit4wTFbbtQ_1oEzLCwjiTNE3LDwb6cX3YkezV-U" alt="GOODFORM Ofis" class="w-full h-56 object-cover rounded-xl border border-prussian/20">
+        </div>
+        <div class="p-6 flex-1 flex flex-col justify-between bg-paper">
+          <div class="flex justify-between items-start"><span class="font-mono text-xs text-terracotta">01 / TEDARİK ZİNCİRİ</span><span class="font-mono text-xs">6–12 HAFTA</span></div>
+          <h2 class="font-display font-bold text-2xl text-prussian mt-2">Depo &amp; Rota Optimizasyonu</h2>
+          <p class="text-xs text-ink-muted mt-1">Uçtan uca talep tahmini ve lojistik maliyet düşürme.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2: 3-Pillar Service Matrix -->
+    <section class="grid grid-cols-3 border-b border-prussian/20">
+      <div class="p-8 border-r border-prussian/20">
+        <div class="font-mono text-xs text-terracotta mb-2">01 / OTOMASYON · 8 HAFTA</div>
+        <h3 class="font-display font-bold text-xl text-prussian">Akıllı Üretim Hattı</h3>
+        <p class="text-xs text-ink-muted mt-2 leading-relaxed">Gerçek zamanlı sensör verisiyle duruş sürelerini %40 azaltan kestirimci bakım modeli.</p>
+      </div>
+      <div class="p-8 border-r border-prussian/20">
+        <div class="font-mono text-xs text-terracotta mb-2">02 / MİMARİ · 10 HAFTA</div>
+        <h3 class="font-display font-bold text-xl text-prussian">Dijital İkiz Platformu</h3>
+        <p class="text-xs text-ink-muted mt-2 leading-relaxed">Tüm lojistik ağını tek bir karar panelinde simüle eden kurumsal yazılım omurgası.</p>
+      </div>
+      <div class="p-8 bg-paper">
+        <div class="font-mono text-xs text-terracotta mb-2">03 / YÖNETİŞİM · 6 HAFTA</div>
+        <h3 class="font-display font-bold text-xl text-prussian">KPI &amp; Maliyet Denetimi</h3>
+        <p class="text-xs text-ink-muted mt-2 leading-relaxed">Bölgesel dağıtım merkezleri için şeffaf performans karnesi ve karbon izi raporu.</p>
+      </div>
+    </section>
+
+    <!-- Section 3: Direct Consultation Request Form -->
+    <section id="talep" class="grid grid-cols-12 border-b border-prussian/20">
+      <div class="col-span-6 p-8 border-r border-prussian/20">
+        <span class="font-mono text-xs text-terracotta uppercase">03 · DOĞRUDAN DANIŞMANLIK</span>
+        <h2 class="font-display font-bold text-3xl text-prussian mt-2">Proje Değerlendirme Talebi</h2>
+        <p class="text-xs text-ink-muted mt-2">48 saat içinde kıdemli operasyon mimarımız tarafından ön fizibilite raporu paylaşılır.</p>
+      </div>
+      <div class="col-span-6 p-8 bg-paper flex flex-col gap-3">
+        <div class="grid grid-cols-2 gap-3">
+          <input type="text" placeholder="Kurum Adı" class="border border-prussian/25 bg-stone px-3.5 py-2.5 text-xs">
+          <input type="email" placeholder="kurumsal@firma.com" class="border border-prussian/25 bg-stone px-3.5 py-2.5 text-xs">
+        </div>
+        <button onclick="this.textContent=&#39;FİZİBİLİTE TALEBİ ALINDI ✓&#39;" class="py-3 bg-prussian text-paper font-mono text-xs font-semibold hover:bg-terracotta transition-colors">
+          ÖN DEĞERLENDİRME İSTE →
+        </button>
+      </div>
+    </section>
+
+    <footer class="grid grid-cols-12 font-mono text-xs text-ink-muted">
+      <div class="col-span-6 p-5 border-r border-prussian/20">GOODFORM · KURUMSAL DANIŞMANLIK</div>
+      <div class="col-span-6 p-5 text-right">SERHAT SOLMAZ · CODEBYKHAOS®</div>
+    </footer>
+  </div>
+
+
+</body></html>

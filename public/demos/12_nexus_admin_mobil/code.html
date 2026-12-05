@@ -1,0 +1,53 @@
+<!DOCTYPE html><html lang="tr"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>12 — NEXUS ADMIN | Mobil</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">tailwind.config = {
+  theme: {
+    extend: {
+      colors: {
+        obsidian: '#0B1120',
+        panel: '#131C31',
+        'panel-border': '#1E293B',
+        cyan: '#22D3EE',
+        ok: '#10B981',
+        warn: '#F59E0B',
+        alert: '#EF4444',
+        text: '#F1F5F9',
+        'text-muted': '#94A3B8',
+      },
+      fontFamily: {
+        display: ['"Space Grotesk"', 'sans-serif'],
+        sans: ['Inter', 'sans-serif'],
+        mono: ['"JetBrains Mono"', 'monospace'],
+      },
+    },
+  },
+};
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500&amp;family=Space+Grotesk:wght@600;700&amp;display=swap" rel="stylesheet">
+</head>
+<body class="bg-obsidian text-text font-sans antialiased p-5">
+  <div class="flex flex-col gap-4">
+    <header class="flex justify-between items-center border-b border-panel-border pb-3">
+      <span class="font-display font-bold text-sm text-cyan">NEXUS ADMIN</span>
+      <span class="font-mono text-[10px] text-ok">İSTANBUL-01 ●</span>
+    </header>
+
+    <div class="grid grid-cols-2 gap-2.5">
+      <div class="p-3.5 rounded-2xl bg-panel border border-panel-border"><div class="font-mono text-[9px] text-text-muted">İSTEK/SN</div><div class="font-mono text-lg text-cyan">148.920</div></div>
+      <div class="p-3.5 rounded-2xl bg-panel border border-panel-border"><div class="font-mono text-[9px] text-text-muted">CPU YÜKÜ</div><div class="font-mono text-lg text-ok">%42,8</div></div>
+    </div>
+
+    <div class="bg-panel border border-panel-border rounded-2xl p-4 font-mono text-[11px] space-y-2">
+      <div class="text-[10px] text-cyan">OLAY GÜNLÜĞÜ</div>
+      <div class="flex justify-between"><span>ist-edge-09</span><span class="text-ok">+4 POD ●</span></div>
+      <div class="flex justify-between"><span>fra-db-02</span><span class="text-warn">32ms</span></div>
+    </div>
+
+    <footer class="text-center font-mono text-[10px] text-text-muted pt-2">SERHAT SOLMAZ · CODEBYKHAOS®</footer>
+  </div>
+
+
+</body></html>

@@ -1,0 +1,77 @@
+<!DOCTYPE html><html lang="tr"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>03 — MONOCHROME | Tablet Posteri</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">tailwind.config = {
+  theme: {
+    extend: {
+      colors: {
+        paper: '#FFFFFF',
+        ink: '#0A0A0A',
+        'ink-muted': '#737373',
+        'surface-gray': '#F4F4F4',
+        'line-gray': '#E2E2E2',
+        signal: '#E12D1B',
+      },
+      fontFamily: {
+        display: ['"Instrument Serif"', 'serif'],
+        sans: ['Inter', 'sans-serif'],
+        mono: ['"IBM Plex Mono"', 'monospace'],
+      },
+    },
+  },
+};
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&amp;family=Instrument+Serif:ital@0;1&amp;family=Inter:wght@400;600;800&amp;display=swap" rel="stylesheet">
+</head>
+<body class="bg-paper text-ink font-sans antialiased p-6">
+  <div class="flex flex-col gap-10">
+    <header class="flex items-center justify-between border-b-2 border-ink pb-3">
+      <div class="flex items-center gap-2"><span class="w-2.5 h-2.5 bg-signal"></span><span class="font-mono text-xs font-medium">MONOCHROME // SERHAT SOLMAZ</span></div>
+      <span class="font-mono text-xs text-signal">CODEBYKHAOS®</span>
+    </header>
+
+    <section class="grid grid-cols-12 items-center gap-4">
+      <div class="col-span-8">
+        <div class="font-mono text-[10px] text-ink-muted uppercase tracking-[0.2em] mb-2">DİJİTAL ÜRÜN TASARIMCISI</div>
+        <h1 class="text-5xl font-extrabold leading-[0.9] tracking-tighter uppercase">
+          GEREKSİZİ <span class="font-display italic font-normal text-signal lowercase text-6xl">eksilt,</span> KESKİNLEŞTİR.
+        </h1>
+      </div>
+      <div class="col-span-4">
+        <div class="border-2 border-ink p-1.5 rotate-2 shadow-[6px_6px_0px_#E12D1B]">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrAbaUHjpD0y4dNyeOMIawny5mtakcAaAQeA0S8eC6bZwo70bTnGMpKTTEqsi5tdcPkXqsXW1p6XvT8-z4s61WAD17CNkUN-UqEvpL_8-QdMTFa-AlYR5zRmpoB92HEH4H4bvyMXf2hZoBcbQP3URadNsfy3VlpgHmsWCRjbNtunV6MdsMoD4kqAfsO4mAfFZQiPGow2KaUOVpEvCuYZQvIcjIvtLjOzH5wxmd7laUqPIWvVL4T-opTK3yekDzg" alt="Serhat Solmaz" class="w-full h-44 object-cover grayscale">
+        </div>
+      </div>
+    </section>
+
+    <section class="border-t-2 border-ink">
+      <div onclick="tAcc(0)" class="py-3.5 border-b border-line-gray cursor-pointer">
+        <div class="flex justify-between items-baseline"><span class="font-semibold text-lg"><span class="font-mono text-xs text-signal mr-3">01</span>Northstar Telemetri</span><span class="font-mono text-[11px] text-ink-muted">2026</span></div>
+        <p id="ta-0" class="text-xs text-ink-muted pl-7 pt-1.5">Uzamsal veri katmanlarını sıfır bilişsel yükle sunan yörünge kokpit mimarisi.</p>
+      </div>
+      <div onclick="tAcc(1)" class="py-3.5 border-b border-line-gray cursor-pointer">
+        <div class="flex justify-between items-baseline"><span class="font-semibold text-lg"><span class="font-mono text-xs text-signal mr-3">02</span>Soundwave DAW</span><span class="font-mono text-[11px] text-ink-muted">2025</span></div>
+        <p id="ta-1" class="hidden text-xs text-ink-muted pl-7 pt-1.5">Düşük gecikmeli analog kanal miksajı ve spektrum aracı.</p>
+      </div>
+      <div onclick="tAcc(2)" class="py-3.5 border-b border-line-gray cursor-pointer">
+        <div class="flex justify-between items-baseline"><span class="font-semibold text-lg"><span class="font-mono text-xs text-signal mr-3">03</span>Ledger Pro Denetim</span><span class="font-mono text-[11px] text-ink-muted">2025</span></div>
+        <p id="ta-2" class="hidden text-xs text-ink-muted pl-7 pt-1.5">İsviçre ızgaralı kurumsal mali tablo ve denetim arayüzü.</p>
+      </div>
+    </section>
+
+    <section class="grid grid-cols-3 gap-3">
+      <div class="p-4 border border-ink"><div class="font-mono text-[10px] text-signal">01</div><div class="font-bold text-sm mt-1">Tasarım Sistemleri</div></div>
+      <div class="p-4 border border-ink"><div class="font-mono text-[10px] text-signal">02</div><div class="font-bold text-sm mt-1">Kinetik Etkileşim</div></div>
+      <div class="p-4 border border-ink bg-ink text-paper"><div class="font-mono text-[10px] text-signal">03</div><div class="font-bold text-sm mt-1">Ön Yüz Kodlama</div></div>
+    </section>
+
+    <footer class="flex justify-between font-mono text-[11px] text-ink-muted pt-4 border-t border-line-gray">
+      <span>İSTANBUL · UZAKTAN</span><span class="text-signal">2026 Q2 MÜSAİT ●</span>
+    </footer>
+  </div>
+  <script>function tAcc(i){document.getElementById('ta-'+i).classList.toggle('hidden');}</script>
+
+
+</body></html>

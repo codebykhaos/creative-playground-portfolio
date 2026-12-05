@@ -1,0 +1,66 @@
+<!DOCTYPE html><html lang="tr"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>09 — TASKLY | Tablet</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">tailwind.config = {
+  theme: {
+    extend: {
+      colors: {
+        lavender: '#F4F2FA',
+        card: '#FFFFFF',
+        violet: '#6D28D9',
+        'violet-soft': '#EDE9FE',
+        amber: '#F59E0B',
+        mint: '#10B981',
+        plum: '#1E1B2E',
+        'plum-muted': '#6B6682',
+      },
+      fontFamily: {
+        display: ['"Bricolage Grotesque"', 'sans-serif'],
+        body: ['Inter', 'sans-serif'],
+        mono: ['"JetBrains Mono"', 'monospace'],
+      },
+    },
+  },
+};
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&amp;family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@500&amp;display=swap" rel="stylesheet">
+</head>
+<body class="bg-plum text-card font-body antialiased p-6">
+  <div class="flex flex-col gap-7">
+    <header class="flex justify-between items-center border-b border-card/10 pb-3">
+      <span class="font-display font-bold text-lg text-amber">TASKLY</span>
+      <span class="font-mono text-xs bg-violet/30 text-violet-soft px-3 py-1 rounded-full">18 GÜN SERİ 🔥</span>
+    </header>
+
+    <section class="grid grid-cols-12 gap-6 items-center">
+      <div class="col-span-5 flex justify-center">
+        <div class="w-48 h-48 rounded-full border-2 border-amber/70 flex flex-col items-center justify-center shadow-[0_0_40px_rgba(109,40,217,0.4)]">
+          <span class="font-mono text-[10px] text-amber">ODAK TÜNELİ</span>
+          <div class="font-display font-bold text-4xl tabular-nums mt-1">24:00</div>
+        </div>
+      </div>
+      <div class="col-span-7 space-y-3">
+        <h1 class="font-display font-bold text-3xl">Bugünün Enerji Blokları</h1>
+        <div class="flex flex-wrap gap-2">
+          <span class="px-4 py-2 rounded-full bg-mint text-plum font-semibold text-xs">✓ Sabah Koşusu</span>
+          <span class="px-4 py-2 rounded-full bg-mint text-plum font-semibold text-xs">✓ NORTHSTAR</span>
+          <span class="px-4 py-2 rounded-full bg-card/10 border border-violet text-xs">○ Tipografi</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="p-5 rounded-3xl bg-card/5 border border-card/10 space-y-2.5 text-xs">
+      <div class="font-mono text-[10px] text-amber uppercase">ZAMAN BLOKLARI</div>
+      <div class="flex justify-between p-3 rounded-xl bg-plum/80"><span>✓ NORTHSTAR Astrolab Revizyonu</span><span class="font-mono text-mint">09:30</span></div>
+      <div class="flex justify-between p-3 rounded-xl bg-plum/80 border border-violet/40"><span>○ Müşteri Sunumu &amp; Test</span><span class="font-mono text-amber">14:00</span></div>
+    </section>
+
+    <footer class="flex justify-between font-mono text-[11px] text-card/50 border-t border-card/10 pt-3">
+      <span>TASKLY</span><span>SERHAT SOLMAZ · CODEBYKHAOS®</span>
+    </footer>
+  </div>
+
+
+</body></html>

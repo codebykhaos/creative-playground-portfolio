@@ -1,0 +1,63 @@
+<!DOCTYPE html><html lang="tr"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>12 — NEXUS ADMIN | Tablet</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">tailwind.config = {
+  theme: {
+    extend: {
+      colors: {
+        obsidian: '#0B1120',
+        panel: '#131C31',
+        'panel-border': '#1E293B',
+        cyan: '#22D3EE',
+        ok: '#10B981',
+        warn: '#F59E0B',
+        alert: '#EF4444',
+        text: '#F1F5F9',
+        'text-muted': '#94A3B8',
+      },
+      fontFamily: {
+        display: ['"Space Grotesk"', 'sans-serif'],
+        sans: ['Inter', 'sans-serif'],
+        mono: ['"JetBrains Mono"', 'monospace'],
+      },
+    },
+  },
+};
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500&amp;family=Space+Grotesk:wght@600;700&amp;display=swap" rel="stylesheet">
+</head>
+<body class="bg-obsidian text-text font-sans antialiased p-6">
+  <div class="flex flex-col gap-6">
+    <header class="flex justify-between items-center border-b border-panel-border pb-3">
+      <span class="font-display font-bold text-base text-cyan">NEXUS ADMIN</span>
+      <span class="font-mono text-xs text-ok">İSTANBUL-01 ●</span>
+    </header>
+
+    <div class="grid grid-cols-3 gap-3">
+      <div class="p-4 rounded-2xl bg-panel border border-panel-border"><div class="font-mono text-[10px] text-text-muted">İSTEK/SN</div><div class="font-mono text-xl text-cyan mt-1">148.920</div></div>
+      <div class="p-4 rounded-2xl bg-panel border border-panel-border"><div class="font-mono text-[10px] text-text-muted">CPU</div><div class="font-mono text-xl text-ok mt-1">%42,8</div></div>
+      <div class="p-4 rounded-2xl bg-panel border border-panel-border"><div class="font-mono text-[10px] text-text-muted">P99</div><div class="font-mono text-xl text-warn mt-1">14ms</div></div>
+    </div>
+
+    <div class="bg-panel border border-panel-border rounded-2xl p-5">
+      <div class="font-mono text-[10px] text-text-muted mb-2.5">24 DÜĞÜM SAĞLIK MATRİSİ</div>
+      <div class="grid grid-cols-12 gap-1.5">
+        <div class="h-5 rounded bg-ok"></div><div class="h-5 rounded bg-ok"></div><div class="h-5 rounded bg-cyan"></div><div class="h-5 rounded bg-ok"></div><div class="h-5 rounded bg-warn"></div><div class="h-5 rounded bg-ok"></div><div class="h-5 rounded bg-ok"></div><div class="h-5 rounded bg-cyan"></div><div class="h-5 rounded bg-ok"></div><div class="h-5 rounded bg-ok"></div><div class="h-5 rounded bg-ok"></div><div class="h-5 rounded bg-ok"></div>
+      </div>
+    </div>
+
+    <div class="bg-panel border border-panel-border rounded-2xl p-4 font-mono text-xs space-y-2">
+      <div class="text-[10px] text-cyan">SON OLAYLAR</div>
+      <div class="flex justify-between"><span>ist-edge-09 ölçeklendi (+4 pod)</span><span class="text-ok">BAŞARILI</span></div>
+      <div class="flex justify-between"><span>fra-db-02 gecikme artışı</span><span class="text-warn">32ms</span></div>
+    </div>
+
+    <footer class="flex justify-between font-mono text-[11px] text-text-muted border-t border-panel-border pt-3">
+      <span>NEXUS ADMIN</span><span>SERHAT SOLMAZ · CODEBYKHAOS®</span>
+    </footer>
+  </div>
+
+
+</body></html>

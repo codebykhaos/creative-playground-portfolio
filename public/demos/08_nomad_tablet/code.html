@@ -1,0 +1,67 @@
+<!DOCTYPE html><html lang="tr"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>08 — NOMAD | Tablet</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">tailwind.config = {
+  theme: {
+    extend: {
+      colors: {
+        atlas: '#FBF9F5',
+        'atlas-card': '#FFFFFF',
+        'atlas-sand': '#EFEAE0',
+        navy: '#192A3E',
+        compass: '#D15B3E',
+        sage: '#5D7A6E',
+        'ink-soft': '#646B73',
+      },
+      fontFamily: {
+        editorial: ['Newsreader', 'serif'],
+        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+        mono: ['"JetBrains Mono"', 'monospace'],
+      },
+    },
+  },
+};
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&amp;family=Newsreader:ital,opsz,wght@0,6..72,500;1,6..72,400&amp;family=Plus+Jakarta+Sans:wght@400;600&amp;display=swap" rel="stylesheet">
+</head>
+<body class="bg-atlas text-navy font-sans antialiased p-7">
+  <div class="flex flex-col gap-8">
+    <header class="flex justify-between items-center border-b border-atlas-sand pb-3">
+      <span class="font-editorial font-semibold text-xl">NOMAD</span>
+      <span class="font-mono text-xs text-compass">38.64°N · 34.82°E</span>
+    </header>
+
+    <section class="grid grid-cols-12 gap-6 items-center">
+      <div class="col-span-6">
+        <span class="font-mono text-[10px] text-compass uppercase">KEŞİF ROTASI 04</span>
+        <h1 class="font-editorial text-4xl leading-tight mt-2">Göreme&#39;den <span class="italic text-compass">Amalfi&#39;ye</span> İzler.</h1>
+        <p class="text-xs text-ink-soft mt-3">Masaya serilmiş Polaroid duraklar ve pusula notları.</p>
+      </div>
+      <div class="col-span-6 flex gap-3">
+        <div class="bg-atlas-card p-2 pb-4 shadow-md border border-atlas-sand -rotate-3 w-1/2">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrADHNNnRRh3GAOl1nImSAJvpxHQKrjVoftI73hY93YUc8hist0bDmUKb983b9nkTm6a2xn4nUtnFXo4s-mz1LCqrBc1SyWxtzOvCLQqa1h7m1MQoYy6c3B759F55N-PUOS_X8wV4JaojdWPZ88fbx32M0mphvQ8McUhmHob6FUKmEcFe7yy0gu6ISp9Dr1M2Eo6WcrYB4eFp0ojhnKPix6QJIHZ5Iz9yT-8-QkgCX5duEuyRwHA43d11xM" alt="Kapadokya" class="w-full h-32 object-cover">
+          <div class="pt-2 font-editorial text-sm">Kapadokya</div>
+        </div>
+        <div class="bg-atlas-card p-2 pb-4 shadow-md border border-atlas-sand rotate-3 w-1/2 mt-4">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrCcjnXac7glpBUbY8k7bKINlRLD5J-YtWwxfe--Auh-GwcJfvZ4wltKpkDmU_Py8mIH9TtRzr90Y39YLggMIOekrkcHT8JekyuDaszUIYvQrqkzOSd1G3u9Sm1YnvVvHQIA7X90ZWo1uDum1YqqUax-HicYL0F3HMg5ljL8p9pDaZyKv1s-0Y23D9VdJAvbbWEHIW2EimDOfK7ELH8F3tGw0X5yQe8FIc1Q38rh6ZDtri_JeZQ" alt="Amalfi" class="w-full h-32 object-cover">
+          <div class="pt-2 font-editorial text-sm">Amalfi Kıyısı</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="bg-atlas-card rounded-3xl p-6 border border-atlas-sand space-y-3 text-xs">
+      <div class="font-mono text-[10px] text-compass uppercase">GÜNLÜK ROTA AKIŞI</div>
+      <div class="flex justify-between pb-2 border-b border-atlas-sand"><span><strong class="font-mono text-compass mr-3">06:15</strong>Aşk Vadisi Balon Uçuşu</span><span class="text-sage">Onaylı</span></div>
+      <div class="flex justify-between pb-2 border-b border-atlas-sand"><span><strong class="font-mono text-compass mr-3">11:30</strong>Uçhisar Kil Atölyesi</span><span class="text-ink-soft">2 Saat</span></div>
+      <div class="flex justify-between"><span><strong class="font-mono text-compass mr-3">18:45</strong>Kızılçukur Gün Batımı</span><span class="text-ink-soft">4.8 km</span></div>
+    </section>
+
+    <footer class="flex justify-between font-mono text-[11px] text-ink-soft border-t border-atlas-sand pt-3">
+      <span>NOMAD</span><span>SERHAT SOLMAZ · CODEBYKHAOS®</span>
+    </footer>
+  </div>
+
+
+</body></html>

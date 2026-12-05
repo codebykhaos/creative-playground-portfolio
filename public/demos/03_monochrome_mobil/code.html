@@ -1,0 +1,62 @@
+<!DOCTYPE html><html lang="tr"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>03 — MONOCHROME | Mobil Poster</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">tailwind.config = {
+  theme: {
+    extend: {
+      colors: {
+        paper: '#FFFFFF',
+        ink: '#0A0A0A',
+        'ink-muted': '#737373',
+        'surface-gray': '#F4F4F4',
+        'line-gray': '#E2E2E2',
+        signal: '#E12D1B',
+      },
+      fontFamily: {
+        display: ['"Instrument Serif"', 'serif'],
+        sans: ['Inter', 'sans-serif'],
+        mono: ['"IBM Plex Mono"', 'monospace'],
+      },
+    },
+  },
+};
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&amp;family=Instrument+Serif:ital@0;1&amp;family=Inter:wght@400;600;800&amp;display=swap" rel="stylesheet">
+</head>
+<body class="bg-paper text-ink font-sans antialiased p-5">
+  <div class="flex flex-col gap-6">
+    <header class="flex justify-between items-center border-b-2 border-ink pb-3">
+      <span class="font-mono text-[11px] font-bold">MONOCHROME</span>
+      <span class="font-mono text-[11px] text-signal">SERHAT SOLMAZ</span>
+    </header>
+
+    <section>
+      <div class="font-mono text-[10px] text-ink-muted uppercase tracking-widest mb-2">ÜRÜN TASARIMCISI</div>
+      <h1 class="text-4xl font-extrabold leading-[0.9] tracking-tighter uppercase">
+        GEREKSİZİ <span class="font-display italic font-normal text-signal lowercase text-5xl">eksilt,</span><br>KESKİNLEŞTİR.
+      </h1>
+      <div class="mt-4 border-2 border-ink p-1.5 shadow-[5px_5px_0px_#E12D1B]">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrAbaUHjpD0y4dNyeOMIawny5mtakcAaAQeA0S8eC6bZwo70bTnGMpKTTEqsi5tdcPkXqsXW1p6XvT8-z4s61WAD17CNkUN-UqEvpL_8-QdMTFa-AlYR5zRmpoB92HEH4H4bvyMXf2hZoBcbQP3URadNsfy3VlpgHmsWCRjbNtunV6MdsMoD4kqAfsO4mAfFZQiPGow2KaUOVpEvCuYZQvIcjIvtLjOzH5wxmd7laUqPIWvVL4T-opTK3yekDzg" alt="Serhat Solmaz" class="w-full h-44 object-cover grayscale">
+      </div>
+    </section>
+
+    <section class="border-t-2 border-ink">
+      <div class="py-3 border-b border-line-gray"><span class="font-mono text-[11px] text-signal mr-2">01</span><strong class="text-sm">Northstar Telemetri</strong><p class="text-[11px] text-ink-muted mt-1">Otonom uzamsal zekâ kokpiti.</p></div>
+      <div class="py-3 border-b border-line-gray"><span class="font-mono text-[11px] text-signal mr-2">02</span><strong class="text-sm">Soundwave DAW</strong><p class="text-[11px] text-ink-muted mt-1">Düşük gecikmeli ses miksaj stüdyosu.</p></div>
+      <div class="py-3 border-b border-line-gray"><span class="font-mono text-[11px] text-signal mr-2">03</span><strong class="text-sm">Ledger Pro</strong><p class="text-[11px] text-ink-muted mt-1">İsviçre ızgaralı mali denetim sistemi.</p></div>
+    </section>
+
+    <div class="grid grid-cols-2 gap-2 font-mono text-[11px]">
+      <div class="p-3 border border-ink">Tasarım Sistemleri</div>
+      <div class="p-3 border border-ink bg-ink text-paper">Ön Yüz Mimarisi</div>
+    </div>
+
+    <footer class="pt-3 border-t border-line-gray text-center font-mono text-[10px] text-ink-muted">
+      CODEBYKHAOS® · 2026 Q2 MÜSAİT ●
+    </footer>
+  </div>
+
+
+</body></html>

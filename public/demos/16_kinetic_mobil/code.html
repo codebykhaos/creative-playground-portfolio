@@ -1,0 +1,52 @@
+<!DOCTYPE html><html lang="tr"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>16 — KINETIC | Mobil</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">tailwind.config = {
+  theme: {
+    extend: {
+      colors: {
+        obsidian: '#09090B',
+        titanium: '#18181B',
+        copper: '#EA580C',
+        chrome: '#FAFAFA',
+        'chrome-muted': '#A1A1AA',
+        'line-dark': '#27272A',
+      },
+      fontFamily: {
+        display: ['Syne', 'sans-serif'],
+        sans: ['Inter', 'sans-serif'],
+        mono: ['"JetBrains Mono"', 'monospace'],
+      },
+    },
+  },
+};
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500&amp;family=Syne:wght@700;800&amp;display=swap" rel="stylesheet">
+</head>
+<body class="bg-obsidian text-chrome font-sans antialiased p-5">
+  <div class="flex flex-col gap-5">
+    <header class="flex justify-between items-center border-b border-line-dark pb-3">
+      <span class="font-display font-extrabold text-base tracking-widest">KINETIC</span>
+      <span class="font-mono text-[10px] text-copper">₺12.900</span>
+    </header>
+
+    <h1 class="font-display font-extrabold text-3xl leading-[0.96]">SAF MEKANİK DENGE.</h1>
+
+    <div class="rounded-2xl overflow-hidden border border-line-dark bg-titanium">
+      <img src="https://lh3.googleusercontent.com/aida/ALJJyrB9k5SJ09evoHCwxC3H-WP6lT7O_9eniF8S75bRY9kEey_1vHJI2zYVpkwSptwO1JqMFCFB1fF3X9bBYhUMzGGwrgeTt1Uc4Lo2_Dn9PON27whZhgJinEYjQu1zS9rAxydVhK3f8PkstVzynIDCv5rkV1R5I8jIZJOIUsjCe7DmXHHDLA06_7gLcXR569xzDM62-uMI8oCf2zIcg_92HROcjnx88NH7HwYDMWgU59Xxa4BrT-0Sa1Dp" alt="KINETIC" class="w-full h-44 object-cover">
+      <div class="p-3 flex justify-between font-mono text-[10px] text-copper"><span>0.1ms Hall-Effect</span><span>8000 Hz</span></div>
+    </div>
+
+    <div class="p-4 rounded-2xl bg-titanium border border-line-dark font-mono text-[11px] space-y-1.5">
+      <div class="flex justify-between"><span class="text-chrome-muted">Gövde</span><span>Grade-5 Titanyum</span></div>
+      <div class="flex justify-between"><span class="text-chrome-muted">Pil</span><span>320 Saat</span></div>
+    </div>
+
+    <button class="w-full py-3 rounded-xl bg-copper text-chrome font-mono text-xs font-bold">Ön Sipariş Ver</button>
+    <footer class="text-center font-mono text-[10px] text-chrome-muted">SERHAT SOLMAZ · CODEBYKHAOS®</footer>
+  </div>
+
+
+</body></html>

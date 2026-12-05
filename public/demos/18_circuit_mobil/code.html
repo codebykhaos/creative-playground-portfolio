@@ -1,0 +1,54 @@
+<!DOCTYPE html><html lang="tr"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>18 — CIRCUIT | Mobil</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">tailwind.config = {
+  theme: {
+    extend: {
+      colors: {
+        gridbg: '#F8FAFC',
+        surface: '#FFFFFF',
+        midnight: '#0F172A',
+        cobalt: '#2563EB',
+        mint: '#10B981',
+        'ink-muted': '#64748B',
+        line: '#E2E8F0',
+      },
+      fontFamily: {
+        display: ['"Space Grotesk"', 'sans-serif'],
+        sans: ['Inter', 'sans-serif'],
+        mono: ['"JetBrains Mono"', 'monospace'],
+      },
+    },
+  },
+};
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500&amp;family=Space+Grotesk:wght@700&amp;display=swap" rel="stylesheet">
+</head>
+<body class="bg-midnight text-surface font-sans antialiased p-5">
+  <div class="flex flex-col gap-5">
+    <header class="flex justify-between items-center border-b border-surface/15 pb-3">
+      <span class="font-display font-bold text-base">CIRCUIT</span>
+      <span class="font-mono text-[10px] text-mint">CANLI ●</span>
+    </header>
+
+    <h1 class="font-display font-bold text-3xl leading-tight">Servislerini <span class="text-cobalt">Canlı</span> Devrede Birleştir.</h1>
+
+    <div class="bg-surface text-midnight rounded-2xl p-4 space-y-2.5">
+      <div class="font-mono text-[10px] text-cobalt font-semibold">14 GÜN ÜCRETSİZ</div>
+      <input type="email" placeholder="E-posta adresiniz" class="w-full rounded-lg border-line text-xs py-2 px-3">
+      <button class="w-full py-2.5 rounded-lg bg-cobalt text-surface font-semibold text-xs">Devreyi Başlat</button>
+    </div>
+
+    <div class="p-4 rounded-2xl bg-surface/5 border border-surface/15 text-xs space-y-1.5">
+      <div class="font-mono text-[10px] text-cobalt">ENTEGRASYONLAR</div>
+      <div>• Webhook &amp; GraphQL Tetikleyici</div>
+      <div>• Otomatik PDF Fatura &amp; Slack</div>
+    </div>
+
+    <footer class="text-center font-mono text-[10px] text-surface/50">SERHAT SOLMAZ · CODEBYKHAOS®</footer>
+  </div>
+
+
+</body></html>

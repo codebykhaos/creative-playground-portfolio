@@ -1,0 +1,56 @@
+<!DOCTYPE html><html lang="tr"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>19 — HORIZON | Tablet</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">tailwind.config = {
+  theme: {
+    extend: {
+      colors: {
+        mist: '#F4F6F8',
+        fjord: '#1B3142',
+        amber: '#D97706',
+        paper: '#FFFFFF',
+        'ink-muted': '#5B6B7A',
+      },
+      fontFamily: {
+        editorial: ['"Cormorant Garamond"', 'serif'],
+        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+      },
+    },
+  },
+};
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,400&amp;family=Plus+Jakarta+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet">
+</head>
+<body class="bg-fjord text-paper font-sans antialiased p-7">
+  <div class="flex flex-col gap-7">
+    <header class="flex justify-between items-center">
+      <span class="font-editorial text-xl tracking-[0.22em]">HORIZON</span>
+      <span class="text-xs text-paper/60">68.20°N · LOFOTEN</span>
+    </header>
+
+    <div class="relative rounded-3xl overflow-hidden border border-paper/15 h-80">
+      <img src="https://lh3.googleusercontent.com/aida/ALJJyrD-p91bynjruBbCukdBqT8mxF5PB9M6NhnR8lJLS4FcX4vUK1VZAPFxQsnEzm30cagbOxaKioyxfQo-5u2p75-VEVAj-BDqa58c_kF_xIuvYUeXl031tfVgox-Tp_nr4-qiyMseM67NxSzcy0vdzattJTQHz_rUMUDSqQ8OwtYFfkoW2CGcfQltEav_Vcj_XQZv7BWYGUrapsPho1gTQm3uCa4DoHKteZVWTeSkCkgYvau-F8VITA" alt="Lofoten" class="w-full h-full object-cover">
+      <div class="absolute inset-0 bg-gradient-to-t from-fjord via-transparent to-transparent"></div>
+      <div class="absolute bottom-5 left-6"><div class="text-[10px] text-amber uppercase">LOFOTEN SEÇKİSİ</div><h1 class="font-editorial text-4xl">Suyun Kıyısında <span class="italic">Sessiz</span> Bir Ufuk.</h1></div>
+    </div>
+
+    <div class="bg-paper text-fjord rounded-2xl p-4 flex justify-between items-center">
+      <div><div class="text-[10px] text-ink-muted">LOFOTEN SEDİR KABİN</div><div class="font-editorial text-lg font-semibold">14–18 Aralık · €1.680</div></div>
+      <button class="px-4 py-2 rounded-xl bg-amber text-paper text-xs font-semibold">Yolculuğu Başlat</button>
+    </div>
+
+    <div class="grid grid-cols-3 gap-3 text-xs">
+      <div class="p-4 rounded-2xl bg-paper/5 border border-paper/15"><div class="text-[10px] text-amber">01</div><div class="font-editorial text-lg mt-1">Sedir Kabin</div></div>
+      <div class="p-4 rounded-2xl bg-paper/5 border border-paper/15"><div class="text-[10px] text-amber">02</div><div class="font-editorial text-lg mt-1">Arktik Sofra</div></div>
+      <div class="p-4 rounded-2xl bg-paper/5 border border-paper/15"><div class="text-[10px] text-amber">03</div><div class="font-editorial text-lg mt-1">Fiyort Kayağı</div></div>
+    </div>
+
+    <footer class="flex justify-between text-[11px] text-paper/50 border-t border-paper/15 pt-3">
+      <span>HORIZON</span><span>SERHAT SOLMAZ · CODEBYKHAOS®</span>
+    </footer>
+  </div>
+
+
+</body></html>

@@ -1,0 +1,71 @@
+<!DOCTYPE html><html lang="tr"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>07 — MONEYFLOW | Tablet Kasa</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">tailwind.config = {
+  theme: {
+    extend: {
+      colors: {
+        ivory: '#F8F7F4',
+        card: '#FFFFFF',
+        emerald: '#0B3B2E',
+        'emerald-light': '#135744',
+        gold: '#C59B43',
+        ink: '#141A18',
+        'ink-muted': '#64706C',
+        'line-soft': '#E6E4DE',
+        danger: '#C2410C',
+      },
+      fontFamily: {
+        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+        mono: ['"DM Mono"', 'monospace'],
+      },
+    },
+  },
+};
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&amp;family=Plus+Jakarta+Sans:wght@400;600;700&amp;display=swap" rel="stylesheet">
+</head>
+<body class="bg-ivory text-ink font-sans antialiased p-7">
+  <div class="flex flex-col gap-8">
+    <header class="flex justify-between items-center border-b border-line-soft pb-3">
+      <span class="font-bold text-lg">MONEYFLOW</span>
+      <span class="font-mono text-xs text-emerald font-semibold">SERHAT SOLMAZ</span>
+    </header>
+
+    <section class="grid grid-cols-12 gap-6 items-center">
+      <div class="col-span-6 rounded-3xl bg-emerald text-ivory p-6 shadow-xl flex flex-col justify-between h-48 border border-gold/40">
+        <div class="flex justify-between font-mono text-xs text-gold"><span>ANA HESAP · METAL</span><span>•••• 4829</span></div>
+        <div><div class="text-xs text-ivory/70">Kullanılabilir Bakiye</div><div class="font-mono text-3xl font-medium mt-1">₺184.420,50</div></div>
+        <div class="font-mono text-xs text-gold">BİRİKİM KASASI: ₺92.000,00</div>
+      </div>
+      <div class="col-span-6 bg-card rounded-3xl p-6 border border-line-soft">
+        <div class="font-mono text-xs text-emerald">AYLIK TASARRUF GÜCÜ</div>
+        <div class="font-mono text-2xl font-bold text-emerald mt-1">+₺28.500 / ay</div>
+        <div class="flex justify-between font-mono text-xs text-ink-muted mt-4 pt-3 border-t border-line-soft">
+          <span>Gelir: ₺92.500</span><span>Gider: ₺38.140</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="grid grid-cols-2 gap-6">
+      <div class="bg-card rounded-3xl p-5 border border-line-soft space-y-3 text-xs">
+        <div class="font-mono text-[10px] text-emerald uppercase">BÜTÇE LİMİTLERİ</div>
+        <div><div class="flex justify-between mb-1"><span>Konut &amp; Ofis</span><span class="font-mono">%92</span></div><div class="h-1.5 rounded-full bg-ivory"><div class="h-1.5 rounded-full bg-emerald w-[92%]"></div></div></div>
+        <div><div class="flex justify-between mb-1"><span>Gastronomi</span><span class="font-mono">%74</span></div><div class="h-1.5 rounded-full bg-ivory"><div class="h-1.5 rounded-full bg-gold w-[74%]"></div></div></div>
+      </div>
+      <div class="bg-card rounded-3xl p-5 border border-line-soft text-xs space-y-2.5">
+        <div class="font-mono text-[10px] text-emerald uppercase">SON İŞLEMLER</div>
+        <div class="flex justify-between"><span>Danışmanlık #412</span><span class="font-mono text-emerald">+₺48.500</span></div>
+        <div class="flex justify-between"><span>Petra Roasting</span><span class="font-mono">-₺480</span></div>
+      </div>
+    </section>
+
+    <footer class="flex justify-between font-mono text-[11px] text-ink-muted border-t border-line-soft pt-3">
+      <span>MONEYFLOW</span><span>CODEBYKHAOS®</span>
+    </footer>
+  </div>
+
+
+</body></html>

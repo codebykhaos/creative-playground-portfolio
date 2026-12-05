@@ -1,0 +1,92 @@
+<!DOCTYPE html><html lang="tr"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>01 — NORTHSTAR | Mobil Kokpit</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">tailwind.config = {
+  theme: {
+    extend: {
+      colors: {
+        void: '#040914',
+        surface: '#081124',
+        'surface-elevated': '#0F1C38',
+        'surface-card': '#132347',
+        ice: '#7DD3FC',
+        'ice-dim': '#38BDF8',
+        silver: '#CBD5E1',
+        'silver-muted': '#64748B',
+        'on-void': '#F8FAFC',
+        'border-subtle': 'rgba(125, 211, 252, 0.16)',
+      },
+      fontFamily: {
+        headline: ['Syne', 'sans-serif'],
+        body: ['Plus Jakarta Sans', 'sans-serif'],
+        mono: ['JetBrains Mono', 'monospace'],
+      },
+    },
+  },
+};
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&amp;family=Plus+Jakarta+Sans:wght@400;500;600&amp;family=Syne:wght@700;800&amp;display=swap" rel="stylesheet">
+</head>
+<body class="bg-void text-on-void font-body antialiased p-4">
+  <div class="border border-ice/20 rounded-3xl p-4 flex flex-col gap-5">
+    <header class="flex items-center justify-between border-b border-ice/15 pb-3">
+      <div class="flex items-center gap-2">
+        <span class="w-2 h-2 rounded-full bg-ice animate-ping"></span>
+        <span class="font-headline font-extrabold tracking-[0.18em] text-sm">NORTHSTAR</span>
+      </div>
+      <span class="font-mono text-[10px] text-ice border border-ice/25 px-2 py-0.5 rounded">0.42ms ●</span>
+    </header>
+
+    <section class="text-center py-4">
+      <span class="font-mono text-[10px] tracking-[0.24em] text-ice uppercase">OTONOM UZAMSAL ZEKÂ</span>
+      <h1 class="font-headline font-extrabold text-3xl leading-[1.02] mt-2">Yörüngeyle<br>Düşünen Çekirdek.</h1>
+      <p class="text-xs text-silver mt-2">Milisaniye hızında karar vektörleri üreten uzamsal yapay zekâ kokpiti.</p>
+    </section>
+
+    <div class="rounded-2xl overflow-hidden border border-ice/25 bg-surface">
+      <img src="https://lh3.googleusercontent.com/aida/ALJJyrAUc5e34njSk0B1uJ8nU8UpDskuR4qsykY6tec3cYUtc4aXJJAzuPYyy67HW2UplvCaRF0ksxyo4cFKWn7EPW2UsnvLOhchccD_ybxjpzbfgBkugIhmw02XaX_Jrly-IRb57Gx2Vt9TNCPoHYesgBv4GTNW6NBrWJgx-uRT27gZsJPnL0RfaIqqrpMFJGexNpjevAFhRzcPpBwDXLpCfAWYFcs2zhZT28uw0gZKcPS7WMO4f7ex8YLJ" alt="Yıldız Haritası" class="w-full h-40 object-cover">
+      <div class="p-3 flex justify-between font-mono text-[10px] text-ice">
+        <span>TARAMA #8492</span><span>KUZEY KUTBU MATRİSİ</span>
+      </div>
+    </div>
+
+    <div class="p-4 rounded-2xl bg-surface/80 border border-ice/20">
+      <div class="font-mono text-[10px] text-ice mb-2">KATMAN SEÇİMİ</div>
+      <div class="grid grid-cols-3 gap-1.5 font-mono text-[10px]">
+        <button onclick="mOrb(&#39;420 Gbps · %0.002&#39;)" class="py-2 rounded-lg bg-ice text-void font-bold">Yörünge</button>
+        <button onclick="mOrb(&#39;1.8 PFLOPS · %99.94&#39;)" class="py-2 rounded-lg bg-void/70 text-silver">Nöral</button>
+        <button onclick="mOrb(&#39;0.11 ms · QKD-512&#39;)" class="py-2 rounded-lg bg-void/70 text-silver">Kuantum</button>
+      </div>
+      <div id="m-orb" class="font-mono text-[11px] text-ice mt-2.5 text-center">420 Gbps · %0.002</div>
+    </div>
+
+    <div class="p-4 rounded-2xl bg-surface/75 border border-ice/20 space-y-2 font-mono text-[11px]">
+      <div class="text-[10px] text-silver-muted uppercase">CANLI DÜĞÜMLER</div>
+      <div class="flex justify-between py-1 border-b border-ice/10"><span>NS-ALPHA-01</span><span class="text-ice">0.38ms ●</span></div>
+      <div class="flex justify-between py-1 border-b border-ice/10"><span>NS-BETA-04</span><span class="text-ice">0.42ms ●</span></div>
+      <div class="flex justify-between py-1"><span>NS-GAMMA-09</span><span class="text-ice">0.51ms ●</span></div>
+    </div>
+
+    <div class="grid grid-cols-2 gap-2.5 font-mono text-center">
+      <div class="p-3 rounded-xl bg-surface border border-ice/15">
+        <div class="text-[9px] text-silver-muted">ŞİFRELEME</div>
+        <div class="text-xs font-bold text-ice mt-0.5">QKD-512</div>
+      </div>
+      <div class="p-3 rounded-xl bg-surface border border-ice/15">
+        <div class="text-[9px] text-silver-muted">KESİNTİSİZLİK</div>
+        <div class="text-xs font-bold mt-0.5">%99.998</div>
+      </div>
+    </div>
+
+    <footer class="pt-3 border-t border-ice/15 text-center font-mono text-[10px] text-silver">
+      SERHAT SOLMAZ · CODEBYKHAOS®
+    </footer>
+  </div>
+  <script>
+    function mOrb(s) { document.getElementById('m-orb').textContent = s; }
+  </script>
+
+
+</body></html>
