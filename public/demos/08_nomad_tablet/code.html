@@ -1,7 +1,7 @@
 <!DOCTYPE html><html lang="tr"><head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>08 — NOMAD | Tablet</title>
+  <title>08 | Responsive Tablet</title>
   <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
   <script id="tailwind-config">tailwind.config = {
   theme: {
@@ -25,43 +25,127 @@
 };
 </script>
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&amp;family=Newsreader:ital,opsz,wght@0,6..72,500;1,6..72,400&amp;family=Plus+Jakarta+Sans:wght@400;600&amp;display=swap" rel="stylesheet">
+  <style>
+    @keyframes flightDash { to { stroke-dashoffset: -44; } }
+    .flight-arc { stroke-dasharray: 6 5; animation: flightDash 2s linear infinite; }
+  </style>
+
+<style id="stitch-responsive-complete">*,*::before,*::after{box-sizing:border-box}html,body{width:100%;max-width:100%;overflow-x:hidden}img,svg,video,canvas{max-width:100%}table{max-width:100%}@media(max-width:1024px){body{font-size:14px}.gap-12{gap:2rem!important}.gap-10{gap:1.75rem!important}.gap-8{gap:1.5rem!important}.gap-6{gap:1rem!important}.p-8{padding:1.5rem!important}.px-8{padding-left:1.5rem!important;padding-right:1.5rem!important}.text-6xl{font-size:3.25rem!important}.text-5xl{font-size:2.8rem!important}}@media(max-width:767px){body{font-size:14px}body>div{width:100%;max-width:100%;overflow-x:hidden}main,header,footer{max-width:100%}[class*="grid-cols-"]{grid-template-columns:minmax(0,1fr)!important}[class*="col-span-"]{grid-column:1/-1!important}[class*="row-span-"]{grid-row:auto!important}aside{width:100%!important;max-width:100%;min-width:0;min-height:0}main{width:100%;min-width:0;padding:1rem!important}header,footer{flex-wrap:wrap;gap:.75rem}nav{max-width:100%;flex-wrap:wrap}.p-8,.p-6{padding:1rem!important}.p-5{padding:.875rem!important}.px-8,.px-6{padding-left:1rem!important;padding-right:1rem!important}.py-8{padding-top:1rem!important;padding-bottom:1rem!important}.gap-12{gap:1.5rem!important}.gap-10{gap:1.25rem!important}.gap-8{gap:1rem!important}.gap-6{gap:.875rem!important}.text-6xl{font-size:2.5rem!important}.text-5xl{font-size:2.25rem!important}.text-4xl{font-size:2rem!important}.text-3xl{font-size:1.65rem!important}svg{height:auto;max-height:100vw}table{display:block;overflow-x:auto;white-space:nowrap}input,select,textarea,button{max-width:100%}}</style>
 </head>
-<body class="bg-atlas text-navy font-sans antialiased p-7">
-  <div class="flex flex-col gap-8">
-    <header class="flex justify-between items-center border-b border-atlas-sand pb-3">
-      <span class="font-editorial font-semibold text-xl">NOMAD</span>
-      <span class="font-mono text-xs text-compass">38.64°N · 34.82°E</span>
+<body class="bg-atlas text-navy font-sans antialiased">
+  <div class="flex flex-col gap-12 p-10 relative overflow-hidden">
+    <header class="flex items-center justify-between border-b border-atlas-sand pb-4">
+      <div class="flex items-center gap-3">
+        <span class="font-editorial font-semibold text-2xl">NOMAD</span>
+        <span class="font-mono text-[11px] px-2.5 py-0.5 rounded-full border border-compass text-compass">PASAPORT #TR-2026</span>
+      </div>
+      <div class="flex gap-2 font-mono text-xs">
+        <button onclick="setTrip(&#39;kapadokya&#39;)" id="tr-kapadokya" class="px-4 py-1.5 rounded-full bg-navy text-atlas font-semibold">01 · Kapadokya</button>
+        <button onclick="setTrip(&#39;amalfi&#39;)" id="tr-amalfi" class="px-4 py-1.5 rounded-full bg-atlas-sand text-navy">02 · Amalfi Kıyısı</button>
+      </div>
+      <div id="trip-coord" class="font-mono text-xs text-ink-soft">38.64°N · 34.82°E</div>
     </header>
 
-    <section class="grid grid-cols-12 gap-6 items-center">
-      <div class="col-span-6">
-        <span class="font-mono text-[10px] text-compass uppercase">KEŞİF ROTASI 04</span>
-        <h1 class="font-editorial text-4xl leading-tight mt-2">Göreme&#39;den <span class="italic text-compass">Amalfi&#39;ye</span> İzler.</h1>
-        <p class="text-xs text-ink-soft mt-3">Masaya serilmiş Polaroid duraklar ve pusula notları.</p>
-      </div>
-      <div class="col-span-6 flex gap-3">
-        <div class="bg-atlas-card p-2 pb-4 shadow-md border border-atlas-sand -rotate-3 w-1/2">
-          <img src="https://lh3.googleusercontent.com/aida/ALJJyrADHNNnRRh3GAOl1nImSAJvpxHQKrjVoftI73hY93YUc8hist0bDmUKb983b9nkTm6a2xn4nUtnFXo4s-mz1LCqrBc1SyWxtzOvCLQqa1h7m1MQoYy6c3B759F55N-PUOS_X8wV4JaojdWPZ88fbx32M0mphvQ8McUhmHob6FUKmEcFe7yy0gu6ISp9Dr1M2Eo6WcrYB4eFp0ojhnKPix6QJIHZ5Iz9yT-8-QkgCX5duEuyRwHA43d11xM" alt="Kapadokya" class="w-full h-32 object-cover">
-          <div class="pt-2 font-editorial text-sm">Kapadokya</div>
+    <!-- Polaroid & Topographic Map Table -->
+    <section class="grid grid-cols-12 gap-8 items-center">
+      <div class="col-span-5 flex flex-col gap-5">
+        <span class="font-mono text-xs text-compass uppercase tracking-widest">KEŞİF ROTASI 04</span>
+        <h1 class="font-editorial text-6xl leading-[0.98]">
+          Göreme&#39;den <span class="italic text-compass">Amalfi&#39;ye</span> İzler.
+        </h1>
+        <p class="text-sm text-ink-soft leading-relaxed">
+          Klasik liste yerine masaya serilmiş Polaroid duraklar, canlı uçuş yayları ve yerel pusula notları.
+        </p>
+        <div class="flex gap-3 pt-2">
+          <button onclick="rotateCompass()" class="px-6 py-3 rounded-full bg-navy text-atlas text-xs font-semibold">Pusula Yönünü Çevir ↻</button>
+          <span class="px-4 py-3 rounded-full bg-atlas-sand font-mono text-xs">42.8 KM · 4 GÜN</span>
         </div>
-        <div class="bg-atlas-card p-2 pb-4 shadow-md border border-atlas-sand rotate-3 w-1/2 mt-4">
-          <img src="https://lh3.googleusercontent.com/aida/ALJJyrCcjnXac7glpBUbY8k7bKINlRLD5J-YtWwxfe--Auh-GwcJfvZ4wltKpkDmU_Py8mIH9TtRzr90Y39YLggMIOekrkcHT8JekyuDaszUIYvQrqkzOSd1G3u9Sm1YnvVvHQIA7X90ZWo1uDum1YqqUax-HicYL0F3HMg5ljL8p9pDaZyKv1s-0Y23D9VdJAvbbWEHIW2EimDOfK7ELH8F3tGw0X5yQe8FIc1Q38rh6ZDtri_JeZQ" alt="Amalfi" class="w-full h-32 object-cover">
-          <div class="pt-2 font-editorial text-sm">Amalfi Kıyısı</div>
+      </div>
+
+      <div class="col-span-7 relative flex items-center justify-center min-h-[390px]">
+        <svg class="absolute inset-0 w-full h-full pointer-events-none" viewBox="0 0 600 400" fill="none">
+          <path d="M90 310 Q 290 60, 500 220" stroke="#D15B3E" stroke-width="2.5" class="flight-arc"></path>
+          <circle cx="90" cy="310" r="7" fill="#192A3E"></circle><circle cx="500" cy="220" r="7" fill="#D15B3E"></circle>
+        </svg>
+        <div class="bg-atlas-card p-3 pb-6 shadow-xl border border-atlas-sand -rotate-6 w-64 relative z-10 -mr-10">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrADHNNnRRh3GAOl1nImSAJvpxHQKrjVoftI73hY93YUc8hist0bDmUKb983b9nkTm6a2xn4nUtnFXo4s-mz1LCqrBc1SyWxtzOvCLQqa1h7m1MQoYy6c3B759F55N-PUOS_X8wV4JaojdWPZ88fbx32M0mphvQ8McUhmHob6FUKmEcFe7yy0gu6ISp9Dr1M2Eo6WcrYB4eFp0ojhnKPix6QJIHZ5Iz9yT-8-QkgCX5duEuyRwHA43d11xM" alt="Kapadokya" class="w-full h-48 object-cover">
+          <div class="pt-3 flex justify-between items-baseline"><span class="font-editorial text-lg">Kapadokya</span><span class="font-mono text-[10px] text-compass">06:30</span></div>
+        </div>
+        <div class="bg-atlas-card p-3 pb-6 shadow-xl border border-atlas-sand rotate-6 w-60 relative z-20 mt-20">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrCcjnXac7glpBUbY8k7bKINlRLD5J-YtWwxfe--Auh-GwcJfvZ4wltKpkDmU_Py8mIH9TtRzr90Y39YLggMIOekrkcHT8JekyuDaszUIYvQrqkzOSd1G3u9Sm1YnvVvHQIA7X90ZWo1uDum1YqqUax-HicYL0F3HMg5ljL8p9pDaZyKv1s-0Y23D9VdJAvbbWEHIW2EimDOfK7ELH8F3tGw0X5yQe8FIc1Q38rh6ZDtri_JeZQ" alt="Amalfi" class="w-full h-44 object-cover">
+          <div class="pt-3 flex justify-between items-baseline"><span class="font-editorial text-lg">Amalfi Kıyısı</span><span class="font-mono text-[10px] text-sage">17:15</span></div>
+        </div>
+        <div id="nm-compass" class="absolute top-4 right-8 w-20 h-20 rounded-full border-2 border-dashed border-compass text-compass flex items-center justify-center font-mono text-xs font-bold transition-transform duration-500">K · 38°</div>
+      </div>
+    </section>
+
+    <!-- Section 2: Day-by-Day Itinerary & Local Telemetry -->
+    <section class="grid grid-cols-12 gap-8 pt-6 border-t border-atlas-sand">
+      <div class="col-span-7 bg-atlas-card rounded-3xl p-7 border border-atlas-sand">
+        <div class="flex justify-between items-center mb-5">
+          <div>
+            <span class="font-mono text-[11px] text-compass uppercase">02 · GÜNLÜK ROTA AKIŞI</span>
+            <h2 id="trip-title" class="font-editorial text-3xl mt-0.5">Kapadokya · 1. Gün Programı</h2>
+          </div>
+          <span class="font-mono text-xs text-sage font-semibold">3 DURAK PLANLI</span>
+        </div>
+        <div id="trip-list" class="space-y-4 text-xs">
+          <div class="flex gap-4 items-start pb-3 border-b border-atlas-sand">
+            <span class="font-mono text-compass font-bold w-12">06:15</span>
+            <div><div class="font-semibold text-sm">Aşk Vadisi Gün Doğumu Uçuşu</div><p class="text-ink-soft mt-0.5">Sıcak hava balonu kalkışı ve vadi panoraması.</p></div>
+          </div>
+          <div class="flex gap-4 items-start pb-3 border-b border-atlas-sand">
+            <span class="font-mono text-compass font-bold w-12">11:30</span>
+            <div><div class="font-semibold text-sm">Uçhisar Kaya Oyma Atölyesi</div><p class="text-ink-soft mt-0.5">Avanos kırmızı kil çömlek deneyimi ve yerel kahve.</p></div>
+          </div>
+          <div class="flex gap-4 items-start">
+            <span class="font-mono text-compass font-bold w-12">18:45</span>
+            <div><div class="font-semibold text-sm">Kızılçukur Gün Batımı Yürüyüşü</div><p class="text-ink-soft mt-0.5">4.8 km kanyon patikası ve şömine akşam yemeği.</p></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-span-5 flex flex-col gap-5">
+        <div class="bg-atlas-card rounded-3xl p-6 border border-atlas-sand">
+          <span class="font-mono text-[11px] text-compass uppercase">03 · BÖLGE TELEMETRİSİ</span>
+          <div class="grid grid-cols-2 gap-4 mt-4">
+            <div class="p-3.5 rounded-2xl bg-atlas"><div class="font-mono text-[10px] text-ink-soft">GÜN DOĞUMU</div><div class="font-editorial text-xl mt-0.5">05:42</div></div>
+            <div class="p-3.5 rounded-2xl bg-atlas"><div class="font-mono text-[10px] text-ink-soft">HAVA DURUMU</div><div class="font-editorial text-xl mt-0.5">18°C Açık</div></div>
+            <div class="p-3.5 rounded-2xl bg-atlas"><div class="font-mono text-[10px] text-ink-soft">RÜZGAR</div><div class="font-editorial text-xl mt-0.5">6 knot KD</div></div>
+            <div class="p-3.5 rounded-2xl bg-atlas"><div class="font-mono text-[10px] text-ink-soft">RAKIM</div><div class="font-editorial text-xl mt-0.5">1.150 m</div></div>
+          </div>
+        </div>
+        <div class="bg-navy text-atlas rounded-3xl p-6">
+          <div class="font-mono text-[10px] text-compass uppercase mb-2">ÇANTA &amp; HAZIRLIK LİSTESİ</div>
+          <div class="space-y-1.5 text-xs">
+            <label class="flex items-center gap-2"><input type="checkbox" checked class="accent-compass rounded"> 35mm Analog Film &amp; Polaroid</label>
+            <label class="flex items-center gap-2"><input type="checkbox" checked class="accent-compass rounded"> Rüzgarlık &amp; Yürüyüş Botu</label>
+            <label class="flex items-center gap-2"><input type="checkbox" class="accent-compass rounded"> Çevrimdışı Topografik Harita</label>
+          </div>
         </div>
       </div>
     </section>
 
-    <section class="bg-atlas-card rounded-3xl p-6 border border-atlas-sand space-y-3 text-xs">
-      <div class="font-mono text-[10px] text-compass uppercase">GÜNLÜK ROTA AKIŞI</div>
-      <div class="flex justify-between pb-2 border-b border-atlas-sand"><span><strong class="font-mono text-compass mr-3">06:15</strong>Aşk Vadisi Balon Uçuşu</span><span class="text-sage">Onaylı</span></div>
-      <div class="flex justify-between pb-2 border-b border-atlas-sand"><span><strong class="font-mono text-compass mr-3">11:30</strong>Uçhisar Kil Atölyesi</span><span class="text-ink-soft">2 Saat</span></div>
-      <div class="flex justify-between"><span><strong class="font-mono text-compass mr-3">18:45</strong>Kızılçukur Gün Batımı</span><span class="text-ink-soft">4.8 km</span></div>
-    </section>
-
-    <footer class="flex justify-between font-mono text-[11px] text-ink-soft border-t border-atlas-sand pt-3">
-      <span>NOMAD</span><span>SERHAT SOLMAZ · CODEBYKHAOS®</span>
+    <footer class="flex justify-between font-mono text-xs text-ink-soft border-t border-atlas-sand pt-4">
+      <span>NOMAD · SEYAHAT ATLASI</span>
+      <span>SERHAT SOLMAZ · CODEBYKHAOS®</span>
     </footer>
   </div>
+  <script>
+    let deg = 0;
+    function rotateCompass() { deg += 45; document.getElementById('nm-compass').style.transform = 'rotate(' + deg + 'deg)'; }
+    const trips = {
+      kapadokya: { coord: '38.64°N · 34.82°E', title: 'Kapadokya · 1. Gün Programı' },
+      amalfi: { coord: '40.63°N · 14.60°E', title: 'Amalfi Kıyısı · 2. Gün Programı' }
+    };
+    function setTrip(k) {
+      document.getElementById('trip-coord').textContent = trips[k].coord;
+      document.getElementById('trip-title').textContent = trips[k].title;
+      ['kapadokya','amalfi'].forEach(id => {
+        document.getElementById('tr-' + id).className = id === k ? 'px-4 py-1.5 rounded-full bg-navy text-atlas font-semibold' : 'px-4 py-1.5 rounded-full bg-atlas-sand text-navy';
+      });
+    }
+  </script>
 
 
 </body></html>
