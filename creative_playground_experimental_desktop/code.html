@@ -986,17 +986,24 @@ document.addEventListener('DOMContentLoaded', function () {
 
   function setDevice(device) {
     currentDevice = device;
-    const widths = { desktop: '100%', tablet: '820px', mobile: '390px' };
-    frame.style.width = widths[device] || '100%';
-    frame.style.maxWidth = '100%';
-    frame.style.height = '100%';
+    const sizes = {
+      desktop: { width: '100%', height: '100%' },
+      tablet: { width: '768px', height: '1024px' },
+      mobile: { width: '390px', height: '844px' }
+    };
+    const size = sizes[device] || sizes.desktop;
+    frame.style.width = size.width;
+    frame.style.height = size.height;
+    frame.style.maxWidth = device === 'desktop' ? '100%' : 'none';
+    frame.style.maxHeight = 'none';
+    frame.style.minWidth = '0';
     frame.style.minHeight = '0';
-    frame.style.flex = '1 1 auto';
+    frame.style.flex = device === 'desktop' ? '1 1 auto' : '0 0 auto';
     frame.style.overflow = 'auto';
     frame.setAttribute('scrolling', 'yes');
     frame.style.margin = '0 auto';
     stage.style.display = 'flex';
-    stage.style.alignItems = 'stretch';
+    stage.style.alignItems = 'center';
     stage.style.justifyContent = 'center';
     stage.style.overflow = 'auto';
     deviceButtons.forEach(function (button) {
