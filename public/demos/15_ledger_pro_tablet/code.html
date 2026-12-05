@@ -1,7 +1,7 @@
 <!DOCTYPE html><html lang="tr"><head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>15 — LEDGER PRO | Tablet</title>
+  <title>15 | Responsive Tablet</title>
   <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
   <script id="tailwind-config">tailwind.config = {
   theme: {
@@ -25,39 +25,100 @@
 };
 </script>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&amp;family=Inter:wght@400;500;600&amp;family=Newsreader:opsz,wght@6..72,500;6..72,600&amp;display=swap" rel="stylesheet">
+
+<style id="stitch-responsive-complete">*,*::before,*::after{box-sizing:border-box}html,body{width:100%;max-width:100%;overflow-x:hidden}img,svg,video,canvas{max-width:100%}table{max-width:100%}@media(max-width:1024px){body{font-size:14px}.gap-12{gap:2rem!important}.gap-10{gap:1.75rem!important}.gap-8{gap:1.5rem!important}.gap-6{gap:1rem!important}.p-8{padding:1.5rem!important}.px-8{padding-left:1.5rem!important;padding-right:1.5rem!important}.text-6xl{font-size:3.25rem!important}.text-5xl{font-size:2.8rem!important}}@media(max-width:767px){body{font-size:14px}body>div{width:100%;max-width:100%;overflow-x:hidden}main,header,footer{max-width:100%}[class*="grid-cols-"]{grid-template-columns:minmax(0,1fr)!important}[class*="col-span-"]{grid-column:1/-1!important}[class*="row-span-"]{grid-row:auto!important}aside{width:100%!important;max-width:100%;min-width:0;min-height:0}main{width:100%;min-width:0;padding:1rem!important}header,footer{flex-wrap:wrap;gap:.75rem}nav{max-width:100%;flex-wrap:wrap}.p-8,.p-6{padding:1rem!important}.p-5{padding:.875rem!important}.px-8,.px-6{padding-left:1rem!important;padding-right:1rem!important}.py-8{padding-top:1rem!important;padding-bottom:1rem!important}.gap-12{gap:1.5rem!important}.gap-10{gap:1.25rem!important}.gap-8{gap:1rem!important}.gap-6{gap:.875rem!important}.text-6xl{font-size:2.5rem!important}.text-5xl{font-size:2.25rem!important}.text-4xl{font-size:2rem!important}.text-3xl{font-size:1.65rem!important}svg{height:auto;max-height:100vw}table{display:block;overflow-x:auto;white-space:nowrap}input,select,textarea,button{max-width:100%}}</style>
 </head>
-<body class="bg-ledger text-ink font-sans antialiased p-7">
-  <div class="flex flex-col gap-7">
-    <header class="border-y-2 border-ink py-3 flex justify-between items-center">
-      <span class="font-mono text-xs">2026-Q4</span>
-      <span class="font-serif text-3xl font-semibold">LEDGER PRO</span>
-      <span class="font-mono text-xs">MİZAN</span>
+<body class="bg-ledger text-ink font-sans antialiased">
+  <div class="flex flex-col gap-10 p-10 relative">
+    <!-- Swiss Broadsheet Masthead -->
+    <header class="border-y-2 border-ink py-4 flex items-center justify-between">
+      <div class="flex gap-2 font-mono text-xs">
+        <button onclick="setQ(&#39;Q4&#39;,&#39;₺14.82M&#39;,&#39;₺4.31M&#39;)" id="q4" class="px-3 py-1 bg-ink text-ledger font-bold">2026-Q4</button>
+        <button onclick="setQ(&#39;Q3&#39;,&#39;₺12.40M&#39;,&#39;₺3.65M&#39;)" id="q3" class="px-3 py-1 border border-rule text-ink-muted">2026-Q3</button>
+      </div>
+      <span class="font-serif text-4xl font-semibold tracking-tight">LEDGER PRO</span>
+      <span class="font-mono text-xs uppercase tracking-widest">KONSOLİDE MİZAN</span>
     </header>
 
-    <section class="grid grid-cols-2 border-b-2 border-ink pb-6 gap-6">
-      <div class="pr-6 border-r border-rule">
-        <span class="font-mono text-[10px] text-burgundy uppercase">DÖNEM NET CİROSU</span>
-        <div class="font-serif text-5xl font-semibold mt-2">₺14.82M</div>
-        <div class="mt-4 inline-block border-2 border-burgundy text-burgundy px-3 py-1 font-mono text-[10px] font-bold -rotate-3">DENETİM ONAYLI</div>
+    <!-- Section 1: Newspaper Vertical Columns -->
+    <section class="grid grid-cols-12 gap-0 border-b-2 border-ink">
+      <div class="col-span-5 pr-8 py-6 border-r border-rule flex flex-col justify-between relative">
+        <div>
+          <span class="font-mono text-xs text-burgundy uppercase tracking-widest">DÖNEM NET CİROSU</span>
+          <div id="q-rev" class="font-serif text-6xl font-semibold mt-3 tabular-nums">₺14.82M</div>
+          <p class="text-sm text-ink-muted mt-3 leading-relaxed">
+            Yurt içi yazılım lisans gelirleri ve yurt dışı danışmanlık ihracatı geçen yıla oranla %18,2 büyüme kaydetti.
+          </p>
+        </div>
+        <div class="self-end border-2 border-burgundy text-burgundy px-4 py-2 font-mono text-xs font-bold uppercase -rotate-6 tracking-widest mt-6">
+          DENETİM ONAYLI · 2026
+        </div>
       </div>
-      <div>
-        <span class="font-mono text-[10px] text-ink-muted uppercase">FAVÖK</span>
-        <div class="font-serif text-4xl font-semibold mt-2">₺4.31M</div>
-        <div class="font-mono text-xs text-sage mt-1">Marj: %29,1</div>
+
+      <div class="col-span-4 px-8 py-6 border-r border-rule flex flex-col justify-between">
+        <div>
+          <span class="font-mono text-xs text-ink-muted uppercase">FAALİYET KÂRI (FAVÖK)</span>
+          <div id="q-ebitda" class="font-serif text-5xl font-semibold mt-2 tabular-nums">₺4.31M</div>
+          <span class="font-mono text-xs text-sage mt-1 inline-block">Marj: %29,1</span>
+        </div>
+        <div class="pt-6 border-t border-rule">
+          <span class="font-mono text-xs text-ink-muted uppercase">VERGİ KARŞILIĞI</span>
+          <div class="font-serif text-3xl text-burgundy font-semibold mt-1 tabular-nums">₺948.300</div>
+        </div>
+      </div>
+
+      <div class="col-span-3 pl-8 py-6 flex flex-col justify-between font-mono text-xs">
+        <div class="flex flex-col gap-3.5">
+          <div class="text-ink-muted uppercase tracking-wider">HESAP DÖKÜMÜ</div>
+          <div class="flex justify-between border-b border-rule pb-2"><span>600.01 Lisans</span><span>₺9.42M</span></div>
+          <div class="flex justify-between border-b border-rule pb-2"><span>601.04 İhracat</span><span>₺5.40M</span></div>
+          <div class="flex justify-between border-b border-rule pb-2 text-burgundy"><span>770.12 Gider</span><span>-₺2.18M</span></div>
+          <div class="flex justify-between border-b border-rule pb-2"><span>102.01 Nakit</span><span>₺6.15M</span></div>
+        </div>
+        <div class="text-[10px] text-ink-muted mt-4">TAM MUTABAKAT SAĞLANDI</div>
       </div>
     </section>
 
-    <section class="font-mono text-xs space-y-2 border-b border-rule pb-5">
-      <div class="text-[10px] text-burgundy uppercase">HESAP DÖKÜMÜ</div>
-      <div class="flex justify-between py-1.5 border-b border-rule"><span>600 · Yurt İçi Lisans</span><span>₺9.42M</span></div>
-      <div class="flex justify-between py-1.5 border-b border-rule"><span>601 · İhracat</span><span>₺5.40M</span></div>
-      <div class="flex justify-between py-1.5 text-burgundy"><span>770 · Giderler</span><span>-₺2.18M</span></div>
+    <!-- Section 2: Full P&L Account Ledger Table & Audit Sign-off -->
+    <section class="grid grid-cols-12 gap-8 border-b-2 border-ink pb-8">
+      <div class="col-span-8 pr-6 border-r border-rule">
+        <div class="font-mono text-xs uppercase tracking-widest text-burgundy mb-4">02 · DETAYLI GELİR TABLOSU (BİNBİRİM ₺)</div>
+        <table class="w-full text-left font-mono text-xs">
+          <thead class="border-b-2 border-ink text-[10px] uppercase text-ink-muted">
+            <tr><th class="pb-2">Hesap Kodu</th><th class="pb-2">Kalem Açıklaması</th><th class="pb-2 text-right">2026-Q4</th><th class="pb-2 text-right">Değişim</th></tr>
+          </thead>
+          <tbody class="divide-y divide-rule tabular-nums">
+            <tr><td class="py-2.5">600</td><td>Yurt İçi Kurumsal Lisanslar</td><td class="text-right font-semibold">₺9.420.000</td><td class="text-right text-sage">+%16.4</td></tr>
+            <tr><td class="py-2.5">601</td><td>Yurt Dışı Danışmanlık İhracatı</td><td class="text-right font-semibold">₺5.400.000</td><td class="text-right text-sage">+%21.8</td></tr>
+            <tr><td class="py-2.5">622</td><td>Satılan Hizmet Maliyeti</td><td class="text-right text-burgundy">-₺3.120.000</td><td class="text-right text-ink-muted">+%4.1</td></tr>
+            <tr><td class="py-2.5">770</td><td>Genel Yönetim &amp; Bulut Giderleri</td><td class="text-right text-burgundy">-₺2.180.000</td><td class="text-right text-ink-muted">-%2.0</td></tr>
+            <tr class="font-bold border-t-2 border-ink"><td class="py-3">690</td><td>DÖNEM NET KÂRI (VERGİ SONRASI)</td><td class="text-right">₺3.361.700</td><td class="text-right text-sage">+%19.5</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="col-span-4 flex flex-col justify-between">
+        <div>
+          <div class="font-mono text-xs uppercase tracking-widest text-ink-muted mb-3">03 · DENETİM İMZALARI</div>
+          <div class="space-y-3 text-xs">
+            <div class="p-3 border border-rule"><div class="font-semibold">Bağımsız Denetçi Onayı</div><div class="font-mono text-[10px] text-ink-muted mt-0.5">KPMG-TR · Rapor #88412-B</div></div>
+            <div class="p-3 border border-rule"><div class="font-semibold">Yönetim Kurulu Tasdiki</div><div class="font-mono text-[10px] text-ink-muted mt-0.5">15 Aralık 2026 · Elektronik İmza</div></div>
+          </div>
+        </div>
+        <button onclick="this.textContent=&#39;MİZAN ONAYLANDI ✓&#39;" class="mt-4 w-full py-3 bg-ink text-ledger font-mono text-xs uppercase tracking-widest">Dönem Kapanışını Onayla</button>
+      </div>
     </section>
 
-    <footer class="flex justify-between font-mono text-[11px] text-ink-muted">
-      <span>LEDGER PRO</span><span>SERHAT SOLMAZ · CODEBYKHAOS®</span>
+    <footer class="flex justify-between font-mono text-xs text-ink-muted">
+      <span>LEDGER PRO · FİNANSAL YAYIN</span><span>SERHAT SOLMAZ · CODEBYKHAOS®</span>
     </footer>
   </div>
+  <script>
+    function setQ(q, rev, eb) {
+      document.getElementById('q-rev').textContent = rev;
+      document.getElementById('q-ebitda').textContent = eb;
+    }
+  </script>
 
 
 </body></html>
