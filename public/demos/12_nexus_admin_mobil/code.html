@@ -1,7 +1,7 @@
 <!DOCTYPE html><html lang="tr"><head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>12 — NEXUS ADMIN | Mobil</title>
+  <title>12 | Responsive Mobile</title>
   <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
   <script id="tailwind-config">tailwind.config = {
   theme: {
@@ -27,27 +27,98 @@
 };
 </script>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500&amp;family=Space+Grotesk:wght@600;700&amp;display=swap" rel="stylesheet">
+  <style>
+    @keyframes radarSweep { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+    .radar-arm { animation: radarSweep 6s linear infinite; transform-origin: 120px 120px; }
+  </style>
+
+<style id="stitch-responsive-complete">*,*::before,*::after{box-sizing:border-box}html,body{width:100%;max-width:100%;overflow-x:hidden}img,svg,video,canvas{max-width:100%}table{max-width:100%}@media(max-width:1024px){body{font-size:14px}.gap-12{gap:2rem!important}.gap-10{gap:1.75rem!important}.gap-8{gap:1.5rem!important}.gap-6{gap:1rem!important}.p-8{padding:1.5rem!important}.px-8{padding-left:1.5rem!important;padding-right:1.5rem!important}.text-6xl{font-size:3.25rem!important}.text-5xl{font-size:2.8rem!important}}@media(max-width:767px){body{font-size:14px}body>div{width:100%;max-width:100%;overflow-x:hidden}main,header,footer{max-width:100%}[class*="grid-cols-"]{grid-template-columns:minmax(0,1fr)!important}[class*="col-span-"]{grid-column:1/-1!important}[class*="row-span-"]{grid-row:auto!important}aside{width:100%!important;max-width:100%;min-width:0;min-height:0}main{width:100%;min-width:0;padding:1rem!important}header,footer{flex-wrap:wrap;gap:.75rem}nav{max-width:100%;flex-wrap:wrap}.p-8,.p-6{padding:1rem!important}.p-5{padding:.875rem!important}.px-8,.px-6{padding-left:1rem!important;padding-right:1rem!important}.py-8{padding-top:1rem!important;padding-bottom:1rem!important}.gap-12{gap:1.5rem!important}.gap-10{gap:1.25rem!important}.gap-8{gap:1rem!important}.gap-6{gap:.875rem!important}.text-6xl{font-size:2.5rem!important}.text-5xl{font-size:2.25rem!important}.text-4xl{font-size:2rem!important}.text-3xl{font-size:1.65rem!important}svg{height:auto;max-height:100vw}table{display:block;overflow-x:auto;white-space:nowrap}input,select,textarea,button{max-width:100%}}</style>
 </head>
-<body class="bg-obsidian text-text font-sans antialiased p-5">
-  <div class="flex flex-col gap-4">
-    <header class="flex justify-between items-center border-b border-panel-border pb-3">
-      <span class="font-display font-bold text-sm text-cyan">NEXUS ADMIN</span>
-      <span class="font-mono text-[10px] text-ok">İSTANBUL-01 ●</span>
+<body class="bg-obsidian text-text font-sans antialiased">
+  <div class="flex flex-col gap-10 p-8">
+    <header class="flex items-center justify-between border-b border-panel-border pb-4">
+      <div class="flex items-center gap-3">
+        <span class="w-2.5 h-2.5 rounded-full bg-ok animate-ping"></span>
+        <span class="font-display font-bold text-lg tracking-wider text-cyan">NEXUS ADMIN</span>
+      </div>
+      <div class="flex gap-2 font-mono text-xs">
+        <button onclick="setCluster(&#39;İSTANBUL-01&#39;,&#39;148.920&#39;,&#39;14ms&#39;)" id="cl-1" class="px-3.5 py-1.5 rounded-lg bg-cyan text-obsidian font-bold">İstanbul-01</button>
+        <button onclick="setCluster(&#39;FRANKFURT-02&#39;,&#39;212.400&#39;,&#39;9ms&#39;)" id="cl-2" class="px-3.5 py-1.5 rounded-lg bg-panel border border-panel-border text-text-muted">Frankfurt-02</button>
+      </div>
+      <span class="font-mono text-xs text-cyan">SERHAT SOLMAZ · CODEBYKHAOS®</span>
     </header>
 
-    <div class="grid grid-cols-2 gap-2.5">
-      <div class="p-3.5 rounded-2xl bg-panel border border-panel-border"><div class="font-mono text-[9px] text-text-muted">İSTEK/SN</div><div class="font-mono text-lg text-cyan">148.920</div></div>
-      <div class="p-3.5 rounded-2xl bg-panel border border-panel-border"><div class="font-mono text-[9px] text-text-muted">CPU YÜKÜ</div><div class="font-mono text-lg text-ok">%42,8</div></div>
-    </div>
+    <!-- Section 1: Radar Scope & Node Matrix -->
+    <section class="grid grid-cols-12 gap-8 items-center">
+      <div class="col-span-5 bg-panel border border-panel-border rounded-3xl p-6 flex flex-col items-center">
+        <svg class="w-60 h-60" viewBox="0 0 240 240" fill="none">
+          <circle cx="120" cy="120" r="105" stroke="#1E293B" stroke-width="1.5"></circle>
+          <circle cx="120" cy="120" r="70" stroke="#1E293B" stroke-width="1.5"></circle>
+          <circle cx="120" cy="120" r="35" stroke="#1E293B" stroke-width="1.5"></circle>
+          <line x1="120" y1="10" x2="120" y2="230" stroke="#1E293B"></line>
+          <line x1="10" y1="120" x2="230" y2="120" stroke="#1E293B"></line>
+          <line x1="120" y1="120" x2="210" y2="65" stroke="#22D3EE" stroke-width="2.5" class="radar-arm"></line>
+          <circle cx="165" cy="80" r="4" fill="#10B981"></circle><circle cx="80" cy="155" r="4" fill="#F59E0B"></circle><circle cx="150" cy="175" r="4" fill="#22D3EE"></circle>
+        </svg>
+        <div id="cl-info" class="font-mono text-xs text-cyan mt-3">İSTANBUL-01 TARANIYOR · P99: 14ms</div>
+      </div>
 
-    <div class="bg-panel border border-panel-border rounded-2xl p-4 font-mono text-[11px] space-y-2">
-      <div class="text-[10px] text-cyan">OLAY GÜNLÜĞÜ</div>
-      <div class="flex justify-between"><span>ist-edge-09</span><span class="text-ok">+4 POD ●</span></div>
-      <div class="flex justify-between"><span>fra-db-02</span><span class="text-warn">32ms</span></div>
-    </div>
+      <div class="col-span-7 flex flex-col gap-5">
+        <div class="grid grid-cols-3 gap-4">
+          <div class="p-5 rounded-2xl bg-panel border border-panel-border"><span class="font-mono text-[10px] text-text-muted">İSTEK / SN</span><div id="cl-rps" class="font-mono text-2xl text-cyan font-medium mt-1 tabular-nums">148.920</div></div>
+          <div class="p-5 rounded-2xl bg-panel border border-panel-border"><span class="font-mono text-[10px] text-text-muted">CPU YÜKÜ</span><div class="font-mono text-2xl text-ok font-medium mt-1 tabular-nums">%42,8</div></div>
+          <div class="p-5 rounded-2xl bg-panel border border-panel-border"><span class="font-mono text-[10px] text-text-muted">UYARILAR</span><div class="font-mono text-2xl text-warn font-medium mt-1 tabular-nums">2 AKTİF</div></div>
+        </div>
 
-    <footer class="text-center font-mono text-[10px] text-text-muted pt-2">SERHAT SOLMAZ · CODEBYKHAOS®</footer>
+        <div class="bg-panel border border-panel-border rounded-2xl p-5">
+          <div class="font-mono text-[11px] text-text-muted mb-3">DÜĞÜM SAĞLIK MATRİSİ (24 KÜME)</div>
+          <div class="grid grid-cols-12 gap-2">
+            <div class="h-6 rounded bg-ok"></div><div class="h-6 rounded bg-ok"></div><div class="h-6 rounded bg-ok"></div><div class="h-6 rounded bg-cyan"></div><div class="h-6 rounded bg-ok"></div><div class="h-6 rounded bg-ok"></div><div class="h-6 rounded bg-warn"></div><div class="h-6 rounded bg-ok"></div><div class="h-6 rounded bg-ok"></div><div class="h-6 rounded bg-ok"></div><div class="h-6 rounded bg-cyan"></div><div class="h-6 rounded bg-ok"></div>
+            <div class="h-6 rounded bg-ok"></div><div class="h-6 rounded bg-cyan"></div><div class="h-6 rounded bg-ok"></div><div class="h-6 rounded bg-ok"></div><div class="h-6 rounded bg-ok"></div><div class="h-6 rounded bg-warn"></div><div class="h-6 rounded bg-ok"></div><div class="h-6 rounded bg-ok"></div><div class="h-6 rounded bg-ok"></div><div class="h-6 rounded bg-cyan"></div><div class="h-6 rounded bg-ok"></div><div class="h-6 rounded bg-ok"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2: Incident Log Table & Throughput Curve -->
+    <section class="grid grid-cols-12 gap-6">
+      <div class="col-span-7 bg-panel border border-panel-border rounded-2xl p-6">
+        <div class="font-mono text-[11px] text-cyan uppercase mb-4">02 · CANLI OLAY VE ÖLÇEKLEME GÜNLÜĞÜ</div>
+        <table class="w-full text-left font-mono text-xs">
+          <thead class="text-text-muted border-b border-panel-border text-[10px] uppercase">
+            <tr><th class="pb-2">Zaman</th><th class="pb-2">Düğüm</th><th class="pb-2">Olay</th><th class="pb-2 text-right">Durum</th></tr>
+          </thead>
+          <tbody class="divide-y divide-panel-border">
+            <tr><td class="py-2.5 text-text-muted">14:32:10</td><td>ist-edge-09</td><td>Otomatik yatay ölçekleme (+4 pod)</td><td class="py-2.5 text-right text-ok">BAŞARILI</td></tr>
+            <tr><td class="py-2.5 text-text-muted">14:28:44</td><td>fra-db-02</td><td>Okuma replikası gecikme artışı (32ms)</td><td class="py-2.5 text-right text-warn">İZLENİYOR</td></tr>
+            <tr><td class="py-2.5 text-text-muted">14:15:02</td><td>ist-gw-01</td><td>TLS 1.3 sertifika yenilemesi</td><td class="py-2.5 text-right text-cyan">TAMAM</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="col-span-5 bg-panel border border-panel-border rounded-2xl p-6 flex flex-col justify-between">
+        <div>
+          <div class="font-mono text-[11px] text-ok uppercase mb-2">03 · BANT GENİŞLİĞİ AKIŞI</div>
+          <svg class="w-full h-28" viewBox="0 0 360 100" fill="none">
+            <path d="M0 75 Q 50 30, 100 55 T 200 35 T 300 45 L 360 20" stroke="#22D3EE" stroke-width="2.5"></path>
+          </svg>
+        </div>
+        <div class="flex justify-between font-mono text-xs text-text-muted border-t border-panel-border pt-3">
+          <span>Çıkış: 48.2 Gbps</span><span class="text-ok">Hata Oranı: %0.002</span>
+        </div>
+      </div>
+    </section>
+
+    <footer class="flex justify-between font-mono text-xs text-text-muted border-t border-panel-border pt-4">
+      <span>NEXUS ADMIN · RADAR KONSOLU</span><span>SERHAT SOLMAZ · CODEBYKHAOS®</span>
+    </footer>
   </div>
+  <script>
+    function setCluster(name, rps, p99) {
+      document.getElementById('cl-info').textContent = name + ' TARANIYOR · P99: ' + p99;
+      document.getElementById('cl-rps').textContent = rps;
+    }
+  </script>
 
 
 </body></html>
