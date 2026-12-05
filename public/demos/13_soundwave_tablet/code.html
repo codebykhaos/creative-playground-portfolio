@@ -1,7 +1,7 @@
 <!DOCTYPE html><html lang="tr"><head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>13 — SOUNDWAVE | Tablet</title>
+  <title>13 | Responsive Tablet</title>
   <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
   <script id="tailwind-config">tailwind.config = {
   theme: {
@@ -26,37 +26,114 @@
 };
 </script>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500&amp;family=Space+Grotesk:wght@700&amp;display=swap" rel="stylesheet">
+  <style>
+    @keyframes spinDisc { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+    @keyframes eqBar { 0%, 100% { transform: scaleY(0.3); } 50% { transform: scaleY(1); } }
+    .vinyl-spin { animation: spinDisc 8s linear infinite; }
+    .eq-anim { animation: eqBar 0.7s ease-in-out infinite; transform-origin: bottom; }
+  </style>
+
+<style id="stitch-responsive-complete">*,*::before,*::after{box-sizing:border-box}html,body{width:100%;max-width:100%;overflow-x:hidden}img,svg,video,canvas{max-width:100%}table{max-width:100%}@media(max-width:1024px){body{font-size:14px}.gap-12{gap:2rem!important}.gap-10{gap:1.75rem!important}.gap-8{gap:1.5rem!important}.gap-6{gap:1rem!important}.p-8{padding:1.5rem!important}.px-8{padding-left:1.5rem!important;padding-right:1.5rem!important}.text-6xl{font-size:3.25rem!important}.text-5xl{font-size:2.8rem!important}}@media(max-width:767px){body{font-size:14px}body>div{width:100%;max-width:100%;overflow-x:hidden}main,header,footer{max-width:100%}[class*="grid-cols-"]{grid-template-columns:minmax(0,1fr)!important}[class*="col-span-"]{grid-column:1/-1!important}[class*="row-span-"]{grid-row:auto!important}aside{width:100%!important;max-width:100%;min-width:0;min-height:0}main{width:100%;min-width:0;padding:1rem!important}header,footer{flex-wrap:wrap;gap:.75rem}nav{max-width:100%;flex-wrap:wrap}.p-8,.p-6{padding:1rem!important}.p-5{padding:.875rem!important}.px-8,.px-6{padding-left:1rem!important;padding-right:1rem!important}.py-8{padding-top:1rem!important;padding-bottom:1rem!important}.gap-12{gap:1.5rem!important}.gap-10{gap:1.25rem!important}.gap-8{gap:1rem!important}.gap-6{gap:.875rem!important}.text-6xl{font-size:2.5rem!important}.text-5xl{font-size:2.25rem!important}.text-4xl{font-size:2rem!important}.text-3xl{font-size:1.65rem!important}svg{height:auto;max-height:100vw}table{display:block;overflow-x:auto;white-space:nowrap}input,select,textarea,button{max-width:100%}}</style>
 </head>
-<body class="bg-rack text-ink font-sans antialiased p-6">
-  <div class="flex flex-col gap-6">
-    <header class="flex justify-between items-center border-b border-rack-border pb-3">
-      <span class="font-display font-bold text-lg text-pulse">SOUNDWAVE</span>
-      <span class="font-mono text-xs text-amber">124 BPM · 48 KHZ</span>
+<body class="bg-rack text-ink font-sans antialiased">
+  <div class="flex flex-col gap-10 p-8">
+    <header class="flex items-center justify-between border-b border-rack-border pb-4">
+      <span class="font-display font-bold text-xl tracking-widest text-pulse">SOUNDWAVE</span>
+      <div class="flex items-center gap-3 font-mono text-xs">
+        <span class="text-amber">GECE_FREKANSI_V3 · 124 BPM</span>
+        <button onclick="this.textContent=this.textContent===&#39;▶ ÇAL&#39;?&#39;⏸ DURAKLAT&#39;:&#39;▶ ÇAL&#39;" class="px-3.5 py-1 rounded-full bg-pulse text-ink font-bold">⏸ DURAKLAT</button>
+      </div>
+      <span class="font-mono text-xs text-ink-muted">SERHAT SOLMAZ · CODEBYKHAOS®</span>
     </header>
 
-    <section class="grid grid-cols-12 gap-5 items-center">
-      <div class="col-span-5 flex justify-center">
-        <div class="w-44 h-44 rounded-full bg-rack-panel border-4 border-rack-border flex items-center justify-center">
-          <div class="w-16 h-16 rounded-full bg-pulse flex items-center justify-center font-mono text-xs font-bold">124</div>
+    <!-- Section 1: Vinyl Jog-Wheel + Spectrum + Rotary Knobs -->
+    <section class="grid grid-cols-12 gap-8 items-center">
+      <div class="col-span-5 flex flex-col items-center justify-center">
+        <div class="w-72 h-72 rounded-full bg-rack-panel border-4 border-rack-border flex items-center justify-center relative shadow-2xl vinyl-spin">
+          <div class="w-56 h-56 rounded-full border border-ink/10 flex items-center justify-center">
+            <div class="w-36 h-36 rounded-full border border-ink/10 flex items-center justify-center">
+              <div class="w-20 h-20 rounded-full bg-pulse text-ink flex items-center justify-center font-mono text-xs font-bold">124</div>
+            </div>
+          </div>
         </div>
       </div>
-      <div class="col-span-7 bg-rack-panel border border-rack-border rounded-2xl p-4">
-        <div class="font-mono text-[10px] text-ink-muted mb-2">SPEKTRUM · -1.4 dBFS</div>
-        <div class="flex items-end gap-1.5 h-20">
-          <span class="flex-1 bg-pulse h-12 rounded-t"></span><span class="flex-1 bg-amber h-16 rounded-t"></span><span class="flex-1 bg-meter h-20 rounded-t"></span><span class="flex-1 bg-pulse h-14 rounded-t"></span>
+
+      <div class="col-span-7 flex flex-col gap-6">
+        <div class="bg-rack-panel border border-rack-border rounded-3xl p-6">
+          <div class="flex justify-between font-mono text-xs text-ink-muted mb-4">
+            <span>CANLI SPEKTRUM ANALİZÖRÜ</span><span class="text-meter">-1.4 dBFS</span>
+          </div>
+          <div class="flex items-end gap-2 h-28">
+            <span class="flex-1 bg-pulse rounded-t eq-anim h-16"></span>
+            <span class="flex-1 bg-pulse rounded-t eq-anim h-24" style="animation-delay:0.1s"></span>
+            <span class="flex-1 bg-amber rounded-t eq-anim h-20" style="animation-delay:0.2s"></span>
+            <span class="flex-1 bg-meter rounded-t eq-anim h-28" style="animation-delay:0.3s"></span>
+            <span class="flex-1 bg-meter rounded-t eq-anim h-22" style="animation-delay:0.15s"></span>
+            <span class="flex-1 bg-amber rounded-t eq-anim h-18" style="animation-delay:0.25s"></span>
+            <span class="flex-1 bg-pulse rounded-t eq-anim h-24" style="animation-delay:0.05s"></span>
+            <span class="flex-1 bg-meter rounded-t eq-anim h-14" style="animation-delay:0.35s"></span>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-3 gap-4">
+          <div class="bg-rack-panel border border-rack-border rounded-2xl p-4 flex flex-col items-center gap-2">
+            <div class="w-12 h-12 rounded-full bg-rack border-2 border-pulse flex items-center justify-center"><span class="w-1 h-4 bg-pulse -mt-3 rounded-full"></span></div>
+            <span class="font-mono text-[11px]">KESİM FREKANSI</span>
+          </div>
+          <div class="bg-rack-panel border border-rack-border rounded-2xl p-4 flex flex-col items-center gap-2">
+            <div class="w-12 h-12 rounded-full bg-rack border-2 border-amber flex items-center justify-center rotate-45"><span class="w-1 h-4 bg-amber -mt-3 rounded-full"></span></div>
+            <span class="font-mono text-[11px]">ANALOG DOYGUNLUK</span>
+          </div>
+          <div class="bg-rack-panel border border-rack-border rounded-2xl p-4 flex flex-col items-center gap-2">
+            <div class="w-12 h-12 rounded-full bg-rack border-2 border-meter flex items-center justify-center -rotate-45"><span class="w-1 h-4 bg-meter -mt-3 rounded-full"></span></div>
+            <span class="font-mono text-[11px]">ANA KAZANÇ</span>
+          </div>
         </div>
       </div>
     </section>
 
-    <section class="bg-rack-panel border border-rack-border rounded-2xl p-4 space-y-2 font-mono text-xs">
-      <div class="text-[10px] text-amber">KANAL MİKSERİ</div>
-      <div class="flex justify-between p-2.5 rounded-lg bg-rack"><span class="text-pulse">01 · ANALOG BAS</span><span class="text-meter">-2.1 dB</span></div>
-      <div class="flex justify-between p-2.5 rounded-lg bg-rack"><span class="text-amber">02 · TR-909 DAVUL</span><span class="text-meter">-0.8 dB</span></div>
-      <div class="flex justify-between p-2.5 rounded-lg bg-rack"><span class="text-meter">03 · PROPHET PAD</span><span class="text-meter">-4.5 dB</span></div>
+    <!-- Section 2: 4-Track DAW Arrangement Grid with Solo/Mute -->
+    <section class="bg-rack-panel border border-rack-border rounded-3xl p-6">
+      <div class="flex justify-between items-center mb-4">
+        <div>
+          <span class="font-mono text-[10px] text-amber uppercase">02 · ÇOK KANALLI ARANJMAN</span>
+          <h2 class="font-display font-bold text-xl mt-0.5">Kanal Mikseri &amp; Dalga Formu</h2>
+        </div>
+        <span class="font-mono text-xs text-meter">48 KHZ · 24-BIT · 1.8ms</span>
+      </div>
+      <div class="space-y-3 font-mono text-xs">
+        <div class="grid grid-cols-12 gap-3 items-center p-3 rounded-xl bg-rack border border-rack-border">
+          <div class="col-span-3 flex items-center justify-between">
+            <span class="text-pulse font-bold">01 · ANALOG BAS</span>
+            <div class="flex gap-1"><button onclick="this.classList.toggle(&#39;bg-amber&#39;);this.classList.toggle(&#39;text-rack&#39;)" class="px-1.5 py-0.5 rounded bg-rack-panel border border-rack-border text-[10px]">S</button><button onclick="this.classList.toggle(&#39;bg-pulse&#39;)" class="px-1.5 py-0.5 rounded bg-rack-panel border border-rack-border text-[10px]">M</button></div>
+          </div>
+          <div class="col-span-9 h-7 rounded bg-pulse/20 border border-pulse/40 flex items-center px-2 gap-1">
+            <span class="flex-1 h-3 bg-pulse rounded-sm"></span><span class="w-8 h-4 bg-pulse rounded-sm"></span><span class="flex-1 h-2.5 bg-pulse rounded-sm"></span>
+          </div>
+        </div>
+        <div class="grid grid-cols-12 gap-3 items-center p-3 rounded-xl bg-rack border border-rack-border">
+          <div class="col-span-3 flex items-center justify-between">
+            <span class="text-amber font-bold">02 · TR-909 DAVUL</span>
+            <div class="flex gap-1"><button class="px-1.5 py-0.5 rounded bg-rack-panel border border-rack-border text-[10px]">S</button><button class="px-1.5 py-0.5 rounded bg-rack-panel border border-rack-border text-[10px]">M</button></div>
+          </div>
+          <div class="col-span-9 h-7 rounded bg-amber/20 border border-amber/40 flex items-center px-2 gap-1.5">
+            <span class="w-4 h-5 bg-amber rounded-sm"></span><span class="w-4 h-3 bg-amber rounded-sm"></span><span class="w-4 h-5 bg-amber rounded-sm"></span><span class="w-4 h-3 bg-amber rounded-sm"></span><span class="w-4 h-5 bg-amber rounded-sm"></span><span class="w-4 h-3 bg-amber rounded-sm"></span>
+          </div>
+        </div>
+        <div class="grid grid-cols-12 gap-3 items-center p-3 rounded-xl bg-rack border border-rack-border">
+          <div class="col-span-3 flex items-center justify-between">
+            <span class="text-meter font-bold">03 · PROPHET PAD</span>
+            <div class="flex gap-1"><button class="px-1.5 py-0.5 rounded bg-rack-panel border border-rack-border text-[10px]">S</button><button class="px-1.5 py-0.5 rounded bg-rack-panel border border-rack-border text-[10px]">M</button></div>
+          </div>
+          <div class="col-span-9 h-7 rounded bg-meter/20 border border-meter/40 flex items-center px-2">
+            <span class="w-full h-3.5 bg-meter/70 rounded-sm"></span>
+          </div>
+        </div>
+      </div>
     </section>
 
-    <footer class="flex justify-between font-mono text-[11px] text-ink-muted border-t border-rack-border pt-3">
-      <span>SOUNDWAVE</span><span>SERHAT SOLMAZ · CODEBYKHAOS®</span>
+    <footer class="flex justify-between font-mono text-xs text-ink-muted border-t border-rack-border pt-4">
+      <span>SOUNDWAVE · DONANIM STÜDYOSU</span><span>SERHAT SOLMAZ · CODEBYKHAOS®</span>
     </footer>
   </div>
 
