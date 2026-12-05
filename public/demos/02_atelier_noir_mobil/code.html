@@ -1,7 +1,7 @@
 <!DOCTYPE html><html lang="tr"><head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>02 — ATELIER NOIR | Mobil Sergi</title>
+  <title>02 | Responsive Mobile</title>
   <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
   <script id="tailwind-config">tailwind.config = {
   theme: {
@@ -23,55 +23,195 @@
 };
 </script>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&amp;family=DM+Sans:wght@400;500&amp;display=swap" rel="stylesheet">
+  <style>
+    .vertical-spine { writing-mode: vertical-rl; transform: rotate(180deg); }
+    @keyframes slowPan { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.04); } }
+    .arch-pan { animation: slowPan 16s ease-in-out infinite; }
+  </style>
+
+<style id="stitch-responsive-complete">*,*::before,*::after{box-sizing:border-box}html,body{width:100%;max-width:100%;overflow-x:hidden}img,svg,video,canvas{max-width:100%}table{max-width:100%}@media(max-width:1024px){body{font-size:14px}.gap-12{gap:2rem!important}.gap-10{gap:1.75rem!important}.gap-8{gap:1.5rem!important}.gap-6{gap:1rem!important}.p-8{padding:1.5rem!important}.px-8{padding-left:1.5rem!important;padding-right:1.5rem!important}.text-6xl{font-size:3.25rem!important}.text-5xl{font-size:2.8rem!important}}@media(max-width:767px){body{font-size:14px}body>div{width:100%;max-width:100%;overflow-x:hidden}main,header,footer{max-width:100%}[class*="grid-cols-"]{grid-template-columns:minmax(0,1fr)!important}[class*="col-span-"]{grid-column:1/-1!important}[class*="row-span-"]{grid-row:auto!important}aside{width:100%!important;max-width:100%;min-width:0;min-height:0}main{width:100%;min-width:0;padding:1rem!important}header,footer{flex-wrap:wrap;gap:.75rem}nav{max-width:100%;flex-wrap:wrap}.p-8,.p-6{padding:1rem!important}.p-5{padding:.875rem!important}.px-8,.px-6{padding-left:1rem!important;padding-right:1rem!important}.py-8{padding-top:1rem!important;padding-bottom:1rem!important}.gap-12{gap:1.5rem!important}.gap-10{gap:1.25rem!important}.gap-8{gap:1rem!important}.gap-6{gap:.875rem!important}.text-6xl{font-size:2.5rem!important}.text-5xl{font-size:2.25rem!important}.text-4xl{font-size:2rem!important}.text-3xl{font-size:1.65rem!important}svg{height:auto;max-height:100vw}table{display:block;overflow-x:auto;white-space:nowrap}input,select,textarea,button{max-width:100%}}</style>
 </head>
-<body class="bg-plaster text-charcoal font-body antialiased p-5">
-  <div class="flex flex-col gap-6">
-    <header class="flex justify-between items-center border-b border-stone-deep/60 pb-3">
-      <span class="font-editorial text-lg tracking-[0.22em] uppercase">ATELIER NOIR</span>
-      <span class="text-[10px] font-mono text-bronze">İST · ZÜR</span>
-    </header>
-
-    <section>
-      <span class="text-[10px] uppercase tracking-[0.22em] text-bronze">MİMARLIK PRATİĞİ</span>
-      <h1 class="font-editorial text-4xl leading-[0.95] mt-2">Sessiz <span class="italic">Hacimler.</span></h1>
-      <p class="text-xs text-charcoal-muted mt-2 leading-relaxed">Gün ışığının taş üzerindeki yürüyüşünü koreografiye dönüştüren mekânlar.</p>
-    </section>
-
-    <div class="border border-stone-deep/60 p-2">
-      <img src="https://lh3.googleusercontent.com/aida/ALJJyrDLdQxBo27aoEY-SrS_F1iyckZKNtJfWiDXYmsDLkGMJks5hiQOl-C1w-rVAferm5bqgqwqYwg0zfYA5gxUFPUba6oEaQKI1klwJgyHAbQnWBvVOVludYSpHcA7Ud8HhUPyb25RERbcCfovzJIqbARaq3buZohcXgczgAbq34ISKX0pm_6fRiThjn50uoPq4Bkj6rhP0J4MSLteUKzlfBa8mYWB4Js_L3-iXb_DVLJo94Ny0FoWix-gHQdo" alt="Bodrum Taş Evi" class="w-full h-52 object-cover">
-      <div class="pt-2 flex justify-between text-[10px] uppercase tracking-widest text-charcoal-muted">
-        <span>Bodrum Taş Evi</span><span>640 m²</span>
+<body class="bg-plaster text-charcoal font-body antialiased selection:bg-charcoal selection:text-plaster">
+  <div class="flex">
+    <!-- Left Vertical Spine Navigation -->
+    <aside class="w-20 border-r border-stone-deep/70 flex flex-col items-center justify-between py-10 shrink-0 bg-plaster sticky top-0 h-[1024px]" data-stitch-vh="h-[1024px]===h-screen">
+      <span class="vertical-spine font-editorial text-xl tracking-[0.28em] uppercase font-medium">ATELIER NOIR</span>
+      <div class="vertical-spine text-[11px] uppercase tracking-[0.22em] text-charcoal-muted flex gap-6">
+        <a href="#monografiler" class="hover:text-charcoal">Monografiler</a>
+        <a href="#malzeme" class="hover:text-charcoal">Malzeme Paleti</a>
+        <a href="#manifesto" class="hover:text-charcoal">Pratik &amp; Ödüller</a>
       </div>
-    </div>
+      <span class="text-[11px] font-mono text-bronze">İST·ZÜR</span>
+    </aside>
 
-    <div class="border-t border-stone-deep/60 pt-4 space-y-3">
-      <div class="text-[10px] uppercase tracking-[0.2em] text-bronze">SEÇKİN MONOGRAFİLER</div>
-      <div class="flex gap-3 items-center border border-stone-deep/50 p-2.5">
-        <img src="https://lh3.googleusercontent.com/aida/ALJJyrATH9VZdKGzs071qI9bPMm33oyKB3_Dc9UxLZcvrkBYyd7uP7qWJSOqxtDeuhxhDzuEsBKwdKWmYXJYNLx96gaB2P_2yCrYEK-HFVm4YiVHgBvvpP0l2zyh3NzyxjbAJi5USHrFODYiPHY3hBOFqN33xN9bbTYe0igHtGYaP9BVqOhHLLSrkvCrrsIA1rI2uX67PS9OTbGiGUZSuKcYi94Lp6ZHhuc9Du4lRrFSob7jGA-Nk33u0jzRDsmk-w" alt="Pera" class="w-16 h-16 object-cover">
-        <div>
-          <div class="font-editorial text-lg">Pera Sergi Salonu</div>
-          <div class="text-[11px] text-charcoal-muted">Beyoğlu · Bronz &amp; Taş</div>
+    <!-- Exhibition Gallery Wall -->
+    <main class="flex-1 flex flex-col gap-16 p-12 relative">
+      <!-- Top Architectural Scale Ruler -->
+      <div class="flex items-center justify-between border-b border-stone-deep/60 pb-4 text-[11px] tracking-[0.2em] uppercase text-charcoal-muted">
+        <span>SERGİ SALONU 01 — BRÜT BETON VE TRAVERTEN</span>
+        <span class="tabular-nums">0m ————— 10m ————— 20m</span>
+        <button onclick="openStudioDrawer()" class="text-charcoal border-b border-charcoal pb-0.5 hover:text-bronze">Özel Randevu Al</button>
+      </div>
+
+      <!-- Hero Overlapping Exhibition Composition -->
+      <section class="grid grid-cols-12 gap-8 items-center relative">
+        <div class="col-span-5 z-10 pr-4">
+          <span class="text-xs uppercase tracking-[0.25em] text-bronze">MİMARLIK &amp; İÇ MEKÂN PRATİĞİ</span>
+          <h1 class="font-editorial text-7xl leading-[0.92] mt-4">
+            Sessiz<br><span class="italic pl-10">Hacimler.</span>
+          </h1>
+          <p id="curatorNote" class="text-sm text-charcoal-muted leading-relaxed mt-6 max-w-xs">
+            Duvarlar yalnızca mekânı bölmez; gün ışığının taş üzerindeki yürüyüşünü koreografiye dönüştürür.
+          </p>
+          <div class="mt-8 flex items-center gap-4">
+            <span class="w-12 h-px bg-charcoal"></span>
+            <span class="text-xs uppercase tracking-[0.2em]">Bodrum Taş Evi · 2026</span>
+          </div>
         </div>
-      </div>
-      <div class="flex gap-3 items-center border border-stone-deep/50 p-2.5">
-        <img src="https://lh3.googleusercontent.com/aida/ALJJyrCGVUMryRASvn3eCdZ6dJcphWbZ5Cf0oV8VqCRJzSjayysTD_-st3Az08Zj52ZD8O5ShEOQX7C8k2A3fmFAdvULWYTLD0VPxxJbxQPX0sYogtmRBM1u9s-zPoOOadBK50TUwauAKtgVBxWzIl4MmfGXQveVQUirN76rV9lrp3maJSQPwW2EhppFpA64xGebTw-CsIggFlbIZ9kGDit4wTFbbtQ_1oEzLCwjiTNE3LDwb6cX3YkezV-U" alt="Zürih" class="w-16 h-16 object-cover">
-        <div>
-          <div class="font-editorial text-lg">Zürih Göl Pavyonu</div>
-          <div class="text-[11px] text-charcoal-muted">Zürih · Brüt Beton</div>
+
+        <div class="col-span-7 relative">
+          <div class="overflow-hidden bg-stone">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDLdQxBo27aoEY-SrS_F1iyckZKNtJfWiDXYmsDLkGMJks5hiQOl-C1w-rVAferm5bqgqwqYwg0zfYA5gxUFPUba6oEaQKI1klwJgyHAbQnWBvVOVludYSpHcA7Ud8HhUPyb25RERbcCfovzJIqbARaq3buZohcXgczgAbq34ISKX0pm_6fRiThjn50uoPq4Bkj6rhP0J4MSLteUKzlfBa8mYWB4Js_L3-iXb_DVLJo94Ny0FoWix-gHQdo" alt="Bodrum Taş Evi" class="w-full h-[460px] object-cover arch-pan">
+          </div>
+          <div class="absolute -bottom-8 -left-12 w-56 bg-plaster p-2.5 shadow-xl border border-stone-deep/60">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrATH9VZdKGzs071qI9bPMm33oyKB3_Dc9UxLZcvrkBYyd7uP7qWJSOqxtDeuhxhDzuEsBKwdKWmYXJYNLx96gaB2P_2yCrYEK-HFVm4YiVHgBvvpP0l2zyh3NzyxjbAJi5USHrFODYiPHY3hBOFqN33xN9bbTYe0igHtGYaP9BVqOhHLLSrkvCrrsIA1rI2uX67PS9OTbGiGUZSuKcYi94Lp6ZHhuc9Du4lRrFSob7jGA-Nk33u0jzRDsmk-w" alt="Pera Merdiven Detayı" class="w-full h-40 object-cover">
+            <div class="pt-2 flex justify-between text-[10px] uppercase tracking-widest text-charcoal-muted">
+              <span>02 / Pera</span><span>Bronz &amp; Taş</span>
+            </div>
+          </div>
         </div>
-      </div>
-    </div>
+      </section>
 
-    <div class="grid grid-cols-3 gap-2 pt-2">
-      <div class="p-2 border border-stone-deep/60 text-center"><div class="h-6 bg-[#D9D2C5] mb-1"></div><span class="text-[10px]">Traverten</span></div>
-      <div class="p-2 border border-stone-deep/60 text-center"><div class="h-6 bg-[#3A3835] mb-1"></div><span class="text-[10px]">Beton</span></div>
-      <div class="p-2 border border-stone-deep/60 text-center"><div class="h-6 bg-[#8C6D46] mb-1"></div><span class="text-[10px]">Bronz</span></div>
-    </div>
+      <!-- Section 2: Interactive Monograph Archive -->
+      <section id="monografiler" class="pt-8 border-t border-stone-deep/60">
+        <div class="flex items-end justify-between mb-8">
+          <div>
+            <span class="text-[11px] uppercase tracking-[0.22em] text-bronze">SEÇKİN MONOGRAFİLER</span>
+            <h2 class="font-editorial text-4xl mt-1">Arşiv Seçkisi (2022–2026)</h2>
+          </div>
+          <div class="flex gap-2 text-xs">
+            <button onclick="filterArch(&#39;hepsi&#39;)" id="f-hepsi" class="px-4 py-1.5 border border-charcoal bg-charcoal text-plaster">Tümü (04)</button>
+            <button onclick="filterArch(&#39;konut&#39;)" id="f-konut" class="px-4 py-1.5 border border-stone-deep text-charcoal-muted hover:text-charcoal">Konut</button>
+            <button onclick="filterArch(&#39;kulturel&#39;)" id="f-kulturel" class="px-4 py-1.5 border border-stone-deep text-charcoal-muted hover:text-charcoal">Kültürel</button>
+          </div>
+        </div>
 
-    <footer class="pt-4 border-t border-stone-deep/60 text-center text-[10px] text-charcoal-muted">
-      SERHAT SOLMAZ · CODEBYKHAOS®
-    </footer>
+        <div class="grid grid-cols-3 gap-6">
+          <article data-cat="konut" class="arch-card group border border-stone-deep/60 bg-plaster p-4">
+            <div class="overflow-hidden h-52 bg-stone">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDLdQxBo27aoEY-SrS_F1iyckZKNtJfWiDXYmsDLkGMJks5hiQOl-C1w-rVAferm5bqgqwqYwg0zfYA5gxUFPUba6oEaQKI1klwJgyHAbQnWBvVOVludYSpHcA7Ud8HhUPyb25RERbcCfovzJIqbARaq3buZohcXgczgAbq34ISKX0pm_6fRiThjn50uoPq4Bkj6rhP0J4MSLteUKzlfBa8mYWB4Js_L3-iXb_DVLJo94Ny0FoWix-gHQdo" alt="Bodrum Taş Evi" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+            </div>
+            <div class="pt-4 flex justify-between items-baseline">
+              <h3 class="font-editorial text-2xl">Bodrum Taş Evi</h3>
+              <span class="font-mono text-[11px] text-bronze">640 m²</span>
+            </div>
+            <p class="text-xs text-charcoal-muted mt-1.5">Yalıkavak · Yerel kalker taşı ve gün ışığı avluları.</p>
+          </article>
+
+          <article data-cat="kulturel" class="arch-card group border border-stone-deep/60 bg-plaster p-4">
+            <div class="overflow-hidden h-52 bg-stone">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrATH9VZdKGzs071qI9bPMm33oyKB3_Dc9UxLZcvrkBYyd7uP7qWJSOqxtDeuhxhDzuEsBKwdKWmYXJYNLx96gaB2P_2yCrYEK-HFVm4YiVHgBvvpP0l2zyh3NzyxjbAJi5USHrFODYiPHY3hBOFqN33xN9bbTYe0igHtGYaP9BVqOhHLLSrkvCrrsIA1rI2uX67PS9OTbGiGUZSuKcYi94Lp6ZHhuc9Du4lRrFSob7jGA-Nk33u0jzRDsmk-w" alt="Pera Sanat Galerisi" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+            </div>
+            <div class="pt-4 flex justify-between items-baseline">
+              <h3 class="font-editorial text-2xl">Pera Sergi Salonu</h3>
+              <span class="font-mono text-[11px] text-bronze">1.120 m²</span>
+            </div>
+            <p class="text-xs text-charcoal-muted mt-1.5">Beyoğlu · Tarihi taş dokunun içinde asma bronz merdiven.</p>
+          </article>
+
+          <article data-cat="konut" class="arch-card group border border-stone-deep/60 bg-plaster p-4">
+            <div class="overflow-hidden h-52 bg-stone">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCGVUMryRASvn3eCdZ6dJcphWbZ5Cf0oV8VqCRJzSjayysTD_-st3Az08Zj52ZD8O5ShEOQX7C8k2A3fmFAdvULWYTLD0VPxxJbxQPX0sYogtmRBM1u9s-zPoOOadBK50TUwauAKtgVBxWzIl4MmfGXQveVQUirN76rV9lrp3maJSQPwW2EhppFpA64xGebTw-CsIggFlbIZ9kGDit4wTFbbtQ_1oEzLCwjiTNE3LDwb6cX3YkezV-U" alt="Zürih Göl Villası" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+            </div>
+            <div class="pt-4 flex justify-between items-baseline">
+              <h3 class="font-editorial text-2xl">Zürih Göl Pavyonu</h3>
+              <span class="font-mono text-[11px] text-bronze">480 m²</span>
+            </div>
+            <p class="text-xs text-charcoal-muted mt-1.5">Zürih · Brüt beton konsollar ve meşe akustik tavan.</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- Section 3: Material Palette & Studio Manifesto -->
+      <section id="malzeme" class="grid grid-cols-12 gap-8 pt-8 border-t border-stone-deep/60">
+        <div class="col-span-6">
+          <span class="text-[11px] uppercase tracking-[0.22em] text-bronze">DOKUSAL KÜTÜPHANE</span>
+          <h2 class="font-editorial text-3xl mt-1 mb-5">Malzeme Paleti &amp; Ölçek</h2>
+          <div class="grid grid-cols-3 gap-4">
+            <div class="p-4 border border-stone-deep/60 bg-stone/40">
+              <div class="w-full h-16 bg-[#D9D2C5] border border-stone-deep mb-3"></div>
+              <div class="font-editorial text-lg">Denizli Traverteni</div>
+              <div class="text-[11px] text-charcoal-muted mt-0.5">Honlanmış · Açık Gözenek</div>
+            </div>
+            <div class="p-4 border border-stone-deep/60 bg-stone/40">
+              <div class="w-full h-16 bg-[#3A3835] border border-stone-deep mb-3"></div>
+              <div class="font-editorial text-lg">Brüt Beton</div>
+              <div class="text-[11px] text-charcoal-muted mt-0.5">Ahşap Kalıp İzli</div>
+            </div>
+            <div class="p-4 border border-stone-deep/60 bg-stone/40">
+              <div class="w-full h-16 bg-[#8C6D46] border border-stone-deep mb-3"></div>
+              <div class="font-editorial text-lg">Eskitme Bronz</div>
+              <div class="text-[11px] text-charcoal-muted mt-0.5">El Fırçalamalı Patina</div>
+            </div>
+          </div>
+        </div>
+
+        <div id="manifesto" class="col-span-6 pl-4 border-l border-stone-deep/60">
+          <span class="text-[11px] uppercase tracking-[0.22em] text-bronze">STÜDYO MANİFESTOSU &amp; ÖDÜLLER</span>
+          <h2 class="font-editorial text-3xl mt-1 mb-4">Zamanla Yaşlanan Mimarlık</h2>
+          <div class="space-y-3 text-xs">
+            <div class="flex justify-between py-2 border-b border-stone-deep/50">
+              <span class="font-medium">2026 · Avrupa Mimarlık Ödülü Finalisti</span>
+              <span class="text-bronze">Bodrum Taş Evi</span>
+            </div>
+            <div class="flex justify-between py-2 border-b border-stone-deep/50">
+              <span class="font-medium">2025 · Ulusal İç Mekân Büyük Ödülü</span>
+              <span class="text-bronze">Pera Sergi Salonu</span>
+            </div>
+            <div class="flex justify-between py-2 border-b border-stone-deep/50">
+              <span class="font-medium">2024 · Venedik Mimarlık Bienali Seçkisi</span>
+              <span class="text-bronze">Sessiz Hacimler</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <footer class="pt-6 border-t border-stone-deep/60 flex justify-between text-xs text-charcoal-muted">
+        <span>Teşvikiye · İstanbul / Talstrasse · Zürih</span>
+        <span>SERHAT SOLMAZ · CODEBYKHAOS®</span>
+      </footer>
+    </main>
   </div>
+
+  <!-- Studio Appointment Modal -->
+  <div id="studioModal" class="hidden fixed inset-0 z-50 bg-charcoal/70 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-plaster border border-stone-deep p-8 max-w-md w-full relative">
+      <button onclick="closeStudioDrawer()" class="absolute top-4 right-5 text-sm">✕</button>
+      <span class="text-[10px] uppercase tracking-[0.22em] text-bronze">ATELIER NOIR · ÖZEL GÖRÜŞME</span>
+      <h3 class="font-editorial text-3xl mt-1">Stüdyo Randevusu</h3>
+      <p class="text-xs text-charcoal-muted mt-2">Yeni konut veya kültürel mekân projeleriniz için Teşvikiye stüdyomuzda buluşalım.</p>
+      <div class="mt-5 space-y-3">
+        <input type="text" placeholder="Adınız Soyadınız" class="w-full border border-stone-deep bg-plaster text-xs px-3 py-2.5">
+        <input type="text" placeholder="Proje Lokasyonu &amp; Ölçeği (m²)" class="w-full border border-stone-deep bg-plaster text-xs px-3 py-2.5">
+        <button onclick="this.textContent=&#39;Randevu Talebiniz Alındı&#39;; setTimeout(closeStudioDrawer, 900)" class="w-full py-3 bg-charcoal text-plaster text-xs uppercase tracking-widest">Talebi İlet</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    function filterArch(cat) {
+      document.querySelectorAll('.arch-card').forEach(c => {
+        c.style.display = (cat === 'hepsi' || c.dataset.cat === cat) ? 'block' : 'none';
+      });
+      ['hepsi','konut','kulturel'].forEach(id => {
+        document.getElementById('f-' + id).className = id === cat
+          ? 'px-4 py-1.5 border border-charcoal bg-charcoal text-plaster'
+          : 'px-4 py-1.5 border border-stone-deep text-charcoal-muted hover:text-charcoal';
+      });
+    }
+    function openStudioDrawer() { document.getElementById('studioModal').classList.remove('hidden'); }
+    function closeStudioDrawer() { document.getElementById('studioModal').classList.add('hidden'); }
+  </script>
 
 
 </body></html>
