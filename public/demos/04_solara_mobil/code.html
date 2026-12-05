@@ -1,7 +1,7 @@
 <!DOCTYPE html><html lang="tr"><head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>04 — SOLARA | Mobil</title>
+  <title>04 | Responsive Mobile</title>
   <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
   <script id="tailwind-config">tailwind.config = {
   theme: {
@@ -25,44 +25,153 @@
 };
 </script>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&amp;family=Plus+Jakarta+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet">
-  <style>.blob-morph { border-radius: 58% 42% 46% 54% / 58% 42% 58% 42%; }</style>
+  <style>
+    @keyframes morphBlob {
+      0%, 100% { border-radius: 62% 38% 46% 54% / 58% 42% 58% 42%; }
+      50% { border-radius: 42% 58% 64% 36% / 44% 62% 38% 56%; }
+    }
+    .blob-morph { animation: morphBlob 10s ease-in-out infinite; }
+  </style>
+
+<style id="stitch-responsive-complete">*,*::before,*::after{box-sizing:border-box}html,body{width:100%;max-width:100%;overflow-x:hidden}img,svg,video,canvas{max-width:100%}table{max-width:100%}@media(max-width:1024px){body{font-size:14px}.gap-12{gap:2rem!important}.gap-10{gap:1.75rem!important}.gap-8{gap:1.5rem!important}.gap-6{gap:1rem!important}.p-8{padding:1.5rem!important}.px-8{padding-left:1.5rem!important;padding-right:1.5rem!important}.text-6xl{font-size:3.25rem!important}.text-5xl{font-size:2.8rem!important}}@media(max-width:767px){body{font-size:14px}body>div{width:100%;max-width:100%;overflow-x:hidden}main,header,footer{max-width:100%}[class*="grid-cols-"]{grid-template-columns:minmax(0,1fr)!important}[class*="col-span-"]{grid-column:1/-1!important}[class*="row-span-"]{grid-row:auto!important}aside{width:100%!important;max-width:100%;min-width:0;min-height:0}main{width:100%;min-width:0;padding:1rem!important}header,footer{flex-wrap:wrap;gap:.75rem}nav{max-width:100%;flex-wrap:wrap}.p-8,.p-6{padding:1rem!important}.p-5{padding:.875rem!important}.px-8,.px-6{padding-left:1rem!important;padding-right:1rem!important}.py-8{padding-top:1rem!important;padding-bottom:1rem!important}.gap-12{gap:1.5rem!important}.gap-10{gap:1.25rem!important}.gap-8{gap:1rem!important}.gap-6{gap:.875rem!important}.text-6xl{font-size:2.5rem!important}.text-5xl{font-size:2.25rem!important}.text-4xl{font-size:2rem!important}.text-3xl{font-size:1.65rem!important}svg{height:auto;max-height:100vw}table{display:block;overflow-x:auto;white-space:nowrap}input,select,textarea,button{max-width:100%}}</style>
 </head>
-<body class="bg-cream text-ink-earth font-body antialiased p-5">
-  <div class="flex flex-col gap-6">
-    <header class="flex justify-between items-center">
-      <span class="font-display font-semibold text-lg text-forest">SOLARA</span>
-      <span class="text-[10px] px-3 py-1 rounded-full bg-sun text-forest font-semibold">-14.2 Ton CO₂</span>
+<body class="bg-cream text-ink-earth font-body antialiased">
+  <div class="flex flex-col gap-16 p-10 relative overflow-hidden">
+    <!-- Top Organic Sundial Arc -->
+    <header class="flex items-center justify-between">
+      <span class="font-display font-semibold text-2xl text-forest">SOLARA</span>
+      <div class="flex items-center gap-3 bg-cream-warm px-4 py-2 rounded-full text-xs">
+        <span class="text-terracotta font-semibold">Güneş Saati:</span>
+        <button onclick="setSun(&#39;sabah&#39;)" id="sn-sabah" class="px-3 py-1 rounded-full bg-sun text-forest font-semibold">09:00</button>
+        <button onclick="setSun(&#39;ogle&#39;)" id="sn-ogle" class="px-3 py-1 rounded-full text-ink-soft">13:30</button>
+        <button onclick="setSun(&#39;altin&#39;)" id="sn-altin" class="px-3 py-1 rounded-full text-ink-soft">18:15</button>
+      </div>
+      <span class="text-xs text-ink-soft">Ege &amp; Akdeniz · Sıfır Atık</span>
     </header>
 
-    <section class="text-center">
-      <h1 class="font-display text-4xl leading-[1.02] text-forest">Toprağın <span class="italic text-terracotta">Yumuşak</span> Ritmi.</h1>
-      <div class="w-56 h-52 mx-auto mt-4 overflow-hidden blob-morph border-4 border-cream-warm shadow-md">
-        <img src="https://lh3.googleusercontent.com/aida/ALJJyrDOKRScksb1LAON8mOGC-osOQi2gbDf8XzO0sMeooiSnBrVgz2gu1fYbbOR9djGXtWsZVnq1BrKBE1twhP28VDjYamutt3joks4lB_JdZ0oo2ExQqhtKfj-aLppU4zeX2RL_XdxD8aP37nTCDDmjlAvKJF0yp3cPlJkFcIQDgaGuhA98QkG3wskxpWenEz-Q6FOGJM3J3PfjQv_EDFzNcPNlofzb6dzdcqc6Lh5EA6fUg_woQ" alt="SOLARA" class="w-full h-full object-cover">
+    <!-- Hero Morphing Blob Stage -->
+    <section class="grid grid-cols-12 gap-8 items-center">
+      <div class="col-span-5 flex flex-col gap-6">
+        <div class="w-16 h-16 rounded-full bg-sun/30 flex items-center justify-center"><div class="w-8 h-8 rounded-full bg-sun"></div></div>
+        <h1 class="font-display text-6xl leading-[1.02] text-forest">
+          Toprağın <span class="italic text-terracotta">Yumuşak</span> Ritmi.
+        </h1>
+        <p id="sun-note" class="text-sm text-ink-soft leading-relaxed max-w-sm">
+          Sabah çiyiyle uyanan ham keten dokular, güneş enerjili yaşam objeleri ve sıfır atık döngüsü.
+        </p>
+        <div class="flex items-center gap-4">
+          <a href="#koleksiyon" class="px-6 py-3 rounded-full bg-forest text-cream text-xs font-medium">Mevsim Seçkisi</a>
+          <span class="font-display italic text-lg text-terracotta">-14.2 Ton CO₂</span>
+        </div>
       </div>
-      <p class="text-xs text-ink-soft mt-3">Ham keten dokular, güneş enerjili yaşam objeleri ve sıfır atık döngüsü.</p>
+
+      <div class="col-span-7 relative flex justify-center">
+        <div class="w-[460px] h-[430px] overflow-hidden blob-morph border-4 border-cream-warm shadow-xl">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrDOKRScksb1LAON8mOGC-osOQi2gbDf8XzO0sMeooiSnBrVgz2gu1fYbbOR9djGXtWsZVnq1BrKBE1twhP28VDjYamutt3joks4lB_JdZ0oo2ExQqhtKfj-aLppU4zeX2RL_XdxD8aP37nTCDDmjlAvKJF0yp3cPlJkFcIQDgaGuhA98QkG3wskxpWenEz-Q6FOGJM3J3PfjQv_EDFzNcPNlofzb6dzdcqc6Lh5EA6fUg_woQ" alt="SOLARA Yaşam Pavilionu" class="w-full h-full object-cover">
+        </div>
+        <div class="absolute -bottom-4 right-10 w-44 h-44 rounded-full overflow-hidden border-4 border-cream shadow-lg">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrBMwGI4rRkatfK7Lp9iKge2fnVRKgc8t0tHtV4s73BikWIFOp0A6idTS_2D5bZuOubl9BlABA1biqSMFgEb5LCxZnDmc5s99tFVJE-VUHVZg16G7cOFmLDxGPpPq7xK40zqPfGM75V-CMFQ4F_Rxtl9Pvfsir7quNjs9Wh1UdALF3NXkPGmYRqzDDObMXRe5RzhWg1Z3iGIrlCtWrCbyxauvgjTAOWAeEMf_u22OauNjlyiW4k70amruic" alt="Botanik Seramik" class="w-full h-full object-cover">
+        </div>
+      </div>
     </section>
 
-    <div class="bg-cream-warm rounded-2xl p-4 grid grid-cols-3 gap-2 text-center">
-      <div><div class="font-display text-lg text-forest">%100</div><div class="text-[10px] text-ink-soft">Güneş</div></div>
-      <div><div class="font-display text-lg text-terracotta">0 gr</div><div class="text-[10px] text-ink-soft">Sentetik</div></div>
-      <div><div class="font-display text-lg text-forest">38</div><div class="text-[10px] text-ink-soft">Çiftlik</div></div>
-    </div>
-
-    <div class="space-y-3">
-      <div class="rounded-2xl bg-cream-warm p-3 flex gap-3 items-center">
-        <img src="https://lh3.googleusercontent.com/aida/ALJJyrBMwGI4rRkatfK7Lp9iKge2fnVRKgc8t0tHtV4s73BikWIFOp0A6idTS_2D5bZuOubl9BlABA1biqSMFgEb5LCxZnDmc5s99tFVJE-VUHVZg16G7cOFmLDxGPpPq7xK40zqPfGM75V-CMFQ4F_Rxtl9Pvfsir7quNjs9Wh1UdALF3NXkPGmYRqzDDObMXRe5RzhWg1Z3iGIrlCtWrCbyxauvgjTAOWAeEMf_u22OauNjlyiW4k70amruic" alt="Amfora" class="w-16 h-16 rounded-xl object-cover">
-        <div class="flex-1"><div class="font-display text-base text-forest">Terracotta Amfora</div><div class="text-[11px] text-terracotta font-semibold">2.450 ₺</div></div>
+    <!-- Section 2: Interactive Material Explorer (Topraktan Sofraya) -->
+    <section class="bg-cream-warm rounded-[2rem] p-8 grid grid-cols-12 gap-8 items-center">
+      <div class="col-span-5">
+        <span class="text-xs uppercase tracking-widest text-terracotta font-semibold">TOPRAKTAN SOFRAYA</span>
+        <h2 class="font-display text-4xl text-forest mt-2">Doğal Malzeme Döngüsü</h2>
+        <div class="flex flex-col gap-2.5 mt-6">
+          <button onclick="setMat(&#39;keten&#39;)" id="mt-keten" class="p-4 rounded-2xl bg-forest text-cream text-left text-xs font-semibold flex justify-between"><span>01 · Yağmur Suyuyla Islatılmış Ham Keten</span><span>●</span></button>
+          <button onclick="setMat(&#39;kil&#39;)" id="mt-kil" class="p-4 rounded-2xl bg-cream text-ink-earth text-left text-xs font-medium flex justify-between"><span>02 · Güneş Fırınlı Sırlı Kil</span><span>○</span></button>
+          <button onclick="setMat(&#39;zeytin&#39;)" id="mt-zeytin" class="p-4 rounded-2xl bg-cream text-ink-earth text-left text-xs font-medium flex justify-between"><span>03 · Budama Atığından Zeytin Ahşabı</span><span>○</span></button>
+        </div>
       </div>
-      <div class="rounded-2xl bg-cream-warm p-3 flex gap-3 items-center">
-        <img src="https://lh3.googleusercontent.com/aida/ALJJyrCxh8MVnhSeGhStkfo74qE-doZ3-10ml1fAgDuIW9GLCxstxHhjIQeFow6XcY9sfUO3SS56-TvzdVcOrRYM1rxQgSyfVx9gL-RX4gzpba2cu5MIb0ubHZAQQz58d0GR7TuuZya1T4BppZ2gPEV33cghdyIOr71FJtYmK7232YMchrRDPVAaP2ic1gwXqDbH95FX3I5-XG6fDYj7897Lecsddb6D5eZyFfIGVCR2cfv8sC54aIkPakhd" alt="Kase" class="w-16 h-16 rounded-xl object-cover">
-        <div class="flex-1"><div class="font-display text-base text-forest">Ham Kil Servis Seti</div><div class="text-[11px] text-terracotta font-semibold">3.180 ₺</div></div>
+      <div class="col-span-7 bg-cream rounded-3xl p-8 flex flex-col justify-between h-full">
+        <div>
+          <div id="mat-tag" class="text-xs text-terracotta font-semibold uppercase tracking-widest">AYDIN / EGE OVASI</div>
+          <h3 id="mat-title" class="font-display text-3xl text-forest mt-2">Biyolojik Olarak Tam Çözünür Keten</h3>
+          <p id="mat-desc" class="text-sm text-ink-soft mt-3 leading-relaxed">
+            Kimyasal ağartıcı kullanılmadan, yalnızca yağmur suyu ve güneş ışığıyla yumuşatılan keten lifleri; nefes alan masa örtüleri ve perde dokumalarına dönüşür.
+          </p>
+        </div>
+        <div class="grid grid-cols-3 gap-4 mt-8 pt-6 border-t border-cream-warm text-center">
+          <div><div class="font-display text-2xl text-forest">%100</div><div class="text-[11px] text-ink-soft">Yenilenebilir Enerji</div></div>
+          <div><div class="font-display text-2xl text-terracotta">0 gr</div><div class="text-[11px] text-ink-soft">Sentetik Katkı</div></div>
+          <div><div class="font-display text-2xl text-forest">38 Çiftlik</div><div class="text-[11px] text-ink-soft">Yerel Üretici</div></div>
+        </div>
       </div>
-    </div>
+    </section>
 
-    <footer class="pt-3 border-t border-cream-warm text-center text-[10px] text-ink-soft">
-      SERHAT SOLMAZ · CODEBYKHAOS®
+    <!-- Section 3: Seasonal Collection Lookbook -->
+    <section id="koleksiyon">
+      <div class="flex justify-between items-end mb-6">
+        <div>
+          <span class="text-xs uppercase tracking-widest text-terracotta font-semibold">İLKBahar / YAZ SEÇKİSİ</span>
+          <h2 class="font-display text-4xl text-forest mt-1">Yaşam Alanı Objeleri</h2>
+        </div>
+        <span class="text-xs text-ink-soft">El Yapımı · Sınırlı Üretim</span>
+      </div>
+      <div class="grid grid-cols-3 gap-6">
+        <div class="rounded-3xl bg-cream-warm p-4">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrBMwGI4rRkatfK7Lp9iKge2fnVRKgc8t0tHtV4s73BikWIFOp0A6idTS_2D5bZuOubl9BlABA1biqSMFgEb5LCxZnDmc5s99tFVJE-VUHVZg16G7cOFmLDxGPpPq7xK40zqPfGM75V-CMFQ4F_Rxtl9Pvfsir7quNjs9Wh1UdALF3NXkPGmYRqzDDObMXRe5RzhWg1Z3iGIrlCtWrCbyxauvgjTAOWAeEMf_u22OauNjlyiW4k70amruic" alt="Amfora" class="w-full h-52 object-cover rounded-2xl">
+          <div class="pt-4 flex justify-between items-baseline">
+            <h3 class="font-display text-xl text-forest">Terracotta Amfora</h3>
+            <span class="text-xs font-semibold text-terracotta">2.450 ₺</span>
+          </div>
+          <p class="text-xs text-ink-soft mt-1">Güneş enerjili fırında 1080°C pişirim.</p>
+        </div>
+        <div class="rounded-3xl bg-cream-warm p-4">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrCxh8MVnhSeGhStkfo74qE-doZ3-10ml1fAgDuIW9GLCxstxHhjIQeFow6XcY9sfUO3SS56-TvzdVcOrRYM1rxQgSyfVx9gL-RX4gzpba2cu5MIb0ubHZAQQz58d0GR7TuuZya1T4BppZ2gPEV33cghdyIOr71FJtYmK7232YMchrRDPVAaP2ic1gwXqDbH95FX3I5-XG6fDYj7897Lecsddb6D5eZyFfIGVCR2cfv8sC54aIkPakhd" alt="Seramik Kase" class="w-full h-52 object-cover rounded-2xl">
+          <div class="pt-4 flex justify-between items-baseline">
+            <h3 class="font-display text-xl text-forest">Ham Kil Servis Seti</h3>
+            <span class="text-xs font-semibold text-terracotta">3.180 ₺</span>
+          </div>
+          <p class="text-xs text-ink-soft mt-1">Doğal kül sırlı 4 parçalı sofra seti.</p>
+        </div>
+        <div class="rounded-3xl bg-cream-warm p-4">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrDOKRScksb1LAON8mOGC-osOQi2gbDf8XzO0sMeooiSnBrVgz2gu1fYbbOR9djGXtWsZVnq1BrKBE1twhP28VDjYamutt3joks4lB_JdZ0oo2ExQqhtKfj-aLppU4zeX2RL_XdxD8aP37nTCDDmjlAvKJF0yp3cPlJkFcIQDgaGuhA98QkG3wskxpWenEz-Q6FOGJM3J3PfjQv_EDFzNcPNlofzb6dzdcqc6Lh5EA6fUg_woQ" alt="Keten Örtü" class="w-full h-52 object-cover rounded-2xl">
+          <div class="pt-4 flex justify-between items-baseline">
+            <h3 class="font-display text-xl text-forest">Ege Keten Masa Örtüsü</h3>
+            <span class="text-xs font-semibold text-terracotta">1.920 ₺</span>
+          </div>
+          <p class="text-xs text-ink-soft mt-1">Ağartılmamış taşlanmış keten dokuma.</p>
+        </div>
+      </div>
+    </section>
+
+    <footer class="flex justify-between text-xs text-ink-soft border-t border-cream-warm pt-6">
+      <span>SOLARA · Sürdürülebilir Yaşam Kolektifi</span>
+      <span>SERHAT SOLMAZ · CODEBYKHAOS®</span>
     </footer>
   </div>
+  <script>
+    const sunNotes = {
+      sabah: 'Sabah çiyiyle uyanan ham keten dokular, güneş enerjili yaşam objeleri ve sıfır atık döngüsü.',
+      ogle: 'Güneş tam tepedeyken %100 yenilenebilir enerjiyle çalışan seramik fırınlarımız üretime geçer.',
+      altin: 'Altın saatte zeytin ahşabı ve sıcak kil formları evin ışığıyla bütünleşir.'
+    };
+    function setSun(k) {
+      document.getElementById('sun-note').textContent = sunNotes[k];
+      ['sabah','ogle','altin'].forEach(id => {
+        document.getElementById('sn-' + id).className = id === k ? 'px-3 py-1 rounded-full bg-sun text-forest font-semibold' : 'px-3 py-1 rounded-full text-ink-soft';
+      });
+    }
+    const mats = {
+      keten: ['AYDIN / EGE OVASI', 'Biyolojik Olarak Tam Çözünür Keten', 'Kimyasal ağartıcı kullanılmadan, yalnızca yağmur suyu ve güneş ışığıyla yumuşatılan keten lifleri; nefes alan dokumalara dönüşür.'],
+      kil: ['AVANOS / KAPADOKYA', 'Güneş Enerjili Fırınlarda Sırlı Kil', 'Kızılırmak yatağından elde edilen doğal kırmızı kil, güneş panelleriyle beslenen elektrikli fırınlarda pişirilir.'],
+      zeytin: ['AYVALIK / KUZEY EGE', 'Budama Atığından Zeytin Ahşabı', 'Tek bir ağaç kesilmeden, yalnızca mevsimlik zeytin ağacı budama dallarından tornalanan mutfak gereçleri.']
+    };
+    function setMat(k) {
+      document.getElementById('mat-tag').textContent = mats[k][0];
+      document.getElementById('mat-title').textContent = mats[k][1];
+      document.getElementById('mat-desc').textContent = mats[k][2];
+      ['keten','kil','zeytin'].forEach(id => {
+        document.getElementById('mt-' + id).className = id === k
+          ? 'p-4 rounded-2xl bg-forest text-cream text-left text-xs font-semibold flex justify-between'
+          : 'p-4 rounded-2xl bg-cream text-ink-earth text-left text-xs font-medium flex justify-between';
+      });
+    }
+  </script>
 
 
 </body></html>
