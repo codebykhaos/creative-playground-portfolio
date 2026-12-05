@@ -1,7 +1,7 @@
 <!DOCTYPE html><html lang="tr"><head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>11 — STUDIO OS | Tablet</title>
+  <title>11 | Responsive Tablet</title>
   <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
   <script id="tailwind-config">tailwind.config = {
   theme: {
@@ -26,40 +26,115 @@
 };
 </script>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500&amp;family=Syne:wght@700&amp;display=swap" rel="stylesheet">
-  <style>.dot-grid { background-image: radial-gradient(#3A3733 1px, transparent 1px); background-size: 20px 20px; }</style>
+  <style>.dot-grid { background-image: radial-gradient(#3A3733 1px, transparent 1px); background-size: 24px 24px; }</style>
+
+<style id="stitch-responsive-complete">*,*::before,*::after{box-sizing:border-box}html,body{width:100%;max-width:100%;overflow-x:hidden}img,svg,video,canvas{max-width:100%}table{max-width:100%}@media(max-width:1024px){body{font-size:14px}.gap-12{gap:2rem!important}.gap-10{gap:1.75rem!important}.gap-8{gap:1.5rem!important}.gap-6{gap:1rem!important}.p-8{padding:1.5rem!important}.px-8{padding-left:1.5rem!important;padding-right:1.5rem!important}.text-6xl{font-size:3.25rem!important}.text-5xl{font-size:2.8rem!important}}@media(max-width:767px){body{font-size:14px}body>div{width:100%;max-width:100%;overflow-x:hidden}main,header,footer{max-width:100%}[class*="grid-cols-"]{grid-template-columns:minmax(0,1fr)!important}[class*="col-span-"]{grid-column:1/-1!important}[class*="row-span-"]{grid-row:auto!important}aside{width:100%!important;max-width:100%;min-width:0;min-height:0}main{width:100%;min-width:0;padding:1rem!important}header,footer{flex-wrap:wrap;gap:.75rem}nav{max-width:100%;flex-wrap:wrap}.p-8,.p-6{padding:1rem!important}.p-5{padding:.875rem!important}.px-8,.px-6{padding-left:1rem!important;padding-right:1rem!important}.py-8{padding-top:1rem!important;padding-bottom:1rem!important}.gap-12{gap:1.5rem!important}.gap-10{gap:1.25rem!important}.gap-8{gap:1rem!important}.gap-6{gap:.875rem!important}.text-6xl{font-size:2.5rem!important}.text-5xl{font-size:2.25rem!important}.text-4xl{font-size:2rem!important}.text-3xl{font-size:1.65rem!important}svg{height:auto;max-height:100vw}table{display:block;overflow-x:auto;white-space:nowrap}input,select,textarea,button{max-width:100%}}</style>
 </head>
-<body class="bg-graphite text-ivory font-sans antialiased dot-grid p-6">
-  <div class="flex flex-col gap-7">
-    <header class="flex justify-between items-center">
-      <span class="px-4 py-1.5 rounded-full bg-graphite-panel border border-graphite-border font-display font-bold text-sm text-tangerine">STUDIO OS</span>
-      <span class="font-mono text-xs text-ochre">%100 YAKINLAŞTIRMA</span>
+<body class="bg-graphite text-ivory font-sans antialiased">
+  <div class="dot-grid relative flex flex-col gap-10 p-8 overflow-hidden">
+    <!-- Floating Top Pill -->
+    <header class="flex items-center justify-between z-20">
+      <div class="px-5 py-2.5 rounded-full bg-graphite-panel border border-graphite-border flex items-center gap-3 shadow-lg">
+        <span class="w-2.5 h-2.5 rounded-full bg-tangerine"></span>
+        <span class="font-display font-bold text-sm text-tangerine">STUDIO OS</span>
+        <span class="text-xs text-ivory-muted">· Uzamsal Tuval v2</span>
+      </div>
+      <div class="px-5 py-2.5 rounded-full bg-graphite-panel border border-graphite-border font-mono text-xs flex items-center gap-4">
+        <span class="text-ochre">%100 YAKINLAŞTIRMA</span>
+        <span>3 KİŞİ AKTİF ●</span>
+        <span>SERHAT SOLMAZ · CODEBYKHAOS®</span>
+      </div>
     </header>
 
-    <section class="grid grid-cols-2 gap-5">
-      <div class="bg-graphite-panel p-3 rounded-2xl border-2 border-tangerine">
-        <img src="https://lh3.googleusercontent.com/aida/ALJJyrDxKfvcUDAHAArs1Ze80gdWIS3SZJRfr7rtenwgDAdiKphihM9ROIFM1YKKUfg247uL9GPQOEbxYnPA4cf29WyV4Wsj_YtM6SxdDONnGT0fNKpj-nhSPK8Y6klgMrptgKQ0VKYtgWkUmAewq261JHEh0wh6-IOiTmKPfLTxU7QQESpIW9HJNIgX1AtXvilNyzVHexsYZpFo8lA1uPW8SdlQfg79U7_aSOEGhoOACN3UkY8wJl3wWBBa3TeBHyb9" alt="Kadran" class="w-full h-40 object-cover rounded-xl">
-        <div class="pt-2.5 flex justify-between text-xs"><span>Düğüm 01 · Kadran</span><span class="font-mono text-tangerine">480×360</span></div>
-      </div>
-      <div class="bg-graphite-panel p-3 rounded-2xl border border-graphite-border">
-        <img src="https://lh3.googleusercontent.com/aida/ALJJyrC65pKqIJnnhoGD8bX_2SkLNsYMX8keze7_aMtsvsyyS06wbejAgwTH_XGyne7Wua2WOpHlqyiAUM3EqpmVrq4TvY9-rQ86Wjd1sCBVzqUp9ZxchCbtm_QXpHodIWDlST5UYxZn1vCR54v10iJpchFBN142rzECkUUP-zZ49pRhbjlLVR_lGXhGRTZO5ZusdEu0R6sFwG8BrwkI2n8biZzWPDlw8uFcl36lPmrGa-acxrUg1MjgCJLuS9fJY4Bu" alt="Keten" class="w-full h-40 object-cover rounded-xl">
-        <div class="pt-2.5 flex justify-between text-xs"><span>Düğüm 03 · Keten</span><span class="font-mono text-ochre">BAĞLI</span></div>
+    <!-- Spatial Node Graph & Connected Moodboard Cards -->
+    <section class="relative flex items-center justify-center my-2">
+      <svg class="absolute inset-0 w-full h-full pointer-events-none" viewBox="0 0 1200 440" fill="none">
+        <path d="M350 180 C 480 180, 480 280, 620 280" stroke="#F06449" stroke-width="2" stroke-dasharray="6 4"></path>
+        <path d="M620 280 C 760 280, 780 140, 900 140" stroke="#E5A93C" stroke-width="2"></path>
+        <circle cx="350" cy="180" r="5" fill="#F06449"></circle><circle cx="620" cy="280" r="5" fill="#E5A93C"></circle><circle cx="900" cy="140" r="5" fill="#F7F5F0"></circle>
+      </svg>
+
+      <div class="grid grid-cols-12 gap-8 items-center w-full max-w-[1140px] relative z-10 py-6">
+        <div onclick="selectNode(&#39;Düğüm 01 · Eloksallı Kadran&#39;,&#39;480×360 px&#39;,&#39;1.5 mm Pah · %100 Mat&#39;)" class="cursor-pointer col-span-4 bg-graphite-panel p-3 rounded-2xl border-2 border-tangerine relative shadow-2xl -translate-y-4">
+          <span class="absolute -top-1.5 -left-1.5 w-3 h-3 bg-ivory border border-tangerine"></span>
+          <span class="absolute -top-1.5 -right-1.5 w-3 h-3 bg-ivory border border-tangerine"></span>
+          <span class="absolute -bottom-1.5 -left-1.5 w-3 h-3 bg-ivory border border-tangerine"></span>
+          <span class="absolute -bottom-1.5 -right-1.5 w-3 h-3 bg-ivory border border-tangerine"></span>
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrDxKfvcUDAHAArs1Ze80gdWIS3SZJRfr7rtenwgDAdiKphihM9ROIFM1YKKUfg247uL9GPQOEbxYnPA4cf29WyV4Wsj_YtM6SxdDONnGT0fNKpj-nhSPK8Y6klgMrptgKQ0VKYtgWkUmAewq261JHEh0wh6-IOiTmKPfLTxU7QQESpIW9HJNIgX1AtXvilNyzVHexsYZpFo8lA1uPW8SdlQfg79U7_aSOEGhoOACN3UkY8wJl3wWBBa3TeBHyb9" alt="Alüminyum Kadran" class="w-full h-48 object-cover rounded-xl">
+          <div class="pt-3 flex justify-between items-center text-xs"><span class="font-semibold">Düğüm 01 · Eloksallı Kadran</span><span class="font-mono text-tangerine">480×360</span></div>
+        </div>
+
+        <div onclick="selectNode(&#39;Materyal Bağlantısı&#39;,&#39;Vektör Token&#39;,&#39;Fırçalanmış Alüminyum&#39;)" class="cursor-pointer col-span-4 bg-board text-graphite p-5 rounded-2xl shadow-2xl translate-y-6">
+          <span class="font-mono text-[10px] text-tangerine uppercase font-bold">MATERYAL BAĞLANTISI</span>
+          <h1 class="font-display font-bold text-2xl mt-1">Mat Fırçalanmış Yüzey</h1>
+          <div class="flex gap-2 my-3"><span class="w-8 h-8 rounded-lg bg-tangerine"></span><span class="w-8 h-8 rounded-lg bg-ochre"></span><span class="w-8 h-8 rounded-lg bg-graphite"></span></div>
+          <p class="text-xs text-graphite/75">Kenar pahı 1.5mm · Ekip onayı tamamlandı.</p>
+        </div>
+
+        <div onclick="selectNode(&#39;Düğüm 03 · Keten Kartelası&#39;,&#39;640×480 px&#39;,&#39;Doğal Örgü · 320 gsm&#39;)" class="cursor-pointer col-span-4 bg-graphite-panel p-3 rounded-2xl border border-graphite-border shadow-2xl -translate-y-6">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrC65pKqIJnnhoGD8bX_2SkLNsYMX8keze7_aMtsvsyyS06wbejAgwTH_XGyne7Wua2WOpHlqyiAUM3EqpmVrq4TvY9-rQ86Wjd1sCBVzqUp9ZxchCbtm_QXpHodIWDlST5UYxZn1vCR54v10iJpchFBN142rzECkUUP-zZ49pRhbjlLVR_lGXhGRTZO5ZusdEu0R6sFwG8BrwkI2n8biZzWPDlw8uFcl36lPmrGa-acxrUg1MjgCJLuS9fJY4Bu" alt="Doku Kartelası" class="w-full h-48 object-cover rounded-xl">
+          <div class="pt-3 flex justify-between items-center text-xs"><span class="font-semibold">Düğüm 03 · Keten Kartelası</span><span class="font-mono text-ochre">BAĞLI</span></div>
+        </div>
       </div>
     </section>
 
-    <section class="grid grid-cols-2 gap-5">
-      <div class="bg-board text-graphite p-5 rounded-2xl">
-        <div class="font-mono text-[10px] text-tangerine font-bold">MATERYAL BAĞLANTISI</div>
-        <div class="font-display font-bold text-xl mt-1">Mat Fırçalanmış Yüzey</div>
-        <p class="text-xs text-graphite/75 mt-2">Kenar pahı 1.5mm · Ekip onayı tamamlandı.</p>
+    <!-- Section 2: Node Inspector + Team Comments + Asset Library -->
+    <section class="grid grid-cols-12 gap-6 z-10">
+      <div class="col-span-4 bg-graphite-panel border border-graphite-border rounded-2xl p-5">
+        <div class="font-mono text-[10px] text-tangerine uppercase mb-3">02 · DÜĞÜM DENETÇİSİ</div>
+        <div id="ins-name" class="font-display font-bold text-lg">Düğüm 01 · Eloksallı Kadran</div>
+        <div class="grid grid-cols-2 gap-2.5 mt-4 font-mono text-xs">
+          <div class="p-3 rounded-xl bg-graphite border border-graphite-border"><div class="text-[10px] text-ivory-muted">BOYUT</div><div id="ins-size" class="text-tangerine mt-0.5">480×360 px</div></div>
+          <div class="p-3 rounded-xl bg-graphite border border-graphite-border"><div class="text-[10px] text-ivory-muted">ÖZELLİK</div><div id="ins-spec" class="mt-0.5">1.5 mm Pah</div></div>
+        </div>
+        <div class="mt-4 pt-3 border-t border-graphite-border flex justify-between text-xs font-mono">
+          <span class="text-ivory-muted">KATMAN KİLİDİ</span><span class="text-ochre">AÇIK ○</span>
+        </div>
       </div>
-      <div class="bg-graphite-panel border border-graphite-border p-5 rounded-2xl text-xs">
-        <div class="font-mono text-[10px] text-ochre mb-2">EKİP YORUMLARI</div>
-        <p class="text-ivory/85">Eloksal tonu CNC prototiple birebir uyuşuyor ✓</p>
+
+      <div class="col-span-4 bg-graphite-panel border border-graphite-border rounded-2xl p-5">
+        <div class="font-mono text-[10px] text-ochre uppercase mb-3">03 · EKİP YORUMLARI (2)</div>
+        <div class="space-y-3 text-xs">
+          <div class="p-3 rounded-xl bg-graphite border border-graphite-border">
+            <div class="flex justify-between font-mono text-[10px] text-tangerine"><span>SERHAT SOLMAZ</span><span>14:12</span></div>
+            <p class="text-ivory/85 mt-1">Kadran üzerindeki mikro çizgi aralığını 1.5° daralttık.</p>
+          </div>
+          <div class="p-3 rounded-xl bg-graphite border border-graphite-border">
+            <div class="flex justify-between font-mono text-[10px] text-ochre"><span>ELİF K. (ENDÜSTRİYEL)</span><span>14:28</span></div>
+            <p class="text-ivory/85 mt-1">Eloksal tonu CNC prototiple birebir uyuşuyor ✓</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-span-4 bg-graphite-panel border border-graphite-border rounded-2xl p-5 flex flex-col justify-between">
+        <div>
+          <div class="font-mono text-[10px] text-ivory-muted uppercase mb-3">04 · VARLIK KÜTÜPHANESİ</div>
+          <div class="grid grid-cols-2 gap-2.5 text-xs font-mono">
+            <div class="p-3 rounded-xl bg-graphite border border-graphite-border">Kadran_v4.step</div>
+            <div class="p-3 rounded-xl bg-graphite border border-graphite-border">Keten_320.png</div>
+            <div class="p-3 rounded-xl bg-graphite border border-graphite-border">Palet_2026.ase</div>
+            <div class="p-3 rounded-xl bg-graphite border border-graphite-border">Tipografi.woff2</div>
+          </div>
+        </div>
+        <button onclick="this.textContent=&#39;Tuval Dışa Aktarıldı ●&#39;" class="mt-4 w-full py-2.5 rounded-xl bg-tangerine text-graphite font-mono text-xs font-bold">Üretim Paketini Dışa Aktar</button>
       </div>
     </section>
 
-    <footer class="text-center font-mono text-[11px] text-ivory-muted">SERHAT SOLMAZ · CODEBYKHAOS®</footer>
+    <footer class="flex justify-center z-20">
+      <div class="px-6 py-2.5 rounded-full bg-graphite-panel border border-graphite-border flex items-center gap-6 text-xs font-mono">
+        <span class="text-tangerine font-semibold">● SEÇİM ARACI</span>
+        <span class="text-ivory-muted">DÜĞÜM EKLE</span>
+        <span class="text-ivory-muted">SERHAT SOLMAZ · CODEBYKHAOS®</span>
+      </div>
+    </footer>
   </div>
+  <script>
+    function selectNode(n, s, sp) {
+      document.getElementById('ins-name').textContent = n;
+      document.getElementById('ins-size').textContent = s;
+      document.getElementById('ins-spec').textContent = sp;
+    }
+  </script>
 
 
 </body></html>
