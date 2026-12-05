@@ -1003,7 +1003,7 @@ document.addEventListener('DOMContentLoaded', function () {
     frame.setAttribute('scrolling', 'yes');
     frame.style.margin = '0 auto';
     stage.style.display = 'flex';
-    stage.style.alignItems = 'center';
+    stage.style.alignItems = device === 'desktop' ? 'stretch' : 'flex-start';
     stage.style.justifyContent = 'center';
     stage.style.overflow = 'auto';
     deviceButtons.forEach(function (button) {
