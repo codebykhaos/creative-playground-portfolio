@@ -1,7 +1,7 @@
 <!DOCTYPE html><html lang="tr"><head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>05 — FRAME / 05 | Tablet Kolaj</title>
+  <title>05 | Responsive Tablet</title>
   <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
   <script id="tailwind-config">tailwind.config = {
   theme: {
@@ -24,36 +24,143 @@
 };
 </script>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&amp;family=Space+Grotesk:wght@700&amp;family=Space+Mono:wght@400;700&amp;display=swap" rel="stylesheet">
+  <style>
+    @keyframes tickerL { 0% { transform: translateX(0); } 100% { transform: translateX(-50%); } }
+    @keyframes tickerR { 0% { transform: translateX(-50%); } 100% { transform: translateX(0); } }
+    .tk-l { display: flex; width: max-content; animation: tickerL 16s linear infinite; }
+    .tk-r { display: flex; width: max-content; animation: tickerR 20s linear infinite; }
+  </style>
+
+<style id="stitch-responsive-complete">*,*::before,*::after{box-sizing:border-box}html,body{width:100%;max-width:100%;overflow-x:hidden}img,svg,video,canvas{max-width:100%}table{max-width:100%}@media(max-width:1024px){body{font-size:14px}.gap-12{gap:2rem!important}.gap-10{gap:1.75rem!important}.gap-8{gap:1.5rem!important}.gap-6{gap:1rem!important}.p-8{padding:1.5rem!important}.px-8{padding-left:1.5rem!important;padding-right:1.5rem!important}.text-6xl{font-size:3.25rem!important}.text-5xl{font-size:2.8rem!important}}@media(max-width:767px){body{font-size:14px}body>div{width:100%;max-width:100%;overflow-x:hidden}main,header,footer{max-width:100%}[class*="grid-cols-"]{grid-template-columns:minmax(0,1fr)!important}[class*="col-span-"]{grid-column:1/-1!important}[class*="row-span-"]{grid-row:auto!important}aside{width:100%!important;max-width:100%;min-width:0;min-height:0}main{width:100%;min-width:0;padding:1rem!important}header,footer{flex-wrap:wrap;gap:.75rem}nav{max-width:100%;flex-wrap:wrap}.p-8,.p-6{padding:1rem!important}.p-5{padding:.875rem!important}.px-8,.px-6{padding-left:1rem!important;padding-right:1rem!important}.py-8{padding-top:1rem!important;padding-bottom:1rem!important}.gap-12{gap:1.5rem!important}.gap-10{gap:1.25rem!important}.gap-8{gap:1rem!important}.gap-6{gap:.875rem!important}.text-6xl{font-size:2.5rem!important}.text-5xl{font-size:2.25rem!important}.text-4xl{font-size:2rem!important}.text-3xl{font-size:1.65rem!important}svg{height:auto;max-height:100vw}table{display:block;overflow-x:auto;white-space:nowrap}input,select,textarea,button{max-width:100%}}</style>
 </head>
-<body class="bg-cobalt text-canvas font-body antialiased">
-  <div class="flex flex-col">
-    <div class="bg-lime text-pitch py-2 px-6 border-b-2 border-pitch font-mono text-xs font-bold flex justify-between">
-      <span>★ FRAME / 05 KAMPANYA STÜDYOSU</span><span>BEYOĞLU · 2026</span>
+<body class="bg-cobalt text-canvas font-body antialiased overflow-x-hidden">
+  <div class="flex flex-col relative">
+    <!-- Top Marquee -->
+    <div class="bg-lime text-pitch py-2 border-b-2 border-pitch font-mono text-xs font-bold uppercase overflow-hidden">
+      <div class="tk-l">
+        <span class="px-6">★ FRAME / 05 KAMPANYA STÜDYOSU</span><span class="px-6">★ KÜLTÜREL KIRILMA</span><span class="px-6">★ GÖRSEL PROVOKASYON</span>
+        <span class="px-6">★ FRAME / 05 KAMPANYA STÜDYOSU</span><span class="px-6">★ KÜLTÜREL KIRILMA</span><span class="px-6">★ GÖRSEL PROVOKASYON</span>
+      </div>
     </div>
 
-    <section class="p-8 grid grid-cols-12 gap-6 items-center">
-      <div class="col-span-7">
-        <h1 class="font-display font-bold text-5xl leading-[0.92]">SIRADANI <span class="bg-lime text-pitch px-2 inline-block -rotate-1 border-2 border-pitch">PARÇALA,</span> SES GETİR.</h1>
-        <p class="text-xs text-canvas/90 mt-4">Lansman filmleri, sokak afişleri ve deneysel dijital kampanyalar.</p>
+    <!-- Tilted Zine Collage Stage -->
+    <section class="px-10 py-12 grid grid-cols-12 gap-6 items-center relative">
+      <div class="col-span-7 z-10">
+        <div class="inline-block bg-vermilion text-canvas font-mono text-xs font-bold px-3 py-1 -rotate-2 border-2 border-pitch shadow-[4px_4px_0px_#111]">
+          BAĞIMSIZ AJANS · İSTANBUL / BEYOĞLU
+        </div>
+        <h1 class="font-display font-bold text-[82px] leading-[0.9] tracking-tight mt-6">
+          SIRADANI<br>
+          <span class="bg-lime text-pitch px-3 inline-block -rotate-1 border-2 border-pitch">PARÇALA,</span><br>
+          SES GETİR.
+        </h1>
+        <p class="text-sm text-canvas/90 max-w-md mt-5 leading-relaxed">
+          Markalar için kuralları büken lansman filmleri, sokak afişleri, deneysel dijital kampanyalar ve yüksek enerjili görsel kimlikler üretiyoruz.
+        </p>
+        <div class="mt-7 flex items-center gap-4">
+          <button onclick="shuffleZine()" class="px-6 py-3.5 bg-pitch text-lime font-mono text-xs font-bold uppercase border-2 border-lime hover:bg-lime hover:text-pitch transition-colors">
+            Kolajı Karıştır ↻
+          </button>
+          <span id="zine-label" class="font-mono text-xs bg-canvas text-pitch px-3 py-2 border-2 border-pitch font-bold">
+            KARE #01 · SONİK FESTİVAL
+          </span>
+        </div>
       </div>
-      <div class="col-span-5">
-        <div class="bg-canvas text-pitch p-2 border-2 border-pitch shadow-[8px_8px_0px_#D8FF3E] rotate-2">
-          <img src="https://lh3.googleusercontent.com/aida/ALJJyrAS_q9VrT8kud1omdt37sScs1UfmRq_zeSVXPCRxdAuAnIZPrByKQp_59B52uz-aswedsa3LDI48C9K6EWaHHpVpIYrlUZgcT0yjwxi7Xzkdqwi5GAZv7Po6pDXhQ4UsaozJfYC7OQ9UG_lx1KZOKYO9lBXFlH3i3wVj3_chmb8Z72FgLXYc_ve3JL5f7Luk3Waq0TmeTBke9ngdUYx0EeQEQHf_onJO4vS6ws8KrXeVnmYmYhSxW9N" alt="Kolaj" class="w-full h-48 object-cover border-2 border-pitch">
+
+      <div class="col-span-5 relative flex items-center justify-center">
+        <div id="zine-card" class="bg-canvas text-pitch p-3 border-2 border-pitch shadow-[12px_12px_0px_#D8FF3E] rotate-2 transition-transform duration-300 w-full max-w-md">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrAS_q9VrT8kud1omdt37sScs1UfmRq_zeSVXPCRxdAuAnIZPrByKQp_59B52uz-aswedsa3LDI48C9K6EWaHHpVpIYrlUZgcT0yjwxi7Xzkdqwi5GAZv7Po6pDXhQ4UsaozJfYC7OQ9UG_lx1KZOKYO9lBXFlH3i3wVj3_chmb8Z72FgLXYc_ve3JL5f7Luk3Waq0TmeTBke9ngdUYx0EeQEQHf_onJO4vS6ws8KrXeVnmYmYhSxW9N" alt="Kampanya Kolajı" class="w-full h-72 object-cover border-2 border-pitch">
+          <div class="pt-3 flex justify-between font-mono text-xs font-bold">
+            <span>360° AÇIKHAVA</span>
+            <span class="text-vermilion">2026 SEÇKİSİ</span>
+          </div>
+        </div>
+        <div class="absolute -top-4 -right-2 w-24 h-24 rounded-full bg-vermilion text-canvas border-2 border-pitch flex items-center justify-center font-mono text-xs font-bold text-center -rotate-12 shadow-[4px_4px_0px_#111]">
+          CANLI<br>REEL ↗
         </div>
       </div>
     </section>
 
-    <section class="bg-canvas text-pitch border-y-2 border-pitch p-8 grid grid-cols-2 gap-4">
-      <div class="bg-lime p-4 border-2 border-pitch shadow-[4px_4px_0px_#111]"><div class="font-mono text-[10px] font-bold">01 / FESTİVAL</div><div class="font-display font-bold text-xl mt-1">Sonik İstanbul</div><div class="font-mono text-[11px] font-bold mt-3">+310% BİLET SATIŞI</div></div>
-      <div class="bg-vermilion text-canvas p-4 border-2 border-pitch shadow-[4px_4px_0px_#111]"><div class="font-mono text-[10px] font-bold">02 / LANSMAN</div><div class="font-display font-bold text-xl mt-1">Neon Kinetik</div><div class="font-mono text-[11px] font-bold mt-3">8.4M REEL İZLENME</div></div>
-      <div class="bg-cobalt text-canvas p-4 border-2 border-pitch shadow-[4px_4px_0px_#111]"><div class="font-mono text-[10px] font-bold">03 / KÜLTÜR</div><div class="font-display font-bold text-xl mt-1">Beyoğlu Ritmi</div><div class="font-mono text-[11px] font-bold mt-3">18 MEKÂN · 1 ROTA</div></div>
-      <div class="bg-pitch text-lime p-4 border-2 border-pitch shadow-[4px_4px_0px_#1638F4]"><div class="font-mono text-[10px] font-bold">04 / SPOR</div><div class="font-display font-bold text-xl mt-1">Hız Sınırı Yok</div><div class="font-mono text-[11px] font-bold mt-3">1.200 BİSİKLETLİ</div></div>
+    <!-- Section 2: 4-Block Color-Blocked Campaign Showcase -->
+    <section class="bg-canvas text-pitch border-y-2 border-pitch px-10 py-12">
+      <div class="flex items-end justify-between mb-8">
+        <div>
+          <span class="font-mono text-xs font-bold bg-vermilion text-canvas px-2 py-0.5 border border-pitch">02 · KAMPANYA ARŞİVİ</span>
+          <h2 class="font-display font-bold text-4xl mt-2">Ses Getiren İşler</h2>
+        </div>
+        <span class="font-mono text-xs font-bold">4 KÜLTÜREL VAKA · 2025–2026</span>
+      </div>
+
+      <div class="grid grid-cols-4 gap-5">
+        <div class="bg-lime p-5 border-2 border-pitch shadow-[6px_6px_0px_#111] flex flex-col justify-between">
+          <div>
+            <div class="font-mono text-[10px] font-bold">01 / FESTİVAL</div>
+            <h3 class="font-display font-bold text-2xl mt-2">Sonik İstanbul</h3>
+            <p class="text-xs mt-2">120 bilboard, kinetik metro ekranları ve 4.2M sosyal erişim.</p>
+          </div>
+          <div class="mt-6 pt-3 border-t border-pitch font-mono text-xs font-bold">+310% BİLET SATIŞI</div>
+        </div>
+        <div class="bg-vermilion text-canvas p-5 border-2 border-pitch shadow-[6px_6px_0px_#111] flex flex-col justify-between">
+          <div>
+            <div class="font-mono text-[10px] font-bold">02 / LANSMAN</div>
+            <h3 class="font-display font-bold text-2xl mt-2">Neon Kinetik</h3>
+            <p class="text-xs mt-2">Gece koşu kulübü için fosforlu zine ve AR sokak posterleri.</p>
+          </div>
+          <div class="mt-6 pt-3 border-t border-pitch font-mono text-xs font-bold">8.4M REEL İZLENME</div>
+        </div>
+        <div class="bg-cobalt text-canvas p-5 border-2 border-pitch shadow-[6px_6px_0px_#111] flex flex-col justify-between">
+          <div>
+            <div class="font-mono text-[10px] font-bold">03 / KÜLTÜR</div>
+            <h3 class="font-display font-bold text-2xl mt-2">Beyoğlu Ritmi</h3>
+            <p class="text-xs mt-2">Bağımsız plak dükkanları için ortak ses haritası ve vinil serisi.</p>
+          </div>
+          <div class="mt-6 pt-3 border-t border-canvas/40 font-mono text-xs font-bold">18 MEKÂN · 1 ROTA</div>
+        </div>
+        <div class="bg-pitch text-lime p-5 border-2 border-pitch shadow-[6px_6px_0px_#1638F4] flex flex-col justify-between">
+          <div>
+            <div class="font-mono text-[10px] font-bold">04 / SPOR</div>
+            <h3 class="font-display font-bold text-2xl mt-2">Hız Sınırı Yok</h3>
+            <p class="text-xs text-canvas/85 mt-2">Kadıköy bisiklet kolektifi için tipografik forma ve gece sürüşü.</p>
+          </div>
+          <div class="mt-6 pt-3 border-t border-lime/40 font-mono text-xs font-bold">1.200 BİSİKLETLİ</div>
+        </div>
+      </div>
     </section>
 
-    <footer class="bg-pitch text-lime py-3 px-6 font-mono text-xs font-bold flex justify-between">
-      <span>FRAME / 05</span><span>SERHAT SOLMAZ · CODEBYKHAOS®</span>
-    </footer>
+    <!-- Section 3: Agency Manifesto & Quick Brief Strip -->
+    <section class="px-10 py-10 grid grid-cols-12 gap-6 items-center">
+      <div class="col-span-8">
+        <div class="font-mono text-xs text-lime font-bold mb-2">03 · MANİFESTO</div>
+        <h2 class="font-display font-bold text-3xl leading-tight">
+          &#34;İyi tasarım göze batmaz&#34; diyenlere katılmıyoruz. Doğru anda, doğru yerde göze batmak her şeyi değiştirir.
+        </h2>
+      </div>
+      <div class="col-span-4 flex justify-end">
+        <button onclick="this.textContent=&#39;BRİEF FORMU AÇILDI ★&#39;" class="px-6 py-4 bg-lime text-pitch font-mono text-xs font-bold uppercase border-2 border-pitch shadow-[6px_6px_0px_#111]">
+          Kampanya Başlat →
+        </button>
+      </div>
+    </section>
+
+    <!-- Bottom Reverse Marquee -->
+    <div class="bg-pitch text-lime py-2.5 border-t-2 border-lime font-mono text-xs font-bold uppercase overflow-hidden">
+      <div class="tk-r">
+        <span class="px-6">SERHAT SOLMAZ · CODEBYKHAOS®</span><span class="px-6">★ NEON KİNETİK</span><span class="px-6">★ BEYOĞLU RİTMİ</span>
+        <span class="px-6">SERHAT SOLMAZ · CODEBYKHAOS®</span><span class="px-6">★ NEON KİNETİK</span><span class="px-6">★ BEYOĞLU RİTMİ</span>
+      </div>
+    </div>
   </div>
+  <script>
+    const zines = ['KARE #01 · SONİK FESTİVAL', 'KARE #02 · NEON KİNETİK', 'KARE #03 · HIZ SINIRI YOK'];
+    let zi = 0;
+    function shuffleZine() {
+      zi = (zi + 1) % zines.length;
+      document.getElementById('zine-label').textContent = zines[zi];
+      const card = document.getElementById('zine-card');
+      card.classList.toggle('rotate-2');
+      card.classList.toggle('-rotate-2');
+    }
+  </script>
 
 
 </body></html>
