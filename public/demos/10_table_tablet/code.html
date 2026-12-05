@@ -1,7 +1,7 @@
 <!DOCTYPE html><html lang="tr"><head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>10 — TABLE | Tablet</title>
+  <title>10 | Responsive Tablet</title>
   <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
   <script id="tailwind-config">tailwind.config = {
   theme: {
@@ -24,43 +24,129 @@
 };
 </script>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&amp;family=Playfair+Display:ital,wght@0,600;0,700;1,400&amp;display=swap" rel="stylesheet">
+  <style>
+    @keyframes spinSeal { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+    .seal-spin { animation: spinSeal 28s linear infinite; }
+  </style>
+
+<style id="stitch-responsive-complete">*,*::before,*::after{box-sizing:border-box}html,body{width:100%;max-width:100%;overflow-x:hidden}img,svg,video,canvas{max-width:100%}table{max-width:100%}@media(max-width:1024px){body{font-size:14px}.gap-12{gap:2rem!important}.gap-10{gap:1.75rem!important}.gap-8{gap:1.5rem!important}.gap-6{gap:1rem!important}.p-8{padding:1.5rem!important}.px-8{padding-left:1.5rem!important;padding-right:1.5rem!important}.text-6xl{font-size:3.25rem!important}.text-5xl{font-size:2.8rem!important}}@media(max-width:767px){body{font-size:14px}body>div{width:100%;max-width:100%;overflow-x:hidden}main,header,footer{max-width:100%}[class*="grid-cols-"]{grid-template-columns:minmax(0,1fr)!important}[class*="col-span-"]{grid-column:1/-1!important}[class*="row-span-"]{grid-row:auto!important}aside{width:100%!important;max-width:100%;min-width:0;min-height:0}main{width:100%;min-width:0;padding:1rem!important}header,footer{flex-wrap:wrap;gap:.75rem}nav{max-width:100%;flex-wrap:wrap}.p-8,.p-6{padding:1rem!important}.p-5{padding:.875rem!important}.px-8,.px-6{padding-left:1rem!important;padding-right:1rem!important}.py-8{padding-top:1rem!important;padding-bottom:1rem!important}.gap-12{gap:1.5rem!important}.gap-10{gap:1.25rem!important}.gap-8{gap:1rem!important}.gap-6{gap:.875rem!important}.text-6xl{font-size:2.5rem!important}.text-5xl{font-size:2.25rem!important}.text-4xl{font-size:2rem!important}.text-3xl{font-size:1.65rem!important}svg{height:auto;max-height:100vw}table{display:block;overflow-x:auto;white-space:nowrap}input,select,textarea,button{max-width:100%}}</style>
 </head>
-<body class="bg-espresso text-linen font-sans antialiased p-7">
-  <div class="flex flex-col gap-8">
-    <header class="flex justify-between items-center border-b border-linen/15 pb-3">
-      <span class="font-editorial font-bold text-xl">TABLE</span>
-      <span class="text-xs uppercase tracking-widest text-saffron">NİŞANTAŞI · KARAKÖY</span>
+<body class="bg-espresso text-linen font-sans antialiased">
+  <div class="flex flex-col gap-12 p-10 relative">
+    <header class="flex items-center justify-between border-b border-linen/15 pb-4">
+      <span class="font-editorial font-bold text-2xl tracking-wide text-linen">TABLE</span>
+      <span class="text-xs uppercase tracking-[0.22em] text-saffron font-semibold">ŞEFİN TADIM MASASI · NİŞANTAŞI</span>
+      <span class="text-xs text-linen/60">SERHAT SOLMAZ · CODEBYKHAOS®</span>
     </header>
 
-    <section class="grid grid-cols-12 gap-6 items-center">
-      <div class="col-span-7 relative rounded-3xl overflow-hidden border border-linen/15">
-        <img src="https://lh3.googleusercontent.com/aida/ALJJyrDMuVxkxW2r6TgvS3-tkNMGDa2iiCp_Pq6IiIfYnL5Oumdr_EPyz_mLhPCGh2RuTEb40gan_2cPVf65HiqF81esNUViXZntfIg-XSX50JwD6nqFGP7BSVbL5fGmK3ZFbKe5funFbSbRki-Xyloja4OtEjKGcyBvJWqtLoOkJ8lRSKcOhfTXcmqyK8I8-h6abWQm_OSSfex9iapaK_5hJHtvt96RRqruvFcyVOmMf4UX09U1R9EDWBCPrQ" alt="Safranlı Makarna" class="w-full h-64 object-cover">
-        <div class="absolute inset-0 bg-gradient-to-t from-espresso via-transparent to-transparent"></div>
-        <div class="absolute bottom-4 left-5"><div class="text-[10px] text-saffron uppercase">KURS 02</div><h1 class="font-editorial text-3xl font-bold">Osteria Nar — Tagliolini</h1></div>
+    <!-- Section 1: Gastronomic Stage & Reservation Ticket -->
+    <section class="grid grid-cols-12 gap-10 items-center">
+      <div class="col-span-7 relative">
+        <div class="rounded-[36px] overflow-hidden border border-linen/15 relative">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrDMuVxkxW2r6TgvS3-tkNMGDa2iiCp_Pq6IiIfYnL5Oumdr_EPyz_mLhPCGh2RuTEb40gan_2cPVf65HiqF81esNUViXZntfIg-XSX50JwD6nqFGP7BSVbL5fGmK3ZFbKe5funFbSbRki-Xyloja4OtEjKGcyBvJWqtLoOkJ8lRSKcOhfTXcmqyK8I8-h6abWQm_OSSfex9iapaK_5hJHtvt96RRqruvFcyVOmMf4UX09U1R9EDWBCPrQ" alt="Safranlı El Yapımı Makarna" class="w-full h-[420px] object-cover">
+          <div class="absolute inset-0 bg-gradient-to-t from-espresso via-transparent to-transparent"></div>
+          <div class="absolute bottom-6 left-7 right-7">
+            <span class="text-xs uppercase tracking-widest text-saffron font-semibold">KURS 02 / ODUN ATEŞİ</span>
+            <h1 class="font-editorial text-5xl font-bold mt-1">Osteria Nar — Safranlı Tagliolini</h1>
+          </div>
+        </div>
+        <div class="absolute -top-6 -right-6 w-28 h-28 rounded-full bg-saffron text-linen flex items-center justify-center p-2 shadow-xl seal-spin">
+          <span class="text-[10px] font-bold uppercase tracking-widest text-center leading-tight">★ ŞEFİN<br>SEÇKİSİ<br>2026 ★</span>
+        </div>
       </div>
-      <div class="col-span-5 bg-linen text-espresso rounded-3xl p-5 border-2 border-dashed border-espresso/20 space-y-3">
-        <div class="font-editorial text-xl font-bold">Masa Bileti #408</div>
-        <div class="text-xs flex justify-between font-semibold text-saffron"><span>20:15 · Teras</span><span>Seçili ✓</span></div>
-        <button class="w-full py-2.5 rounded-xl bg-espresso text-linen text-xs font-semibold">Masayı Ayırt</button>
+
+      <div class="col-span-5 bg-linen text-espresso rounded-3xl p-8 relative shadow-2xl border-2 border-dashed border-espresso/20 flex flex-col gap-6">
+        <div class="flex justify-between items-center border-b border-dashed border-espresso/25 pb-4">
+          <div>
+            <span class="text-[11px] uppercase tracking-widest text-saffron font-semibold">MASA BİLETİ #408</span>
+            <h2 class="font-editorial text-3xl font-bold mt-0.5">Bu Akşam · <span id="guest-cnt">2</span> Kişi</h2>
+          </div>
+          <span class="font-mono text-sm font-bold text-olive">★ 4.9</span>
+        </div>
+
+        <div class="flex gap-2 text-xs font-semibold">
+          <button onclick="setGuests(2)" class="px-3 py-1.5 rounded-full bg-espresso text-linen">2 Kişi</button>
+          <button onclick="setGuests(4)" class="px-3 py-1.5 rounded-full border border-espresso/25">4 Kişi</button>
+          <button onclick="setGuests(6)" class="px-3 py-1.5 rounded-full border border-espresso/25">6 Kişi (Şef Masası)</button>
+        </div>
+
+        <div class="flex flex-col gap-2.5 text-sm">
+          <button onclick="pickSlot(this)" class="slot-btn flex justify-between p-2.5 rounded-xl hover:bg-espresso/5 text-left"><span>19:00 · Şefin Barı</span><span class="text-ink-soft">2 Yer Kaldı</span></button>
+          <button onclick="pickSlot(this)" class="slot-btn flex justify-between p-2.5 rounded-xl bg-saffron/15 font-semibold text-saffron text-left"><span>20:15 · Teras Masası</span><span>Seçili ✓</span></button>
+          <button onclick="pickSlot(this)" class="slot-btn flex justify-between p-2.5 rounded-xl hover:bg-espresso/5 text-left"><span>21:30 · İç Salon</span><span class="text-ink-soft">Müsait</span></button>
+        </div>
+
+        <button onclick="this.textContent=&#39;Bilet Onaylandı · Masa #12 ✓&#39;" class="w-full py-4 rounded-2xl bg-espresso text-linen font-semibold text-sm hover:bg-saffron transition-colors">
+          Tadım Masasını Ayırt
+        </button>
       </div>
     </section>
 
-    <section class="grid grid-cols-2 gap-5">
-      <div class="p-5 rounded-3xl bg-linen/5 border border-linen/15">
-        <div class="text-[10px] text-saffron uppercase">KIŞ TADIM MENÜSÜ</div>
-        <h2 class="font-editorial text-xl font-bold mt-1">Ege Enginarı &amp; İsli Yoğurt</h2>
-        <p class="text-xs text-linen/70 mt-1">Ayvalık zeytinyağı ve fermente limon kabuğu ile.</p>
+    <!-- Section 2: 4-Course Interactive Tasting Menu + Neighborhood Discovery -->
+    <section class="grid grid-cols-12 gap-8 pt-6 border-t border-linen/15">
+      <div class="col-span-7 bg-linen/5 border border-linen/15 rounded-3xl p-7">
+        <div class="flex flex-wrap items-center justify-between gap-4 mb-5">
+          <div>
+            <span class="text-[11px] uppercase tracking-widest text-saffron font-semibold">02 · KIŞ TADIM MENÜSÜ</span>
+            <h2 class="font-editorial text-3xl font-bold mt-0.5">4 Aşamalı Gastronomi Akışı</h2>
+          </div>
+          <div class="flex gap-1.5 text-xs">
+            <button onclick="setCourse(0)" id="cs-0" class="px-3 py-1.5 rounded-full bg-saffron text-linen font-semibold">Başlangıç</button>
+            <button onclick="setCourse(1)" id="cs-1" class="px-3 py-1.5 rounded-full bg-linen/10 text-linen/70">Ara Sıcak</button>
+            <button onclick="setCourse(2)" id="cs-2" class="px-3 py-1.5 rounded-full bg-linen/10 text-linen/70">Ana Yemek</button>
+            <button onclick="setCourse(3)" id="cs-3" class="px-3 py-1.5 rounded-full bg-linen/10 text-linen/70">Tatlı</button>
+          </div>
+        </div>
+        <div class="p-6 rounded-2xl bg-espresso border border-linen/10">
+          <div id="cs-tag" class="font-mono text-[11px] text-saffron uppercase">KURS 01 · SOĞUK BAŞLANGIÇ</div>
+          <h3 id="cs-title" class="font-editorial text-2xl font-bold mt-1">Ege Enginarı &amp; Kömürde İsli Yoğurt</h3>
+          <p id="cs-desc" class="text-xs text-linen/75 mt-2 leading-relaxed">Erken hasat Ayvalık zeytinyağı, çıtır kapari yaprakları ve fermente limon kabuğu ile servis edilir.</p>
+          <div id="cs-pair" class="mt-4 pt-3 border-t border-linen/10 text-[11px] text-saffron font-mono">EŞLEŞTİRME: Narince Rezerv · 2023</div>
+        </div>
       </div>
-      <div class="p-5 rounded-3xl bg-linen/5 border border-linen/15 flex gap-3 items-center">
-        <img src="https://lh3.googleusercontent.com/aida/ALJJyrBOxP7UjWRzl-0sDYPO9noN6_7RjIaU8Uqqs_FbCyDkaNVCP94stTx0XMzBMSK54uAvlwdvskPav_JFcXhaP1LlFCU5SDDjjNwwVE7nTxIOQQr_bsLd00qrijHjynl0K9aDZt_62tLHmAhbWtJQQ80SBCIXmjYDpHu2rrkoYos7T6sbMtpshnIe4gCOxBj5dYXoYDiJfdIrXEe1cml2YDQljJD1_HGSjBLcN3WomOU8FalFYwj-zXtt" alt="Lokanta Kül" class="w-20 h-20 rounded-xl object-cover">
-        <div><div class="text-[10px] text-saffron uppercase">KARAKÖY</div><div class="font-editorial text-lg font-bold">Lokanta Kül</div><div class="text-[11px] text-linen/70">Kişi Başı: 3.400 ₺</div></div>
+
+      <div class="col-span-5 rounded-3xl overflow-hidden border border-linen/15 bg-linen/5 flex flex-col">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrBOxP7UjWRzl-0sDYPO9noN6_7RjIaU8Uqqs_FbCyDkaNVCP94stTx0XMzBMSK54uAvlwdvskPav_JFcXhaP1LlFCU5SDDjjNwwVE7nTxIOQQr_bsLd00qrijHjynl0K9aDZt_62tLHmAhbWtJQQ80SBCIXmjYDpHu2rrkoYos7T6sbMtpshnIe4gCOxBj5dYXoYDiJfdIrXEe1cml2YDQljJD1_HGSjBLcN3WomOU8FalFYwj-zXtt" alt="Lokanta Kül İç Mekân" class="w-full h-44 object-cover">
+        <div class="p-6 flex-1 flex flex-col justify-between">
+          <div>
+            <span class="text-[10px] uppercase tracking-widest text-saffron font-semibold">SEMT KEŞFİ · KARAKÖY</span>
+            <h3 class="font-editorial text-2xl font-bold mt-1">Lokanta Kül</h3>
+            <p class="text-xs text-linen/75 mt-1.5">Açık meşe ateşi, doğal şarap kavı ve 28 kişilik samimi şef tezgâhı.</p>
+          </div>
+          <div class="mt-4 flex justify-between text-xs text-linen/60">
+            <span>Kişi Başı: 3.400 ₺</span><span class="text-saffron">Son 3 Masa →</span>
+          </div>
+        </div>
       </div>
     </section>
 
-    <footer class="flex justify-between text-[11px] text-linen/50 border-t border-linen/15 pt-3">
-      <span>TABLE</span><span>SERHAT SOLMAZ · CODEBYKHAOS®</span>
+    <footer class="flex justify-between text-xs text-linen/50 border-t border-linen/15 pt-4">
+      <span>TABLE · GASTRONOMİ KOLEKSİYONU</span>
+      <span>SERHAT SOLMAZ · CODEBYKHAOS®</span>
     </footer>
   </div>
+  <script>
+    function setGuests(n) { document.getElementById('guest-cnt').textContent = n; }
+    function pickSlot(btn) {
+      document.querySelectorAll('.slot-btn').forEach(b => b.className = 'slot-btn flex justify-between p-2.5 rounded-xl hover:bg-espresso/5 text-left');
+      btn.className = 'slot-btn flex justify-between p-2.5 rounded-xl bg-saffron/15 font-semibold text-saffron text-left';
+    }
+    const courses = [
+      ['KURS 01 · SOĞUK BAŞLANGIÇ', 'Ege Enginarı & Kömürde İsli Yoğurt', 'Erken hasat Ayvalık zeytinyağı, çıtır kapari yaprakları ve fermente limon kabuğu ile servis edilir.', 'EŞLEŞTİRME: Narince Rezerv · 2023'],
+      ['KURS 02 · EL YAPIMI MAKARNA', 'Safranlı Tagliolini & Deniz Kestanesi', 'Odun ateşinde çektirilmiş kemik suyu emülsiyonu ve taze Karaburun safranı.', 'EŞLEŞTİRME: Emir Sek · Kapadokya'],
+      ['KURS 03 · ANA YEMEK', '48 Saat Dinlendirilmiş Kuzu Sırtı', 'Közlenmiş kereviz püresi, siyah sarımsak jus ve yabani kekik.', 'EŞLEŞTİRME: Öküzgözü–Boğazkere Kupajı'],
+      ['KURS 04 · TATLI', 'Yanık Sütlü Dondurma & İncir', 'Bozcaada incir reçeli, kavrulmuş fındık pralini ve tuzlu karamel.', 'EŞLEŞTİRME: Geç Hasat Bornova Misketi']
+    ];
+    function setCourse(i) {
+      document.getElementById('cs-tag').textContent = courses[i][0];
+      document.getElementById('cs-title').textContent = courses[i][1];
+      document.getElementById('cs-desc').textContent = courses[i][2];
+      document.getElementById('cs-pair').textContent = courses[i][3];
+      [0,1,2,3].forEach(idx => {
+        document.getElementById('cs-' + idx).className = idx === i ? 'px-3 py-1.5 rounded-full bg-saffron text-linen font-semibold' : 'px-3 py-1.5 rounded-full bg-linen/10 text-linen/70';
+      });
+    }
+  </script>
 
 
 </body></html>
