@@ -1,7 +1,7 @@
 <!DOCTYPE html><html lang="tr"><head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>16 — KINETIC | Mobil</title>
+  <title>16 | Responsive Mobile</title>
   <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
   <script id="tailwind-config">tailwind.config = {
   theme: {
@@ -24,29 +24,79 @@
 };
 </script>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500&amp;family=Syne:wght@700;800&amp;display=swap" rel="stylesheet">
+
+<style id="stitch-responsive-complete">*,*::before,*::after{box-sizing:border-box}html,body{width:100%;max-width:100%;overflow-x:hidden}img,svg,video,canvas{max-width:100%}table{max-width:100%}@media(max-width:1024px){body{font-size:14px}.gap-12{gap:2rem!important}.gap-10{gap:1.75rem!important}.gap-8{gap:1.5rem!important}.gap-6{gap:1rem!important}.p-8{padding:1.5rem!important}.px-8{padding-left:1.5rem!important;padding-right:1.5rem!important}.text-6xl{font-size:3.25rem!important}.text-5xl{font-size:2.8rem!important}}@media(max-width:767px){body{font-size:14px}body>div{width:100%;max-width:100%;overflow-x:hidden}main,header,footer{max-width:100%}[class*="grid-cols-"]{grid-template-columns:minmax(0,1fr)!important}[class*="col-span-"]{grid-column:1/-1!important}[class*="row-span-"]{grid-row:auto!important}aside{width:100%!important;max-width:100%;min-width:0;min-height:0}main{width:100%;min-width:0;padding:1rem!important}header,footer{flex-wrap:wrap;gap:.75rem}nav{max-width:100%;flex-wrap:wrap}.p-8,.p-6{padding:1rem!important}.p-5{padding:.875rem!important}.px-8,.px-6{padding-left:1rem!important;padding-right:1rem!important}.py-8{padding-top:1rem!important;padding-bottom:1rem!important}.gap-12{gap:1.5rem!important}.gap-10{gap:1.25rem!important}.gap-8{gap:1rem!important}.gap-6{gap:.875rem!important}.text-6xl{font-size:2.5rem!important}.text-5xl{font-size:2.25rem!important}.text-4xl{font-size:2rem!important}.text-3xl{font-size:1.65rem!important}svg{height:auto;max-height:100vw}table{display:block;overflow-x:auto;white-space:nowrap}input,select,textarea,button{max-width:100%}}</style>
 </head>
-<body class="bg-obsidian text-chrome font-sans antialiased p-5">
-  <div class="flex flex-col gap-5">
-    <header class="flex justify-between items-center border-b border-line-dark pb-3">
-      <span class="font-display font-extrabold text-base tracking-widest">KINETIC</span>
-      <span class="font-mono text-[10px] text-copper">₺12.900</span>
+<body class="bg-obsidian text-chrome font-sans antialiased">
+  <div class="flex flex-col gap-12 p-10 relative overflow-hidden">
+    <header class="flex items-center justify-between z-10 border-b border-line-dark pb-4">
+      <span class="font-display font-extrabold text-xl tracking-[0.2em]">KINETIC</span>
+      <span class="font-mono text-xs text-copper">SERİ 01 · MONOBLOK TİTANYUM</span>
+      <button onclick="this.textContent=&#39;Ön Sipariş Alındı ✓&#39;" class="px-5 py-2 rounded-full bg-copper text-chrome text-xs font-semibold">Ön Sipariş · ₺12.900</button>
     </header>
 
-    <h1 class="font-display font-extrabold text-3xl leading-[0.96]">SAF MEKANİK DENGE.</h1>
+    <!-- Section 1: 360° Spotlight Product Stage -->
+    <section class="relative flex flex-col items-center justify-center">
+      <div class="text-center z-10 mb-6">
+        <h1 class="font-display font-extrabold text-7xl leading-[0.94] tracking-tight">SAF MEKANİK<br>DENGE.</h1>
+      </div>
 
-    <div class="rounded-2xl overflow-hidden border border-line-dark bg-titanium">
-      <img src="https://lh3.googleusercontent.com/aida/ALJJyrB9k5SJ09evoHCwxC3H-WP6lT7O_9eniF8S75bRY9kEey_1vHJI2zYVpkwSptwO1JqMFCFB1fF3X9bBYhUMzGGwrgeTt1Uc4Lo2_Dn9PON27whZhgJinEYjQu1zS9rAxydVhK3f8PkstVzynIDCv5rkV1R5I8jIZJOIUsjCe7DmXHHDLA06_7gLcXR569xzDM62-uMI8oCf2zIcg_92HROcjnx88NH7HwYDMWgU59Xxa4BrT-0Sa1Dp" alt="KINETIC" class="w-full h-44 object-cover">
-      <div class="p-3 flex justify-between font-mono text-[10px] text-copper"><span>0.1ms Hall-Effect</span><span>8000 Hz</span></div>
-    </div>
+      <div class="relative w-full max-w-4xl rounded-3xl overflow-hidden border border-line-dark bg-titanium shadow-[0_0_100px_rgba(234,88,12,0.18)]">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrB9k5SJ09evoHCwxC3H-WP6lT7O_9eniF8S75bRY9kEey_1vHJI2zYVpkwSptwO1JqMFCFB1fF3X9bBYhUMzGGwrgeTt1Uc4Lo2_Dn9PON27whZhgJinEYjQu1zS9rAxydVhK3f8PkstVzynIDCv5rkV1R5I8jIZJOIUsjCe7DmXHHDLA06_7gLcXR569xzDM62-uMI8oCf2zIcg_92HROcjnx88NH7HwYDMWgU59Xxa4BrT-0Sa1Dp" alt="KINETIC Titanyum Klavye" class="w-full h-[380px] object-cover">
+        <div class="absolute top-20 left-24 flex items-center gap-2.5 bg-obsidian/90 border border-copper/60 px-3.5 py-2 rounded-full">
+          <span class="w-2.5 h-2.5 rounded-full bg-copper animate-ping"></span>
+          <span class="font-mono text-xs">0.1ms Hall-Effect Anahtar</span>
+        </div>
+        <div class="absolute bottom-20 right-24 flex items-center gap-2.5 bg-obsidian/90 border border-chrome/30 px-3.5 py-2 rounded-full">
+          <span class="w-2.5 h-2.5 rounded-full bg-chrome"></span>
+          <span class="font-mono text-xs">1.84 kg Grade-5 Titanyum</span>
+        </div>
+      </div>
+    </section>
 
-    <div class="p-4 rounded-2xl bg-titanium border border-line-dark font-mono text-[11px] space-y-1.5">
-      <div class="flex justify-between"><span class="text-chrome-muted">Gövde</span><span>Grade-5 Titanyum</span></div>
-      <div class="flex justify-between"><span class="text-chrome-muted">Pil</span><span>320 Saat</span></div>
-    </div>
+    <!-- Section 2: Finish Configurator & Engineering Specs -->
+    <section class="grid grid-cols-12 gap-8 max-w-5xl mx-auto w-full">
+      <div class="col-span-6 p-7 rounded-3xl bg-titanium border border-line-dark flex flex-col justify-between">
+        <div>
+          <span class="font-mono text-[10px] text-copper uppercase tracking-widest">02 · YÜZEY &amp; ANAHTAR SEÇİMİ</span>
+          <h2 class="font-display font-bold text-2xl mt-1">Gövde Kaplaması</h2>
+          <div class="flex gap-3 mt-5">
+            <button onclick="setFinish(&#39;Bakır Eloksal&#39;,&#39;Sınırlı Seri · +₺800&#39;)" id="fn-1" class="flex-1 p-3.5 rounded-2xl border-2 border-copper bg-obsidian text-left">
+              <div class="w-6 h-6 rounded-full bg-copper mb-2"></div>
+              <div class="text-xs font-semibold">Bakır Eloksal</div>
+            </button>
+            <button onclick="setFinish(&#39;Ham Titanyum&#39;,&#39;Doğal Fırçalı · Standart&#39;)" id="fn-2" class="flex-1 p-3.5 rounded-2xl border border-line-dark bg-obsidian/60 text-left">
+              <div class="w-6 h-6 rounded-full bg-chrome/70 mb-2"></div>
+              <div class="text-xs font-semibold">Ham Titanyum</div>
+            </button>
+            <button onclick="setFinish(&#39;Mat Karbon&#39;,&#39;DLC Kaplama · +₺1.200&#39;)" id="fn-3" class="flex-1 p-3.5 rounded-2xl border border-line-dark bg-obsidian/60 text-left">
+              <div class="w-6 h-6 rounded-full bg-zinc-800 border border-chrome/30 mb-2"></div>
+              <div class="text-xs font-semibold">Mat Karbon</div>
+            </button>
+          </div>
+        </div>
+        <div id="fn-out" class="mt-5 pt-4 border-t border-line-dark font-mono text-xs text-copper">Seçili: Bakır Eloksal · Sınırlı Seri · +₺800</div>
+      </div>
 
-    <button class="w-full py-3 rounded-xl bg-copper text-chrome font-mono text-xs font-bold">Ön Sipariş Ver</button>
-    <footer class="text-center font-mono text-[10px] text-chrome-muted">SERHAT SOLMAZ · CODEBYKHAOS®</footer>
+      <div class="col-span-6 p-7 rounded-3xl bg-titanium border border-line-dark">
+        <span class="font-mono text-[10px] text-chrome-muted uppercase tracking-widest">03 · MÜHENDİSLİK ÖZELLİKLERİ</span>
+        <h2 class="font-display font-bold text-2xl mt-1 mb-4">Donanım Mimarisi</h2>
+        <div class="divide-y divide-line-dark font-mono text-xs">
+          <div class="py-2.5 flex justify-between"><span class="text-chrome-muted">Yoklama Hızı</span><span class="text-copper font-bold">8.000 Hz Gerçek</span></div>
+          <div class="py-2.5 flex justify-between"><span class="text-chrome-muted">Akustik Sönümleme</span><span>Çift Katman Poron + Silikon</span></div>
+          <div class="py-2.5 flex justify-between"><span class="text-chrome-muted">Bağlantı</span><span>USB-C / 2.4GHz Düşük Gecikme</span></div>
+          <div class="py-2.5 flex justify-between"><span class="text-chrome-muted">Pil Ömrü</span><span>320 Saat (4.000 mAh)</span></div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="flex justify-between font-mono text-xs text-chrome-muted border-t border-line-dark pt-4">
+      <span>8000 HZ · 320 SAAT PİL</span><span>SERHAT SOLMAZ · CODEBYKHAOS®</span>
+    </footer>
   </div>
+  <script>
+    function setFinish(n, d) { document.getElementById('fn-out').textContent = 'Seçili: ' + n + ' · ' + d; }
+  </script>
 
 
 </body></html>
