@@ -1,7 +1,7 @@
 <!DOCTYPE html><html lang="tr"><head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>07 — MONEYFLOW | Tablet Kasa</title>
+  <title>07 | Responsive Tablet</title>
   <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
   <script id="tailwind-config">tailwind.config = {
   theme: {
@@ -26,44 +26,124 @@
 };
 </script>
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&amp;family=Plus+Jakarta+Sans:wght@400;600;700&amp;display=swap" rel="stylesheet">
+
+<style id="stitch-responsive-complete">*,*::before,*::after{box-sizing:border-box}html,body{width:100%;max-width:100%;overflow-x:hidden}img,svg,video,canvas{max-width:100%}table{max-width:100%}@media(max-width:1024px){body{font-size:14px}.gap-12{gap:2rem!important}.gap-10{gap:1.75rem!important}.gap-8{gap:1.5rem!important}.gap-6{gap:1rem!important}.p-8{padding:1.5rem!important}.px-8{padding-left:1.5rem!important;padding-right:1.5rem!important}.text-6xl{font-size:3.25rem!important}.text-5xl{font-size:2.8rem!important}}@media(max-width:767px){body{font-size:14px}body>div{width:100%;max-width:100%;overflow-x:hidden}main,header,footer{max-width:100%}[class*="grid-cols-"]{grid-template-columns:minmax(0,1fr)!important}[class*="col-span-"]{grid-column:1/-1!important}[class*="row-span-"]{grid-row:auto!important}aside{width:100%!important;max-width:100%;min-width:0;min-height:0}main{width:100%;min-width:0;padding:1rem!important}header,footer{flex-wrap:wrap;gap:.75rem}nav{max-width:100%;flex-wrap:wrap}.p-8,.p-6{padding:1rem!important}.p-5{padding:.875rem!important}.px-8,.px-6{padding-left:1rem!important;padding-right:1rem!important}.py-8{padding-top:1rem!important;padding-bottom:1rem!important}.gap-12{gap:1.5rem!important}.gap-10{gap:1.25rem!important}.gap-8{gap:1rem!important}.gap-6{gap:.875rem!important}.text-6xl{font-size:2.5rem!important}.text-5xl{font-size:2.25rem!important}.text-4xl{font-size:2rem!important}.text-3xl{font-size:1.65rem!important}svg{height:auto;max-height:100vw}table{display:block;overflow-x:auto;white-space:nowrap}input,select,textarea,button{max-width:100%}}</style>
 </head>
-<body class="bg-ivory text-ink font-sans antialiased p-7">
-  <div class="flex flex-col gap-8">
-    <header class="flex justify-between items-center border-b border-line-soft pb-3">
-      <span class="font-bold text-lg">MONEYFLOW</span>
-      <span class="font-mono text-xs text-emerald font-semibold">SERHAT SOLMAZ</span>
+<body class="bg-ivory text-ink font-sans antialiased">
+  <div class="flex flex-col gap-12 p-10">
+    <header class="flex items-center justify-between border-b border-line-soft pb-4">
+      <div class="flex items-center gap-2.5">
+        <span class="w-8 h-8 rounded-lg bg-emerald text-gold flex items-center justify-center font-bold">₺</span>
+        <span class="font-bold text-xl tracking-tight">MONEYFLOW</span>
+      </div>
+      <span class="font-mono text-xs text-ink-muted">KİŞİSEL KASA · ARALIK 2026</span>
+      <span class="font-mono text-xs text-emerald font-semibold">SERHAT SOLMAZ · CODEBYKHAOS®</span>
     </header>
 
-    <section class="grid grid-cols-12 gap-6 items-center">
-      <div class="col-span-6 rounded-3xl bg-emerald text-ivory p-6 shadow-xl flex flex-col justify-between h-48 border border-gold/40">
-        <div class="flex justify-between font-mono text-xs text-gold"><span>ANA HESAP · METAL</span><span>•••• 4829</span></div>
-        <div><div class="text-xs text-ivory/70">Kullanılabilir Bakiye</div><div class="font-mono text-3xl font-medium mt-1">₺184.420,50</div></div>
-        <div class="font-mono text-xs text-gold">BİRİKİM KASASI: ₺92.000,00</div>
+    <!-- Section 1: 3D Tilted Physical Card Stack & Simulator -->
+    <section class="grid grid-cols-12 gap-10 items-center">
+      <div class="col-span-5 relative flex flex-col items-center py-4">
+        <div class="w-full max-w-sm h-52 rounded-3xl bg-gold/85 text-emerald p-6 shadow-xl -rotate-6 translate-y-6 border border-emerald/15 flex flex-col justify-between">
+          <div class="flex justify-between font-mono text-xs"><span>BİRİKİM KASASI</span><span>%24 APY</span></div>
+          <div class="font-mono text-2xl font-medium">₺92.000,00</div>
+        </div>
+        <div class="w-full max-w-sm h-56 rounded-3xl bg-emerald text-ivory p-7 shadow-2xl rotate-2 -mt-36 relative z-10 border border-gold/40 flex flex-col justify-between hover:rotate-0 transition-transform duration-500">
+          <div class="flex justify-between items-center">
+            <span class="font-mono text-xs text-gold tracking-widest">ANA HESAP · METAL</span>
+            <span class="w-8 h-5 rounded bg-gold/30 border border-gold/60"></span>
+          </div>
+          <div>
+            <div class="text-xs text-ivory/70">Kullanılabilir Bakiye</div>
+            <div id="mf-main" class="font-mono text-3xl font-medium mt-1 tabular-nums">₺184.420,50</div>
+          </div>
+          <div class="flex justify-between font-mono text-xs text-ivory/75">
+            <span>•••• 4829</span><span>CODEBYKHAOS®</span>
+          </div>
+        </div>
       </div>
-      <div class="col-span-6 bg-card rounded-3xl p-6 border border-line-soft">
-        <div class="font-mono text-xs text-emerald">AYLIK TASARRUF GÜCÜ</div>
-        <div class="font-mono text-2xl font-bold text-emerald mt-1">+₺28.500 / ay</div>
-        <div class="flex justify-between font-mono text-xs text-ink-muted mt-4 pt-3 border-t border-line-soft">
-          <span>Gelir: ₺92.500</span><span>Gider: ₺38.140</span>
+
+      <div class="col-span-7 bg-card rounded-3xl p-8 border border-line-soft flex flex-col gap-5">
+        <div class="flex justify-between items-center">
+          <div>
+            <span class="font-mono text-xs text-emerald uppercase">OTOMATİK BİRİKİM SİMÜLATÖRÜ</span>
+            <h1 class="text-2xl font-bold mt-1">Aylık Tasarruf Gücü</h1>
+          </div>
+          <span id="mf-sim-out" class="font-mono text-2xl font-medium text-emerald tabular-nums">+₺28.500 / ay</span>
+        </div>
+        <input type="range" min="5000" max="60000" step="2500" value="28500" oninput="document.getElementById(&#39;mf-sim-out&#39;).textContent=&#39;+₺&#39;+Number(this.value).toLocaleString(&#39;tr-TR&#39;)+&#39; / ay&#39;" class="w-full accent-emerald cursor-pointer">
+        <div class="grid grid-cols-6 gap-3 items-end h-28 pt-2">
+          <div class="bg-emerald/25 rounded-t-xl h-10"></div>
+          <div class="bg-emerald/40 rounded-t-xl h-14"></div>
+          <div class="bg-emerald/55 rounded-t-xl h-18"></div>
+          <div class="bg-emerald/75 rounded-t-xl h-20"></div>
+          <div class="bg-emerald rounded-t-xl h-24"></div>
+          <div class="bg-gold rounded-t-xl h-28"></div>
+        </div>
+        <div class="flex justify-between font-mono text-xs text-ink-muted border-t border-line-soft pt-4">
+          <span>Gelir: ₺92.500</span>
+          <span>Gider: ₺38.140</span>
+          <span class="text-emerald font-semibold">Net Marj: %58,7</span>
         </div>
       </div>
     </section>
 
-    <section class="grid grid-cols-2 gap-6">
-      <div class="bg-card rounded-3xl p-5 border border-line-soft space-y-3 text-xs">
-        <div class="font-mono text-[10px] text-emerald uppercase">BÜTÇE LİMİTLERİ</div>
-        <div><div class="flex justify-between mb-1"><span>Konut &amp; Ofis</span><span class="font-mono">%92</span></div><div class="h-1.5 rounded-full bg-ivory"><div class="h-1.5 rounded-full bg-emerald w-[92%]"></div></div></div>
-        <div><div class="flex justify-between mb-1"><span>Gastronomi</span><span class="font-mono">%74</span></div><div class="h-1.5 rounded-full bg-ivory"><div class="h-1.5 rounded-full bg-gold w-[74%]"></div></div></div>
+    <!-- Section 2: Category Budget Progress & Recent Transactions -->
+    <section class="grid grid-cols-12 gap-8">
+      <div class="col-span-5 bg-card rounded-3xl p-7 border border-line-soft">
+        <span class="font-mono text-[11px] text-emerald uppercase">02 · AYLIK BÜTÇE LİMİTLERİ</span>
+        <h2 class="text-xl font-bold mt-1 mb-5">Kategori Harcama Takibi</h2>
+        <div class="space-y-4 text-xs">
+          <div>
+            <div class="flex justify-between mb-1.5"><span class="font-semibold">Konut &amp; Ofis Kirası</span><span class="font-mono">₺18.500 / ₺20.000</span></div>
+            <div class="h-2 rounded-full bg-ivory"><div class="h-2 rounded-full bg-emerald w-[92%]"></div></div>
+          </div>
+          <div>
+            <div class="flex justify-between mb-1.5"><span class="font-semibold">Gastronomi &amp; Kahve</span><span class="font-mono">₺7.420 / ₺10.000</span></div>
+            <div class="h-2 rounded-full bg-ivory"><div class="h-2 rounded-full bg-gold w-[74%]"></div></div>
+          </div>
+          <div>
+            <div class="flex justify-between mb-1.5"><span class="font-semibold">Yazılım &amp; Bulut Altyapı</span><span class="font-mono">₺4.890 / ₺8.000</span></div>
+            <div class="h-2 rounded-full bg-ivory"><div class="h-2 rounded-full bg-emerald/70 w-[61%]"></div></div>
+          </div>
+          <div>
+            <div class="flex justify-between mb-1.5"><span class="font-semibold">Seyahat &amp; Ulaşım</span><span class="font-mono">₺7.330 / ₺15.000</span></div>
+            <div class="h-2 rounded-full bg-ivory"><div class="h-2 rounded-full bg-emerald/50 w-[49%]"></div></div>
+          </div>
+        </div>
       </div>
-      <div class="bg-card rounded-3xl p-5 border border-line-soft text-xs space-y-2.5">
-        <div class="font-mono text-[10px] text-emerald uppercase">SON İŞLEMLER</div>
-        <div class="flex justify-between"><span>Danışmanlık #412</span><span class="font-mono text-emerald">+₺48.500</span></div>
-        <div class="flex justify-between"><span>Petra Roasting</span><span class="font-mono">-₺480</span></div>
+
+      <div class="col-span-7 bg-card rounded-3xl p-7 border border-line-soft">
+        <div class="flex justify-between items-center mb-4">
+          <div>
+            <span class="font-mono text-[11px] text-emerald uppercase">03 · HESAP HAREKETLERİ</span>
+            <h2 class="text-xl font-bold mt-0.5">Son İşlemler</h2>
+          </div>
+          <span class="font-mono text-xs text-emerald font-semibold">ARALIK 2026</span>
+        </div>
+        <div class="divide-y divide-line-soft text-xs">
+          <div class="py-3 flex justify-between items-center">
+            <div><div class="font-semibold">Tasarım Danışmanlık Faturası #412</div><div class="text-[11px] text-ink-muted">Kurumsal Havale · Bugün 14:20</div></div>
+            <span class="font-mono font-semibold text-emerald tabular-nums">+₺48.500,00</span>
+          </div>
+          <div class="py-3 flex justify-between items-center">
+            <div><div class="font-semibold">Petra Roasting Co. Gayrettepe</div><div class="text-[11px] text-ink-muted">Metal Kart •••• 4829 · Dün</div></div>
+            <span class="font-mono text-ink tabular-nums">-₺480,00</span>
+          </div>
+          <div class="py-3 flex justify-between items-center">
+            <div><div class="font-semibold">Figma &amp; Linear Kurumsal Abonelik</div><div class="text-[11px] text-ink-muted">Otomatik Ödeme · 12 Ara</div></div>
+            <span class="font-mono text-ink tabular-nums">-₺2.140,00</span>
+          </div>
+          <div class="py-3 flex justify-between items-center">
+            <div><div class="font-semibold">Otomatik Birikim Kasası Aktarımı</div><div class="text-[11px] text-ink-muted">Akıllı Kural · 10 Ara</div></div>
+            <span class="font-mono font-semibold text-emerald tabular-nums">₺12.000,00</span>
+          </div>
+        </div>
       </div>
     </section>
 
-    <footer class="flex justify-between font-mono text-[11px] text-ink-muted border-t border-line-soft pt-3">
-      <span>MONEYFLOW</span><span>CODEBYKHAOS®</span>
+    <footer class="flex justify-between font-mono text-xs text-ink-muted border-t border-line-soft pt-4">
+      <span>MONEYFLOW · AKILLI KASA VE VARLIK YÖNETİMİ</span>
+      <span>SERHAT SOLMAZ · CODEBYKHAOS®</span>
     </footer>
   </div>
 
