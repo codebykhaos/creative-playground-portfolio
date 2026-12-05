@@ -1,7 +1,7 @@
 <!DOCTYPE html><html lang="tr"><head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>18 — CIRCUIT | Mobil</title>
+  <title>18 | Responsive Mobile</title>
   <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
   <script id="tailwind-config">tailwind.config = {
   theme: {
@@ -25,29 +25,80 @@
 };
 </script>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500&amp;family=Space+Grotesk:wght@700&amp;display=swap" rel="stylesheet">
+  <style>
+    @keyframes packetFlow { to { stroke-dashoffset: -40; } }
+    .signal-trace { stroke-dasharray: 8 6; animation: packetFlow 1.4s linear infinite; }
+  </style>
+
+<style id="stitch-responsive-complete">*,*::before,*::after{box-sizing:border-box}html,body{width:100%;max-width:100%;overflow-x:hidden}img,svg,video,canvas{max-width:100%}table{max-width:100%}@media(max-width:1024px){body{font-size:14px}.gap-12{gap:2rem!important}.gap-10{gap:1.75rem!important}.gap-8{gap:1.5rem!important}.gap-6{gap:1rem!important}.p-8{padding:1.5rem!important}.px-8{padding-left:1.5rem!important;padding-right:1.5rem!important}.text-6xl{font-size:3.25rem!important}.text-5xl{font-size:2.8rem!important}}@media(max-width:767px){body{font-size:14px}body>div{width:100%;max-width:100%;overflow-x:hidden}main,header,footer{max-width:100%}[class*="grid-cols-"]{grid-template-columns:minmax(0,1fr)!important}[class*="col-span-"]{grid-column:1/-1!important}[class*="row-span-"]{grid-row:auto!important}aside{width:100%!important;max-width:100%;min-width:0;min-height:0}main{width:100%;min-width:0;padding:1rem!important}header,footer{flex-wrap:wrap;gap:.75rem}nav{max-width:100%;flex-wrap:wrap}.p-8,.p-6{padding:1rem!important}.p-5{padding:.875rem!important}.px-8,.px-6{padding-left:1rem!important;padding-right:1rem!important}.py-8{padding-top:1rem!important;padding-bottom:1rem!important}.gap-12{gap:1.5rem!important}.gap-10{gap:1.25rem!important}.gap-8{gap:1rem!important}.gap-6{gap:.875rem!important}.text-6xl{font-size:2.5rem!important}.text-5xl{font-size:2.25rem!important}.text-4xl{font-size:2rem!important}.text-3xl{font-size:1.65rem!important}svg{height:auto;max-height:100vw}table{display:block;overflow-x:auto;white-space:nowrap}input,select,textarea,button{max-width:100%}}</style>
 </head>
-<body class="bg-midnight text-surface font-sans antialiased p-5">
-  <div class="flex flex-col gap-5">
-    <header class="flex justify-between items-center border-b border-surface/15 pb-3">
-      <span class="font-display font-bold text-base">CIRCUIT</span>
-      <span class="font-mono text-[10px] text-mint">CANLI ●</span>
+<body class="bg-midnight text-surface font-sans antialiased">
+  <div class="flex flex-col gap-12 p-10">
+    <header class="flex items-center justify-between border-b border-surface/15 pb-4">
+      <div class="flex items-center gap-2.5"><span class="w-3 h-3 rounded-sm bg-cobalt"></span><span class="font-display font-bold text-lg">CIRCUIT</span></div>
+      <span class="font-mono text-xs text-mint">● CANLI SİNYAL AKIŞI · 99.99% SLA</span>
+      <span class="font-mono text-xs text-surface/60">SERHAT SOLMAZ · CODEBYKHAOS®</span>
     </header>
 
-    <h1 class="font-display font-bold text-3xl leading-tight">Servislerini <span class="text-cobalt">Canlı</span> Devrede Birleştir.</h1>
+    <!-- Section 1: Signal Circuit + 2-Step Onboarding -->
+    <section class="grid grid-cols-12 gap-10 items-center">
+      <div class="col-span-7 flex flex-col gap-6">
+        <h1 class="font-display font-bold text-6xl leading-[0.96]">
+          Servislerini <span class="text-cobalt">Canlı</span> Devrede Birleştir.
+        </h1>
+        <p class="text-sm text-surface/75 max-w-lg">
+          Webhook, veritabanı ve yapay zekâ düğümlerini kod yazmadan milisaniye hızında birbirine bağlayın.
+        </p>
+        <div class="bg-surface/5 border border-surface/15 rounded-3xl p-6">
+          <svg class="w-full h-40" viewBox="0 0 560 160" fill="none">
+            <path d="M90 80 H220 C250 80, 250 35, 290 35 H420" stroke="#2563EB" stroke-width="3" class="signal-trace"></path>
+            <path d="M220 80 C250 80, 250 125, 290 125 H420" stroke="#10B981" stroke-width="3" class="signal-trace"></path>
+            <rect x="10" y="55" width="90" height="50" rx="12" fill="#0F172A" stroke="#2563EB" stroke-width="2"></rect>
+            <text x="26" y="84" fill="#F8FAFC" font-size="11" font-family="monospace">Webhook</text>
+            <rect x="420" y="10" width="120" height="50" rx="12" fill="#0F172A" stroke="#2563EB" stroke-width="2"></rect>
+            <text x="438" y="39" fill="#F8FAFC" font-size="11" font-family="monospace">Doğrula</text>
+            <rect x="420" y="100" width="120" height="50" rx="12" fill="#0F172A" stroke="#10B981" stroke-width="2"></rect>
+            <text x="438" y="129" fill="#F8FAFC" font-size="11" font-family="monospace">Yayınla</text>
+          </svg>
+        </div>
+      </div>
 
-    <div class="bg-surface text-midnight rounded-2xl p-4 space-y-2.5">
-      <div class="font-mono text-[10px] text-cobalt font-semibold">14 GÜN ÜCRETSİZ</div>
-      <input type="email" placeholder="E-posta adresiniz" class="w-full rounded-lg border-line text-xs py-2 px-3">
-      <button class="w-full py-2.5 rounded-lg bg-cobalt text-surface font-semibold text-xs">Devreyi Başlat</button>
-    </div>
+      <div class="col-span-5 bg-surface text-midnight rounded-3xl p-8 flex flex-col gap-5 shadow-2xl">
+        <span class="font-mono text-xs text-cobalt font-semibold">ADIM 1 / 2 · 14 GÜN ÜCRETSİZ</span>
+        <h2 class="font-display font-bold text-2xl">Çalışma Alanını Başlat</h2>
+        <input type="email" placeholder="serhat@codebykhaos.com" class="rounded-xl border-line text-sm py-3 px-4">
+        <input type="text" placeholder="Ekip Adı (Örn. Çekirdek Ürün)" class="rounded-xl border-line text-sm py-3 px-4">
+        <button onclick="this.textContent=&#39;Devre Hazırlandı ✓&#39;" class="w-full py-3.5 rounded-xl bg-cobalt text-surface font-semibold text-sm">Devreyi Başlat →</button>
+      </div>
+    </section>
 
-    <div class="p-4 rounded-2xl bg-surface/5 border border-surface/15 text-xs space-y-1.5">
-      <div class="font-mono text-[10px] text-cobalt">ENTEGRASYONLAR</div>
-      <div>• Webhook &amp; GraphQL Tetikleyici</div>
-      <div>• Otomatik PDF Fatura &amp; Slack</div>
-    </div>
+    <!-- Section 2: Integration Node Library & SLA Strip -->
+    <section class="grid grid-cols-4 gap-5 pt-6 border-t border-surface/15">
+      <div class="p-5 rounded-2xl bg-surface/5 border border-surface/15">
+        <div class="font-mono text-[10px] text-cobalt">TETİKLEYİCİ</div>
+        <div class="font-display font-bold text-lg mt-1">Webhook &amp; GraphQL</div>
+        <p class="text-xs text-surface/70 mt-1">Gelen JSON yüklerini şema doğrulamasıyla yakalar.</p>
+      </div>
+      <div class="p-5 rounded-2xl bg-surface/5 border border-surface/15">
+        <div class="font-mono text-[10px] text-mint">OTOMASYON</div>
+        <div class="font-display font-bold text-lg mt-1">CRM &amp; Slack Köprüsü</div>
+        <p class="text-xs text-surface/70 mt-1">Müşteri aksiyonlarını anlık ekip kanalına iletir.</p>
+      </div>
+      <div class="p-5 rounded-2xl bg-surface/5 border border-surface/15">
+        <div class="font-mono text-[10px] text-cobalt">BELGE</div>
+        <div class="font-display font-bold text-lg mt-1">Otomatik PDF Fatura</div>
+        <p class="text-xs text-surface/70 mt-1">Ödeme onayıyla saniyeler içinde e-arşiv üretir.</p>
+      </div>
+      <div class="p-5 rounded-2xl bg-cobalt text-surface">
+        <div class="font-mono text-[10px] text-surface/80">KURUMSAL SLA</div>
+        <div class="font-display font-bold text-lg mt-1">Aylık ₺4.900</div>
+        <p class="text-xs text-surface/85 mt-1">Sınırsız düğüm · Özel VPC barındırma.</p>
+      </div>
+    </section>
 
-    <footer class="text-center font-mono text-[10px] text-surface/50">SERHAT SOLMAZ · CODEBYKHAOS®</footer>
+    <footer class="flex justify-between font-mono text-xs text-surface/50 border-t border-surface/15 pt-4">
+      <span>CIRCUIT · SAAS AKIŞ</span><span>SERHAT SOLMAZ · CODEBYKHAOS®</span>
+    </footer>
   </div>
 
 
