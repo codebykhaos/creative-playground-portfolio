@@ -1,7 +1,7 @@
 <!DOCTYPE html><html lang="tr"><head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>19 — HORIZON | Mobil</title>
+  <title>19 | Responsive Mobile</title>
   <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
   <script id="tailwind-config">tailwind.config = {
   theme: {
@@ -22,33 +22,74 @@
 };
 </script>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,400&amp;family=Plus+Jakarta+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet">
+
+<style id="stitch-responsive-complete">*,*::before,*::after{box-sizing:border-box}html,body{width:100%;max-width:100%;overflow-x:hidden}img,svg,video,canvas{max-width:100%}table{max-width:100%}@media(max-width:1024px){body{font-size:14px}.gap-12{gap:2rem!important}.gap-10{gap:1.75rem!important}.gap-8{gap:1.5rem!important}.gap-6{gap:1rem!important}.p-8{padding:1.5rem!important}.px-8{padding-left:1.5rem!important;padding-right:1.5rem!important}.text-6xl{font-size:3.25rem!important}.text-5xl{font-size:2.8rem!important}}@media(max-width:767px){body{font-size:14px}body>div{width:100%;max-width:100%;overflow-x:hidden}main,header,footer{max-width:100%}[class*="grid-cols-"]{grid-template-columns:minmax(0,1fr)!important}[class*="col-span-"]{grid-column:1/-1!important}[class*="row-span-"]{grid-row:auto!important}aside{width:100%!important;max-width:100%;min-width:0;min-height:0}main{width:100%;min-width:0;padding:1rem!important}header,footer{flex-wrap:wrap;gap:.75rem}nav{max-width:100%;flex-wrap:wrap}.p-8,.p-6{padding:1rem!important}.p-5{padding:.875rem!important}.px-8,.px-6{padding-left:1rem!important;padding-right:1rem!important}.py-8{padding-top:1rem!important;padding-bottom:1rem!important}.gap-12{gap:1.5rem!important}.gap-10{gap:1.25rem!important}.gap-8{gap:1rem!important}.gap-6{gap:.875rem!important}.text-6xl{font-size:2.5rem!important}.text-5xl{font-size:2.25rem!important}.text-4xl{font-size:2rem!important}.text-3xl{font-size:1.65rem!important}svg{height:auto;max-height:100vw}table{display:block;overflow-x:auto;white-space:nowrap}input,select,textarea,button{max-width:100%}}</style>
 </head>
-<body class="bg-fjord text-paper font-sans antialiased p-5">
-  <div class="flex flex-col gap-5">
-    <header class="flex justify-between items-center">
-      <span class="font-editorial text-lg tracking-[0.2em]">HORIZON</span>
-      <span class="text-[10px] text-paper/60">LOFOTEN</span>
+<body class="bg-fjord text-paper font-sans antialiased">
+  <div class="flex flex-col gap-10 p-8 relative">
+    <header class="flex items-center justify-between px-4">
+      <span class="font-editorial text-2xl tracking-[0.24em] uppercase">HORIZON</span>
+      <div class="flex gap-2 bg-paper/10 p-1 rounded-full text-xs">
+        <button onclick="setMood(&#39;alaca&#39;)" id="hz-alaca" class="px-3.5 py-1 rounded-full bg-amber text-paper font-medium">Alacakaranlık</button>
+        <button onclick="setMood(&#39;gece&#39;)" id="hz-gece" class="px-3.5 py-1 rounded-full text-paper/75">Kuzey Gecesi</button>
+      </div>
+      <span class="text-xs tracking-widest text-paper/60">68.20°N · LOFOTEN · SERHAT SOLMAZ</span>
     </header>
 
-    <div class="rounded-2xl overflow-hidden border border-paper/15 relative h-56">
-      <img src="https://lh3.googleusercontent.com/aida/ALJJyrA3W1J4NdErHYM0WR2g4Sg0FvaYR9nLrRugNCnPTLJ6DtLi2sigBwbgLPfMIBaHcIM_PocFF1Myi_4BMwd8yF_qBTSSp-LBXt-beNSrSfGAj8tjFTIrnEVLP8IaMYT3nR_DiUI4AWQxOgf1jacBWTdFn2T0mpbadRKsc5DmqloJ1WfgQ5wR4TeefQD8kNBOac97s0L35Ax3JGhMv8PWHwNYYC9ylFKTtu7bO_Lyl_5lvHlSLRDcNw" alt="Lofoten" class="w-full h-full object-cover">
-      <div class="absolute inset-0 bg-gradient-to-t from-fjord via-transparent to-transparent"></div>
-      <h1 class="absolute bottom-4 left-4 font-editorial text-3xl">Suyun Kıyısında <span class="italic">Sessiz</span> Ufuk.</h1>
-    </div>
+    <!-- Widescreen Cinema Frame -->
+    <section class="relative rounded-3xl overflow-hidden border border-paper/15 h-[500px]">
+      <img id="hz-img" src="https://lh3.googleusercontent.com/aida/ALJJyrD-p91bynjruBbCukdBqT8mxF5PB9M6NhnR8lJLS4FcX4vUK1VZAPFxQsnEzm30cagbOxaKioyxfQo-5u2p75-VEVAj-BDqa58c_kF_xIuvYUeXl031tfVgox-Tp_nr4-qiyMseM67NxSzcy0vdzattJTQHz_rUMUDSqQ8OwtYFfkoW2CGcfQltEav_Vcj_XQZv7BWYGUrapsPho1gTQm3uCa4DoHKteZVWTeSkCkgYvau-F8VITA" alt="Lofoten Fiyortu" class="w-full h-full object-cover transition-all duration-700">
+      <div class="absolute inset-0 bg-gradient-to-t from-fjord via-fjord/20 to-transparent"></div>
+      <div class="absolute top-8 left-10">
+        <span class="text-xs uppercase tracking-[0.28em] text-amber">BÖLÜM 01 · KUZEY FİYORTLARI</span>
+        <h1 class="font-editorial text-7xl leading-[0.96] mt-2">
+          Suyun Kıyısında<br><span class="italic">Sessiz</span> Bir Ufuk.
+        </h1>
+      </div>
 
-    <div class="bg-paper text-fjord rounded-2xl p-4 space-y-2.5">
-      <div class="flex justify-between items-baseline"><span class="font-editorial text-lg font-semibold">Lofoten Sedir Kabin</span><span class="font-editorial text-xl font-semibold">€420/gece</span></div>
-      <button class="w-full py-2.5 rounded-xl bg-amber text-paper text-xs font-semibold">Yolculuğu Başlat</button>
-    </div>
+      <div class="absolute bottom-7 left-10 right-10 bg-paper text-fjord rounded-2xl p-5 shadow-2xl flex items-center justify-between">
+        <div class="flex items-center gap-8">
+          <div><div class="text-[10px] uppercase tracking-widest text-ink-muted">DESTİNASYON</div><div class="font-editorial text-xl font-semibold">Lofoten Sedir Kabin</div></div>
+          <div class="h-8 w-px bg-fjord/15"></div>
+          <div><div class="text-[10px] uppercase tracking-widest text-ink-muted">TARİH</div><div class="text-sm font-semibold">14–18 Aralık · 4 Gece</div></div>
+          <div class="h-8 w-px bg-fjord/15"></div>
+          <div><div class="text-[10px] uppercase tracking-widest text-ink-muted">TOPLAM</div><div class="font-editorial text-2xl font-semibold">€1.680</div></div>
+        </div>
+        <button onclick="this.textContent=&#39;Biniş Kartı Hazır ✓&#39;" class="px-6 py-3 rounded-xl bg-amber text-paper text-xs font-semibold">Yolculuğu Başlat</button>
+      </div>
+    </section>
 
-    <div class="p-4 rounded-2xl bg-paper/5 border border-paper/15 text-xs space-y-1">
-      <div class="text-[10px] text-amber">DENEYİMLER</div>
-      <div>• Panoramik Sedir Kabin &amp; Sauna</div>
-      <div>• Kuzey Denizi Şef Sofrası</div>
-    </div>
+    <!-- Section 2: 3-Pillar Nordic Experience Cards -->
+    <section class="grid grid-cols-3 gap-6 px-4">
+      <div class="p-6 rounded-3xl bg-paper/5 border border-paper/15">
+        <span class="text-[10px] uppercase tracking-[0.22em] text-amber">01 · MİMARİ</span>
+        <h2 class="font-editorial text-2xl mt-1">Panoramik Sedir Kabin</h2>
+        <p class="text-xs text-paper/75 mt-2 leading-relaxed">Üç cepheli ısıtmalı cam duvarlar, odun sobası ve fiyort üzerinde asılı ahşap iskele.</p>
+      </div>
+      <div class="p-6 rounded-3xl bg-paper/5 border border-paper/15">
+        <span class="text-[10px] uppercase tracking-[0.22em] text-amber">02 · GASTRONOMİ</span>
+        <h2 class="font-editorial text-2xl mt-1">Arktik Deniz Sofrası</h2>
+        <p class="text-xs text-paper/75 mt-2 leading-relaxed">Günlük tutulan Kuzey Denizi morinası, yabani böğürtlen sosları ve şefin kış menüsü.</p>
+      </div>
+      <div class="p-6 rounded-3xl bg-paper/5 border border-paper/15">
+        <span class="text-[10px] uppercase tracking-[0.22em] text-amber">03 · KEŞİF</span>
+        <h2 class="font-editorial text-2xl mt-1">Sessiz Fiyort Kayağı</h2>
+        <p class="text-xs text-paper/75 mt-2 leading-relaxed">Rehber eşliğinde sabah sisi içinde kano turu ve kuzey ışıkları gözlem saunası.</p>
+      </div>
+    </section>
 
-    <footer class="text-center text-[10px] text-paper/50">SERHAT SOLMAZ · CODEBYKHAOS®</footer>
+    <footer class="flex justify-between px-4 text-xs text-paper/50 border-t border-paper/15 pt-4">
+      <span>HORIZON · SİNEMASKOP KONAKLAMA</span><span>SERHAT SOLMAZ · CODEBYKHAOS®</span>
+    </footer>
   </div>
+  <script>
+    function setMood(m) {
+      const img = document.getElementById('hz-img');
+      if (m === 'gece') { img.classList.add('brightness-75'); } else { img.classList.remove('brightness-75'); }
+      document.getElementById('hz-alaca').className = m === 'alaca' ? 'px-3.5 py-1 rounded-full bg-amber text-paper font-medium' : 'px-3.5 py-1 rounded-full text-paper/75';
+      document.getElementById('hz-gece').className = m === 'gece' ? 'px-3.5 py-1 rounded-full bg-amber text-paper font-medium' : 'px-3.5 py-1 rounded-full text-paper/75';
+    }
+  </script>
 
 
 </body></html>
