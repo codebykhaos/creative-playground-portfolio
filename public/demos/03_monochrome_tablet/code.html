@@ -1,7 +1,7 @@
 <!DOCTYPE html><html lang="tr"><head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>03 — MONOCHROME | Tablet Posteri</title>
+  <title>03 | Responsive Tablet</title>
   <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
   <script id="tailwind-config">tailwind.config = {
   theme: {
@@ -24,54 +24,152 @@
 };
 </script>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&amp;family=Instrument+Serif:ital@0;1&amp;family=Inter:wght@400;600;800&amp;display=swap" rel="stylesheet">
+
+<style id="stitch-responsive-complete">*,*::before,*::after{box-sizing:border-box}html,body{width:100%;max-width:100%;overflow-x:hidden}img,svg,video,canvas{max-width:100%}table{max-width:100%}@media(max-width:1024px){body{font-size:14px}.gap-12{gap:2rem!important}.gap-10{gap:1.75rem!important}.gap-8{gap:1.5rem!important}.gap-6{gap:1rem!important}.p-8{padding:1.5rem!important}.px-8{padding-left:1.5rem!important;padding-right:1.5rem!important}.text-6xl{font-size:3.25rem!important}.text-5xl{font-size:2.8rem!important}}@media(max-width:767px){body{font-size:14px}body>div{width:100%;max-width:100%;overflow-x:hidden}main,header,footer{max-width:100%}[class*="grid-cols-"]{grid-template-columns:minmax(0,1fr)!important}[class*="col-span-"]{grid-column:1/-1!important}[class*="row-span-"]{grid-row:auto!important}aside{width:100%!important;max-width:100%;min-width:0;min-height:0}main{width:100%;min-width:0;padding:1rem!important}header,footer{flex-wrap:wrap;gap:.75rem}nav{max-width:100%;flex-wrap:wrap}.p-8,.p-6{padding:1rem!important}.p-5{padding:.875rem!important}.px-8,.px-6{padding-left:1rem!important;padding-right:1rem!important}.py-8{padding-top:1rem!important;padding-bottom:1rem!important}.gap-12{gap:1.5rem!important}.gap-10{gap:1.25rem!important}.gap-8{gap:1rem!important}.gap-6{gap:.875rem!important}.text-6xl{font-size:2.5rem!important}.text-5xl{font-size:2.25rem!important}.text-4xl{font-size:2rem!important}.text-3xl{font-size:1.65rem!important}svg{height:auto;max-height:100vw}table{display:block;overflow-x:auto;white-space:nowrap}input,select,textarea,button{max-width:100%}}</style>
 </head>
-<body class="bg-paper text-ink font-sans antialiased p-6">
-  <div class="flex flex-col gap-10">
-    <header class="flex items-center justify-between border-b-2 border-ink pb-3">
-      <div class="flex items-center gap-2"><span class="w-2.5 h-2.5 bg-signal"></span><span class="font-mono text-xs font-medium">MONOCHROME // SERHAT SOLMAZ</span></div>
-      <span class="font-mono text-xs text-signal">CODEBYKHAOS®</span>
+<body class="bg-paper text-ink font-sans antialiased selection:bg-signal selection:text-paper">
+  <div class="flex flex-col gap-14 p-8 relative overflow-hidden">
+    <!-- Top Swiss Hairline -->
+    <header class="flex items-center justify-between border-b-2 border-ink pb-4">
+      <div class="flex items-center gap-3">
+        <span class="w-3 h-3 bg-signal"></span>
+        <span class="font-mono text-xs font-medium tracking-widest">MONOCHROME // SERHAT SOLMAZ</span>
+      </div>
+      <nav class="hidden md:flex gap-6 font-mono text-xs">
+        <a href="#vaka" class="hover:text-signal">01. VAKA İNDEKSİ</a>
+        <a href="#yetenek" class="hover:text-signal">02. YETENEK MATRİSİ</a>
+        <a href="#kredi" class="hover:text-signal">03. İŞ BİRLİKLERİ</a>
+      </nav>
+      <span class="font-mono text-xs text-signal">CODEBYKHAOS® · 2026</span>
     </header>
 
-    <section class="grid grid-cols-12 items-center gap-4">
-      <div class="col-span-8">
-        <div class="font-mono text-[10px] text-ink-muted uppercase tracking-[0.2em] mb-2">DİJİTAL ÜRÜN TASARIMCISI</div>
-        <h1 class="text-5xl font-extrabold leading-[0.9] tracking-tighter uppercase">
-          GEREKSİZİ <span class="font-display italic font-normal text-signal lowercase text-6xl">eksilt,</span> KESKİNLEŞTİR.
+    <!-- Edge-to-Edge Kinetic Poster Type + Floating Portrait -->
+    <section class="grid grid-cols-12 items-center my-2">
+      <div class="col-span-9 z-10">
+        <div class="font-mono text-xs text-ink-muted uppercase tracking-[0.25em] mb-4">DİJİTAL ÜRÜN TASARIMCISI &amp; GELİŞTİRİCİSİ</div>
+        <h1 class="text-[88px] font-extrabold leading-[0.88] tracking-tighter uppercase">
+          GEREKSİZİ<br>
+          <span class="font-display italic font-normal text-signal lowercase text-[104px]">eksilt,</span><br>
+          KESKİNLEŞTİR.
         </h1>
+        <p class="text-sm text-ink-muted max-w-lg mt-6 leading-relaxed">
+          Karmaşık yazılım ürünlerini; yüksek kontrastlı tipografi, net bilgi mimarisi ve sıfır süsleme prensibiyle yalın sistemlere dönüştürüyorum.
+        </p>
       </div>
-      <div class="col-span-4">
-        <div class="border-2 border-ink p-1.5 rotate-2 shadow-[6px_6px_0px_#E12D1B]">
-          <img src="https://lh3.googleusercontent.com/aida/ALJJyrAbaUHjpD0y4dNyeOMIawny5mtakcAaAQeA0S8eC6bZwo70bTnGMpKTTEqsi5tdcPkXqsXW1p6XvT8-z4s61WAD17CNkUN-UqEvpL_8-QdMTFa-AlYR5zRmpoB92HEH4H4bvyMXf2hZoBcbQP3URadNsfy3VlpgHmsWCRjbNtunV6MdsMoD4kqAfsO4mAfFZQiPGow2KaUOVpEvCuYZQvIcjIvtLjOzH5wxmd7laUqPIWvVL4T-opTK3yekDzg" alt="Serhat Solmaz" class="w-full h-44 object-cover grayscale">
+      <div class="col-span-3 -ml-10 z-20">
+        <div class="bg-paper border-2 border-ink p-2 rotate-3 hover:rotate-0 transition-transform duration-500 shadow-[8px_8px_0px_#E12D1B]">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrAbaUHjpD0y4dNyeOMIawny5mtakcAaAQeA0S8eC6bZwo70bTnGMpKTTEqsi5tdcPkXqsXW1p6XvT8-z4s61WAD17CNkUN-UqEvpL_8-QdMTFa-AlYR5zRmpoB92HEH4H4bvyMXf2hZoBcbQP3URadNsfy3VlpgHmsWCRjbNtunV6MdsMoD4kqAfsO4mAfFZQiPGow2KaUOVpEvCuYZQvIcjIvtLjOzH5wxmd7laUqPIWvVL4T-opTK3yekDzg" alt="Serhat Solmaz" class="w-full h-72 object-cover grayscale">
+          <div class="pt-2 flex justify-between font-mono text-[10px] text-ink-muted">
+            <span>İSTANBUL</span><span>41.0082° N</span>
+          </div>
         </div>
       </div>
     </section>
 
-    <section class="border-t-2 border-ink">
-      <div onclick="tAcc(0)" class="py-3.5 border-b border-line-gray cursor-pointer">
-        <div class="flex justify-between items-baseline"><span class="font-semibold text-lg"><span class="font-mono text-xs text-signal mr-3">01</span>Northstar Telemetri</span><span class="font-mono text-[11px] text-ink-muted">2026</span></div>
-        <p id="ta-0" class="text-xs text-ink-muted pl-7 pt-1.5">Uzamsal veri katmanlarını sıfır bilişsel yükle sunan yörünge kokpit mimarisi.</p>
+    <!-- Section 2: 5-Row Interactive Case Study Accordion -->
+    <section id="vaka" class="border-t-2 border-ink pt-8">
+      <div class="flex items-end justify-between mb-6">
+        <div>
+          <span class="font-mono text-[11px] text-signal uppercase tracking-widest">01 · SEÇİLİ VAKA ÇALIŞMALARI</span>
+          <h2 class="text-3xl font-extrabold tracking-tight mt-1">Ürün &amp; Sistem İndeksi</h2>
+        </div>
+        <span class="font-mono text-xs text-ink-muted">DETAY İÇİN SATIRA TIKLAYIN ↓</span>
       </div>
-      <div onclick="tAcc(1)" class="py-3.5 border-b border-line-gray cursor-pointer">
-        <div class="flex justify-between items-baseline"><span class="font-semibold text-lg"><span class="font-mono text-xs text-signal mr-3">02</span>Soundwave DAW</span><span class="font-mono text-[11px] text-ink-muted">2025</span></div>
-        <p id="ta-1" class="hidden text-xs text-ink-muted pl-7 pt-1.5">Düşük gecikmeli analog kanal miksajı ve spektrum aracı.</p>
-      </div>
-      <div onclick="tAcc(2)" class="py-3.5 border-b border-line-gray cursor-pointer">
-        <div class="flex justify-between items-baseline"><span class="font-semibold text-lg"><span class="font-mono text-xs text-signal mr-3">03</span>Ledger Pro Denetim</span><span class="font-mono text-[11px] text-ink-muted">2025</span></div>
-        <p id="ta-2" class="hidden text-xs text-ink-muted pl-7 pt-1.5">İsviçre ızgaralı kurumsal mali tablo ve denetim arayüzü.</p>
+
+      <div class="border-t-2 border-ink">
+        <div onclick="toggleAcc(0)" class="py-4 border-b border-line-gray cursor-pointer group">
+          <div class="flex items-center justify-between">
+            <div class="flex items-baseline gap-6">
+              <span class="font-mono text-xs text-signal font-bold">01</span>
+              <span class="text-2xl font-semibold group-hover:translate-x-2 transition-transform">Northstar Yörünge Telemetri</span>
+            </div>
+            <div class="flex items-center gap-6 font-mono text-xs text-ink-muted">
+              <span>YAPAY ZEKÂ ARAYÜZÜ</span><span>2026</span>
+            </div>
+          </div>
+          <div id="acc-0" class="pl-10 pt-3 grid grid-cols-12 gap-4 text-xs text-ink-muted">
+            <p class="col-span-8">Uzamsal veri katmanlarını sıfır bilişsel yükle sunan otonom kokpit mimarisi ve canlı astrolab arayüzü.</p>
+            <div class="col-span-4 font-mono text-ink flex justify-end gap-4"><span>-42% KARAR SÜRESİ</span><span class="text-signal">99.9% KESİNLİK</span></div>
+          </div>
+        </div>
+
+        <div onclick="toggleAcc(1)" class="py-4 border-b border-line-gray cursor-pointer group">
+          <div class="flex items-center justify-between">
+            <div class="flex items-baseline gap-6">
+              <span class="font-mono text-xs text-signal font-bold">02</span>
+              <span class="text-2xl font-semibold group-hover:translate-x-2 transition-transform">Soundwave Prodüksiyon DAW</span>
+            </div>
+            <div class="flex items-center gap-6 font-mono text-xs text-ink-muted">
+              <span>MASAÜSTÜ SES STÜDYOSU</span><span>2025</span>
+            </div>
+          </div>
+          <div id="acc-1" class="hidden pl-10 pt-3 grid grid-cols-12 gap-4 text-xs text-ink-muted">
+            <p class="col-span-8">Düşük gecikmeli analog kanal miksajı, döner potansiyometre kontrolleri ve spektrum görselleştirme aracı.</p>
+            <div class="col-span-4 font-mono text-ink flex justify-end gap-4"><span>1.8ms GECİKME</span><span class="text-signal">64 KANAL</span></div>
+          </div>
+        </div>
+
+        <div onclick="toggleAcc(2)" class="py-4 border-b border-line-gray cursor-pointer group">
+          <div class="flex items-center justify-between">
+            <div class="flex items-baseline gap-6">
+              <span class="font-mono text-xs text-signal font-bold">03</span>
+              <span class="text-2xl font-semibold group-hover:translate-x-2 transition-transform">Ledger Pro Denetim Sistemi</span>
+            </div>
+            <div class="flex items-center gap-6 font-mono text-xs text-ink-muted">
+              <span>KURUMSAL FİNANS</span><span>2025</span>
+            </div>
+          </div>
+          <div id="acc-2" class="hidden pl-10 pt-3 grid grid-cols-12 gap-4 text-xs text-ink-muted">
+            <p class="col-span-8">İsviçre gazeteciliği ızgarasıyla kurgulanmış, sıfır yuvarlama hatalı mali tablo ve denetim iş akışı.</p>
+            <div class="col-span-4 font-mono text-ink flex justify-end gap-4"><span>120B₺ İŞLEM</span><span class="text-signal">3X HIZ</span></div>
+          </div>
+        </div>
+
+        <div onclick="toggleAcc(3)" class="py-4 border-b border-line-gray cursor-pointer group">
+          <div class="flex items-center justify-between">
+            <div class="flex items-baseline gap-6">
+              <span class="font-mono text-xs text-signal font-bold">04</span>
+              <span class="text-2xl font-semibold group-hover:translate-x-2 transition-transform">CodePilot Geliştirici IDE</span>
+            </div>
+            <div class="flex items-center gap-6 font-mono text-xs text-ink-muted">
+              <span>GELİŞTİRİCİ ARAÇLARI</span><span>2024</span>
+            </div>
+          </div>
+          <div id="acc-3" class="hidden pl-10 pt-3 grid grid-cols-12 gap-4 text-xs text-ink-muted">
+            <p class="col-span-8">Canlı bağımlılık grafiği ve klavye merkezli komut paletiyle çalışan yapay zekâ destekli kod editörü.</p>
+            <div class="col-span-4 font-mono text-ink flex justify-end gap-4"><span>48K GELİŞTİRİCİ</span><span class="text-signal">⌘K ODAKLI</span></div>
+          </div>
+        </div>
       </div>
     </section>
 
-    <section class="grid grid-cols-3 gap-3">
-      <div class="p-4 border border-ink"><div class="font-mono text-[10px] text-signal">01</div><div class="font-bold text-sm mt-1">Tasarım Sistemleri</div></div>
-      <div class="p-4 border border-ink"><div class="font-mono text-[10px] text-signal">02</div><div class="font-bold text-sm mt-1">Kinetik Etkileşim</div></div>
-      <div class="p-4 border border-ink bg-ink text-paper"><div class="font-mono text-[10px] text-signal">03</div><div class="font-bold text-sm mt-1">Ön Yüz Kodlama</div></div>
+    <!-- Section 3: Capabilities Matrix + Studio Credits -->
+    <section id="yetenek" class="grid grid-cols-3 gap-6 border-t-2 border-ink pt-8">
+      <div class="p-6 border border-ink">
+        <div class="font-mono text-xs text-signal mb-2">01 / MİMARİ</div>
+        <h3 class="text-xl font-bold">Tasarım Sistemleri</h3>
+        <p class="text-xs text-ink-muted mt-2 leading-relaxed">Çoklu tema tokenları, erişilebilir bileşen kütüphaneleri ve otomatik Figma–Kod senkronizasyonu.</p>
+      </div>
+      <div class="p-6 border border-ink">
+        <div class="font-mono text-xs text-signal mb-2">02 / HAREKET</div>
+        <h3 class="text-xl font-bold">Kinetik Etkileşim</h3>
+        <p class="text-xs text-ink-muted mt-2 leading-relaxed">60 FPS mikro-etkileşimler, fizik tabanlı geçişler ve sezgisel dokunmatik/klavye akışları.</p>
+      </div>
+      <div class="p-6 border border-ink bg-ink text-paper">
+        <div class="font-mono text-xs text-signal mb-2">03 / MÜHENDİSLİK</div>
+        <h3 class="text-xl font-bold">Ön Yüz Geliştirme</h3>
+        <p class="text-xs text-paper/75 mt-2 leading-relaxed">Üretime hazır TypeScript, React ve Tailwind mimarisiyle piksel seviyesinde kusursuz teslimat.</p>
+      </div>
     </section>
 
-    <footer class="flex justify-between font-mono text-[11px] text-ink-muted pt-4 border-t border-line-gray">
-      <span>İSTANBUL · UZAKTAN</span><span class="text-signal">2026 Q2 MÜSAİT ●</span>
+    <footer id="kredi" class="flex justify-between font-mono text-xs text-ink-muted pt-6 border-t-2 border-ink">
+      <span>İSTANBUL · DÜNYA ÇAPINDA UZAKTAN · CODEBYKHAOS®</span>
+      <span class="text-signal font-bold">2026 Q2 MÜSAİT ●</span>
     </footer>
   </div>
-  <script>function tAcc(i){document.getElementById('ta-'+i).classList.toggle('hidden');}</script>
+  <script>
+    function toggleAcc(i) { document.getElementById('acc-' + i).classList.toggle('hidden'); }
+  </script>
 
 
 </body></html>
